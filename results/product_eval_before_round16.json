@@ -1,0 +1,142 @@
+{
+ "note": "Oxford photos are development data here; all 999 were used for earlier choices.",
+ "queries": 999,
+ "refused_by_pet_check": 0.04004004004004004,
+ "species_guess_right": 0.996996996996997,
+ "breed_queries": 297,
+ "breeds_in_gallery": 11,
+ "systems": {
+  "shipped: 8-bit + look-alike layer": {
+   "same_species_of_six": [
+    0.996996996996997,
+    0.992992992992993,
+    1.0
+   ],
+   "same_breed_of_six": [
+    0.14702581369248036,
+    0.13019079685746351,
+    0.16498316498316498
+   ],
+   "at_least_one_same_breed": [
+    0.6094276094276094,
+    0.5555555555555556,
+    0.6632996632996633
+   ],
+   "same_breed_of_3_closest": [
+    0.24466891133557797,
+    0.21773288439955105,
+    0.2738496071829405
+   ],
+   "same_breed_of_3_priority": [
+    0.04938271604938271,
+    0.035914702581369244,
+    0.06397306397306397
+   ]
+  },
+  "8-bit DINOv2 as published, same rule": {
+   "same_species_of_six": [
+    0.996996996996997,
+    0.992992992992993,
+    1.0
+   ],
+   "same_breed_of_six": [
+    0.12682379349046016,
+    0.1111111111111111,
+    0.14309764309764308
+   ],
+   "at_least_one_same_breed": [
+    0.5454545454545454,
+    0.4882154882154882,
+    0.6026936026936027
+   ],
+   "same_breed_of_3_closest": [
+    0.23007856341189672,
+    0.20089786756453423,
+    0.26038159371492703
+   ],
+   "same_breed_of_3_priority": [
+    0.02356902356902357,
+    0.014590347923681257,
+    0.03367003367003367
+   ]
+  },
+  "full precision + look-alike layer, same rule": {
+   "same_species_of_six": [
+    0.996996996996997,
+    0.992992992992993,
+    1.0
+   ],
+   "same_breed_of_six": [
+    0.14870931537598203,
+    0.13243546576879908,
+    0.16610549943883277
+   ],
+   "at_least_one_same_breed": [
+    0.622895622895623,
+    0.5656565656565656,
+    0.6767676767676768
+   ],
+   "same_breed_of_3_closest": [
+    0.24017957351290678,
+    0.21212121212121213,
+    0.26936026936026936
+   ],
+   "same_breed_of_3_priority": [
+    0.05723905723905724,
+    0.042648709315375975,
+    0.07295173961840627
+   ]
+  },
+  "random animals of the guessed species": {
+   "same_species_of_six": [
+    0.996996996996997,
+    0.996996996996997,
+    0.996996996996997
+   ],
+   "same_breed_of_six": [
+    0.016386512052986118,
+    0.016386512052986118,
+    0.016386512052986118
+   ],
+   "at_least_one_same_breed": [
+    0.09165049558656366,
+    0.09165049558656366,
+    0.09165049558656366
+   ]
+  }
+ },
+ "eight_bit_vs_full_precision": {
+  "mean_shared_of_six": 4.918918918918919,
+  "share_of_visitors_with_all_six_same": 0.22422422422422422,
+  "share_with_4_or_more_same": 0.964964964964965
+ },
+ "wait_model": "LightGBM, features: table+photo+rescuer; trained on the adoption train table; these animals are from the test table",
+ "wait_word_bands_out_of_fold": {
+  "likely to find a home within 100 days (under 0.35)": {
+   "animals": 9930,
+   "share_of_animals": 0.6623090775695325,
+   "actually_still_waiting": 0.15186304128902317
+  },
+  "may still be waiting (0.35 to 0.60)": {
+   "animals": 3168,
+   "share_of_animals": 0.21129860601614087,
+   "actually_still_waiting": 0.44886363636363635
+  },
+  "likely to still be waiting (0.60 and over)": {
+   "animals": 1895,
+   "share_of_animals": 0.1263923164143267,
+   "actually_still_waiting": 0.6686015831134564
+  }
+ },
+ "wait_word_bands_single_animal_listings": {
+  "under 0.35": 0.14564967420467612,
+  "0.35 to 0.60": 0.4441151566469094,
+  "0.60 and over": 0.6475290697674418
+ },
+ "same_animal_fold0_as_published": {
+  "group_listing_share_of_pairs": 0.2345349354695149,
+  "recall@1_all_pairs": 0.49132176234979974,
+  "recall@1_single_animal_listings_only": 0.538953488372093,
+  "recall@1_group_listings_only": 0.33586337760910817
+ }
+}

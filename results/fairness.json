@@ -1,0 +1,128 @@
+{
+ "queries": 999,
+ "dog_queries": 676,
+ "gallery": {
+  "animals": 300,
+  "dogs": 153
+ },
+ "ever_in_the_12_closest": 286,
+ "policies": {
+  "current: 12 closest, 6 longest waits": {
+   "animals_ever_shown": 211,
+   "animals_never_shown": 89,
+   "share_of_showings_top10_animals": 0.19185852519185853,
+   "share_of_showings_top30_animals": 0.4571237904571238,
+   "most_shown_animal_share_of_queries": 0.12612612612612611,
+   "gini": 0.694902680458236,
+   "mean_look_alike_rank_shown": 6.703703703703703,
+   "mean_predicted_wait_shown": 0.40616449783116443,
+   "mean_predicted_wait_never_shown": 0.11379775280898877,
+   "by_wait_third": {
+    "shortest third": {
+     "animals": 102,
+     "ever_shown": 25,
+     "share_of_showings": 0.04371037704371038
+    },
+    "middle third": {
+     "animals": 98,
+     "ever_shown": 89,
+     "share_of_showings": 0.41458124791458123
+    },
+    "longest third": {
+     "animals": 100,
+     "ever_shown": 97,
+     "share_of_showings": 0.5417083750417083
+    }
+   }
+  },
+  "6 closest only": {
+   "animals_ever_shown": 261,
+   "animals_never_shown": 39,
+   "share_of_showings_top10_animals": 0.16616616616616617,
+   "share_of_showings_top30_animals": 0.4059059059059059,
+   "most_shown_animal_share_of_queries": 0.12012012012012012,
+   "gini": 0.6282248915582249,
+   "mean_look_alike_rank_shown": 3.5,
+   "mean_predicted_wait_shown": 0.2681354688021355,
+   "mean_predicted_wait_never_shown": 0.27684615384615396,
+   "by_wait_third": {
+    "shortest third": {
+     "animals": 102,
+     "ever_shown": 84,
+     "share_of_showings": 0.4000667334000667
+    },
+    "middle third": {
+     "animals": 98,
+     "ever_shown": 90,
+     "share_of_showings": 0.3173173173173173
+    },
+    "longest third": {
+     "animals": 100,
+     "ever_shown": 87,
+     "share_of_showings": 0.28261594928261596
+    }
+   }
+  },
+  "3 closest + 3 longest waits of the other 9": {
+   "animals_ever_shown": 246,
+   "animals_never_shown": 54,
+   "share_of_showings_top10_animals": 0.17317317317317318,
+   "share_of_showings_top30_animals": 0.4069069069069069,
+   "most_shown_animal_share_of_queries": 0.12612612612612611,
+   "gini": 0.6377666555444333,
+   "mean_look_alike_rank_shown": 5.064064064064064,
+   "mean_predicted_wait_shown": 0.362792959626293,
+   "mean_predicted_wait_never_shown": 0.18403703703703708,
+   "by_wait_third": {
+    "shortest third": {
+     "animals": 102,
+     "ever_shown": 72,
+     "share_of_showings": 0.2255588922255589
+    },
+    "middle third": {
+     "animals": 98,
+     "ever_shown": 79,
+     "share_of_showings": 0.28695362028695365
+    },
+    "longest third": {
+     "animals": 100,
+     "ever_shown": 95,
+     "share_of_showings": 0.4874874874874875
+    }
+   }
+  },
+  "6 drawn from the 12, chance in proportion to predicted wait": {
+   "animals_ever_shown": 274,
+   "animals_never_shown": 26,
+   "share_of_showings_top10_animals": 0.13963963963963963,
+   "share_of_showings_top30_animals": 0.3371705038371705,
+   "most_shown_animal_share_of_queries": 0.0970970970970971,
+   "gini": 0.5504571237904571,
+   "mean_look_alike_rank_shown": 6.525859192525859,
+   "mean_predicted_wait_shown": 0.33147497497497497,
+   "mean_predicted_wait_never_shown": 0.20257692307692304,
+   "by_wait_third": {
+    "shortest third": {
+     "animals": 102,
+     "ever_shown": 84,
+     "share_of_showings": 0.23423423423423423
+    },
+    "middle third": {
+     "animals": 98,
+     "ever_shown": 95,
+     "share_of_showings": 0.36436436436436437
+    },
+    "longest third": {
+     "animals": 100,
+     "ever_shown": 95,
+     "share_of_showings": 0.4014014014014014
+    }
+   }
+  }
+ },
+ "gallery_mean_predicted_wait": 0.29514,
+ "wait_third_cutoffs": [
+  0.15,
+  0.36366666666666664
+ ]
+}

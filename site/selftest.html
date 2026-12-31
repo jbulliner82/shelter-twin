@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="icon" href="favicon.svg" type="image/svg+xml"><title>Shelter Twin self-test (development only)</title></head>
+<body>
+<p id="status">running…</p>
+<input type="file" id="file" hidden><label id="drop" hidden><span id="drop-text"></span></label>
+<div id="petcheck" hidden><button id="use-anyway"></button></div><img id="preview" hidden alt="">
+<section id="results-section" hidden><p id="how"></p><ol id="results"></ol></section>
+<dialog id="checkout"><span id="co-name"></span><ul id="co-items"></ul><span id="co-total"></span><p id="co-note"></p>
+<button id="co-pay"></button><p id="co-done"></p></dialog>
+<script src="vendor/onnxruntime-web-1.31.1/ort.wasm.min.js"></script>
+<script src="ledger.js"></script>
+<script src="app.js"></script>
+<script>
+(async function () {
+  var T = window.ShelterTwin, rep = { userAgent: navigator.userAgent, crossOriginIsolated: self.crossOriginIsolated, steps: [] };
+  function now() { return performance.now(); }
+  try {
+    var man = await (await fetch("/_test/manifest.json")).json();
+    var t = now();
+    var qs = new URLSearchParams(location.search);
+    if (qs.get("size")) { T.setSize(parseInt(qs.get("size"), 10)); }
+    rep.model = qs.get("model") || "model/dinov2_vits14_int8.onnx";
+    var session = await T.loadModel(rep.model);
+    rep.model_load_ms = now() - t;
+
+    rep.images = [];
+    for (var i = 0; i < man.images.length; i++) {
+      var blob = await (await fetch(man.images[i])).blob();
+      var times = [], emb = null;
+      for (var k = 0; k < 4; k++) { t = now(); emb = (await T.embedFile(session, blob)).embedding; times.push(now() - t); }
+      rep.images.push({ url: man.images[i], ms: times, embedding: Array.from(emb) });
+    }
+    rep.tensors = [];
+    for (var j = 0; j < man.tensors.length; j++) {
+      var data = new Float32Array(await (await fetch(man.tensors[j])).arrayBuffer());
+      t = now();
+      var e2 = await T.embedTensorData(session, data);
+      rep.tensors.push({ url: man.tensors[j], ms: now() - t, embedding: Array.from(e2) });
+    }
+
+    // huge image: 6000 x 4000 generated in the page
+    var big = document.createElement("canvas"); big.width = 6000; big.height = 4000;
+    var g = big.getContext("2d"); g.fillStyle = "#964"; g.fillRect(0, 0, 6000, 4000); g.fillStyle = "#fff"; g.fillRect(2000, 1000, 2000, 2000);
+    var bigBlob = await new Promise(function (r) { big.toBlob(r, "image/jpeg", 0.9); });
+    t = now();
+    var be = (await T.embedFile(session, bigBlob)).embedding;
+    rep.huge_image = { bytes: bigBlob.size, ms: now() - t, embedding_length: be.length };
+
+    // the full page path: gallery, ranking, cards
+    await T.handleFile(new File([await (await fetch(man.images[0])).blob()], "pet.jpg", { type: "image/jpeg" }));
+    rep.page_flow = { status: document.getElementById("status").textContent, cards: document.querySelectorAll("#results .card").length,
+      how: document.getElementById("how").textContent,
+      first_card: (document.querySelector("#results .card .body") || {}).innerText || "" };
+
+    rep.page_flow.pet_check_shown_for_a_pet = !document.getElementById("petcheck").hidden;
+    // not an image
+    await T.handleFile(new File(["hello"], "notes.txt", { type: "text/plain" }));
+    rep.non_image_message = document.getElementById("status").textContent;
+    // image type but broken bytes
+    await T.handleFile(new File(["not really a jpeg"], "broken.jpg", { type: "image/jpeg" }));
+    rep.broken_image_message = document.getElementById("status").textContent;
+    // model load failure
+    try { await T.loadModel("model/missing.onnx"); rep.model_failure_message = "NO ERROR RAISED"; }
+    catch (e) { rep.model_failure_message = e.message; }
+    rep.ok = true;
+  } catch (e) {
+    rep.ok = false; rep.error = String(e && e.stack ? e.stack : e);
+  }
+  await fetch("/_test/report", { method: "POST", body: JSON.stringify(rep) });
+  document.getElementById("status").textContent = "done";
+})();
+</script>
+</body>
+</html>

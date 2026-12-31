@@ -1,0 +1,151 @@
+image,breed,Type
+Abyssinian_223,abyssinian,2
+Abyssinian_66,abyssinian,2
+Abyssinian_78,abyssinian,2
+Abyssinian_86,abyssinian,2
+Bengal_129,bengal,2
+Bengal_135,bengal,2
+Bengal_34,bengal,2
+Bengal_80,bengal,2
+Birman_118,birman,2
+Birman_43,birman,2
+Birman_58,birman,2
+Birman_70,birman,2
+Bombay_110,bombay,2
+Bombay_178,bombay,2
+Bombay_193,bombay,2
+Bombay_50,bombay,2
+British_Shorthair_118,british shorthair,2
+British_Shorthair_123,british shorthair,2
+British_Shorthair_204,british shorthair,2
+British_Shorthair_99,british shorthair,2
+Egyptian_Mau_108,egyptian mau,2
+Egyptian_Mau_130,egyptian mau,2
+Egyptian_Mau_176,egyptian mau,2
+Egyptian_Mau_182,egyptian mau,2
+Maine_Coon_143,maine coon,2
+Maine_Coon_150,maine coon,2
+Maine_Coon_152,maine coon,2
+Maine_Coon_92,maine coon,2
+Persian_168,persian,2
+Persian_20,persian,2
+Persian_75,persian,2
+Persian_95,persian,2
+Ragdoll_169,ragdoll,2
+Ragdoll_183,ragdoll,2
+Ragdoll_33,ragdoll,2
+Ragdoll_85,ragdoll,2
+Russian_Blue_186,russian blue,2
+Russian_Blue_31,russian blue,2
+Russian_Blue_78,russian blue,2
+Russian_Blue_95,russian blue,2
+Siamese_158,siamese,2
+Siamese_170,siamese,2
+Siamese_249,siamese,2
+Siamese_250,siamese,2
+Siamese_63,siamese,2
+Sphynx_137,sphynx,2
+Sphynx_193,sphynx,2
+Sphynx_246,sphynx,2
+Sphynx_78,sphynx,2
+american_bulldog_127,american bulldog,1
+american_bulldog_15,american bulldog,1
+american_bulldog_193,american bulldog,1
+american_bulldog_37,american bulldog,1
+american_bulldog_44,american bulldog,1
+american_pit_bull_terrier_133,american pit bull terrier,1
+american_pit_bull_terrier_156,american pit bull terrier,1
+american_pit_bull_terrier_166,american pit bull terrier,1
+american_pit_bull_terrier_26,american pit bull terrier,1
+basset_hound_186,basset hound,1
+basset_hound_63,basset hound,1
+basset_hound_67,basset hound,1
+basset_hound_71,basset hound,1
+beagle_12,beagle,1
+beagle_154,beagle,1
+beagle_158,beagle,1
+beagle_71,beagle,1
+boxer_14,boxer,1
+boxer_153,boxer,1
+boxer_195,boxer,1
+boxer_23,boxer,1
+chihuahua_104,chihuahua,1
+chihuahua_127,chihuahua,1
+chihuahua_48,chihuahua,1
+chihuahua_80,chihuahua,1
+english_cocker_spaniel_105,english cocker spaniel,1
+english_cocker_spaniel_155,english cocker spaniel,1
+english_cocker_spaniel_16,english cocker spaniel,1
+english_cocker_spaniel_161,english cocker spaniel,1
+english_setter_117,english setter,1
+english_setter_187,english setter,1
+english_setter_196,english setter,1
+english_setter_42,english setter,1
+german_shorthaired_15,german shorthaired,1
+german_shorthaired_196,german shorthaired,1
+german_shorthaired_43,german shorthaired,1
+german_shorthaired_52,german shorthaired,1
+great_pyrenees_129,great pyrenees,1
+great_pyrenees_189,great pyrenees,1
+great_pyrenees_39,great pyrenees,1
+great_pyrenees_95,great pyrenees,1
+havanese_153,havanese,1
+havanese_168,havanese,1
+havanese_193,havanese,1
+havanese_68,havanese,1
+japanese_chin_182,japanese chin,1
+japanese_chin_189,japanese chin,1
+japanese_chin_22,japanese chin,1
+japanese_chin_35,japanese chin,1
+keeshond_16,keeshond,1
+keeshond_199,keeshond,1
+keeshond_37,keeshond,1
+keeshond_75,keeshond,1
+leonberger_182,leonberger,1
+leonberger_46,leonberger,1
+leonberger_53,leonberger,1
+leonberger_95,leonberger,1
+miniature_pinscher_1,miniature pinscher,1
+miniature_pinscher_150,miniature pinscher,1
+miniature_pinscher_188,miniature pinscher,1
+miniature_pinscher_8,miniature pinscher,1
+newfoundland_1,newfoundland,1
+newfoundland_74,newfoundland,1
+newfoundland_79,newfoundland,1
+newfoundland_97,newfoundland,1
+pomeranian_116,pomeranian,1
+pomeranian_121,pomeranian,1
+pomeranian_153,pomeranian,1
+pomeranian_52,pomeranian,1
+pug_1,pug,1
+pug_142,pug,1
+pug_4,pug,1
+pug_86,pug,1
+saint_bernard_104,saint bernard,1
+saint_bernard_119,saint bernard,1
+saint_bernard_56,saint bernard,1
+saint_bernard_68,saint bernard,1
+samoyed_109,samoyed,1
+samoyed_122,samoyed,1
+samoyed_179,samoyed,1
+samoyed_23,samoyed,1
+scottish_terrier_118,scottish terrier,1
+scottish_terrier_159,scottish terrier,1
+scottish_terrier_198,scottish terrier,1
+scottish_terrier_27,scottish terrier,1
+shiba_inu_209,shiba inu,1
+shiba_inu_31,shiba inu,1
+shiba_inu_67,shiba inu,1
+shiba_inu_87,shiba inu,1
+staffordshire_bull_terrier_33,staffordshire bull terrier,1
+staffordshire_bull_terrier_38,staffordshire bull terrier,1
+staffordshire_bull_terrier_76,staffordshire bull terrier,1
+staffordshire_bull_terrier_90,staffordshire bull terrier,1
+wheaten_terrier_136,wheaten terrier,1
+wheaten_terrier_167,wheaten terrier,1
+wheaten_terrier_170,wheaten terrier,1
+wheaten_terrier_174,wheaten terrier,1
+yorkshire_terrier_32,yorkshire terrier,1
+yorkshire_terrier_46,yorkshire terrier,1
+yorkshire_terrier_75,yorkshire terrier,1
+yorkshire_terrier_82,yorkshire terrier,1

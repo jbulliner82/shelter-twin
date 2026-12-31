@@ -1,0 +1,355 @@
+{
+ "breeds_mapped": [
+  "abyssinian",
+  "american bulldog",
+  "american pit bull terrier",
+  "basset hound",
+  "beagle",
+  "bengal",
+  "birman",
+  "bombay",
+  "boxer",
+  "british shorthair",
+  "chihuahua",
+  "egyptian mau",
+  "english cocker spaniel",
+  "english setter",
+  "great pyrenees",
+  "havanese",
+  "japanese chin",
+  "keeshond",
+  "leonberger",
+  "maine coon",
+  "miniature pinscher",
+  "newfoundland",
+  "persian",
+  "pomeranian",
+  "pug",
+  "ragdoll",
+  "russian blue",
+  "saint bernard",
+  "samoyed",
+  "scottish terrier",
+  "shiba inu",
+  "siamese",
+  "sphynx",
+  "staffordshire bull terrier",
+  "wheaten terrier"
+ ],
+ "breeds_not_mapped": [
+  "german shorthaired",
+  "yorkshire terrier"
+ ],
+ "visitor": {
+  "site gallery, 300 animals": {
+   "gallery_share_dog": 0.5033333333333333,
+   "site model (8-bit DINOv2 + head)": {
+    "same_species_top6": [
+     0.8913913913913913,
+     0.8805472138805472,
+     0.9017350684017351
+    ],
+    "same_species_top1": [
+     0.934934934934935,
+     0.918918918918919,
+     0.94994994994995
+    ],
+    "same_species_cats": 0.7983539094650205,
+    "same_species_dogs": 0.9360493827160493,
+    "same_species_as_shown_on_site": [
+     0.8420086753420086,
+     0.8298256589923256,
+     0.8541916916916917
+    ],
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.14590347923681254,
+     0.12906846240179573,
+     0.16442199775533106
+    ],
+    "same_breed_any_of_top6": [
+     0.5791245791245792,
+     0.5251683501683502,
+     0.632996632996633
+    ],
+    "same_breed_chance": 0.00818181818181818,
+    "breed_queries": 297,
+    "breeds_present": 11
+   },
+   "8-bit DINOv2 as published": {
+    "same_species_top6": [
+     0.9474474474474475,
+     0.9392726059392726,
+     0.9554596262929596
+    ],
+    "same_species_top1": [
+     0.968968968968969,
+     0.9569569569569569,
+     0.97997997997998
+    ],
+    "same_species_cats": 0.9799382716049383,
+    "same_species_dogs": 0.9318518518518518,
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.15488215488215487,
+     0.13692480359147025,
+     0.17452300785634117
+    ],
+    "same_breed_any_of_top6": [
+     0.5925925925925926,
+     0.5387205387205387,
+     0.6498316498316499
+    ],
+    "same_breed_chance": 0.00818181818181818,
+    "breed_queries": 297,
+    "breeds_present": 11
+   },
+   "colour histogram": {
+    "same_species_top6": [
+     0.5316983650316984,
+     0.5181806806806807,
+     0.5453787120453787
+    ],
+    "same_species_top1": [
+     0.5445445445445446,
+     0.5145145145145145,
+     0.5755755755755756
+    ],
+    "same_species_cats": 0.49639917695473246,
+    "same_species_dogs": 0.5486419753086419,
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.003928170594837261,
+     0.0011223344556677889,
+     0.007295173961840628
+    ],
+    "same_breed_any_of_top6": [
+     0.02356902356902357,
+     0.006734006734006734,
+     0.04377104377104377
+    ],
+    "same_breed_chance": 0.00818181818181818,
+    "breed_queries": 297,
+    "breeds_present": 11
+   }
+  },
+  "all adoption-test animals with a photo, 3858": {
+   "gallery_share_dog": 0.5251425609123899,
+   "site model (8-bit DINOv2 + head)": {
+    "same_species_top6": [
+     0.9551217884551219,
+     0.9456122789456123,
+     0.963797130463797
+    ],
+    "same_species_top1": [
+     0.9619619619619619,
+     0.948948948948949,
+     0.973973973973974
+    ],
+    "same_species_cats": 0.9207818930041152,
+    "same_species_dogs": 0.9716049382716049,
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.19556677890011223,
+     0.17396184062850728,
+     0.21829405162738494
+    ],
+    "same_breed_any_of_top6": [
+     0.4764309764309764,
+     0.43602693602693604,
+     0.5151515151515151
+    ],
+    "same_breed_chance": 0.0030161647579999055,
+    "breed_queries": 594,
+    "breeds_present": 22
+   },
+   "8-bit DINOv2 as published": {
+    "same_species_top6": [
+     0.9703036369703036,
+     0.9622956289622957,
+     0.977977977977978
+    ],
+    "same_species_top1": [
+     0.970970970970971,
+     0.95995995995996,
+     0.980980980980981
+    ],
+    "same_species_cats": 0.9593621399176956,
+    "same_species_dogs": 0.9755555555555555,
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.22502805836139167,
+     0.20229377104377103,
+     0.24915824915824916
+    ],
+    "same_breed_any_of_top6": [
+     0.5353535353535354,
+     0.494949494949495,
+     0.5757575757575758
+    ],
+    "same_breed_chance": 0.0030161647579999055,
+    "breed_queries": 594,
+    "breeds_present": 22
+   },
+   "colour histogram": {
+    "same_species_top6": [
+     0.5623957290623957,
+     0.547877043710377,
+     0.5767434100767433
+    ],
+    "same_species_top1": [
+     0.5705705705705706,
+     0.5405405405405406,
+     0.6006006006006006
+    ],
+    "same_species_cats": 0.47273662551440326,
+    "same_species_dogs": 0.605432098765432,
+    "same_breed_top6_mapped_breeds_present_in_gallery": [
+     0.004489337822671156,
+     0.0022446689113355778,
+     0.006734006734006734
+    ],
+    "same_breed_any_of_top6": [
+     0.025252525252525252,
+     0.013468013468013467,
+     0.03872053872053872
+    ],
+    "same_breed_chance": 0.0030161647579999055,
+    "breed_queries": 594,
+    "breeds_present": 22
+   }
+  }
+ },
+ "pet_check": {
+  "starter photos only": {
+   "C": 0.1,
+   "threshold": 0.4907993674278259,
+   "validation_non_pets_accepted": 0.0,
+   "held_out": {
+    "pets refused: starter photos, fold 0 (500)": [
+     0.036,
+     0.02,
+     0.054
+    ],
+    "pets refused: Open Images cats and dogs (168)": [
+     0.5654761904761905,
+     0.4880952380952381,
+     0.6369047619047619
+    ],
+    "pets refused: Oxford pets, never trained on (999)": [
+     0.6186186186186187,
+     0.5895895895895896,
+     0.6476476476476476
+    ],
+    "non-pets accepted: all (299)": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "non-pets accepted: other animals (78)": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "non-pets accepted: no animal (221)": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "starter photos + Open Images cats and dogs (shipped)": {
+   "C": 1.0,
+   "threshold": 0.5013874769210815,
+   "validation_non_pets_accepted": 0.0,
+   "held_out": {
+    "pets refused: starter photos, fold 0 (500)": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pets refused: Open Images cats and dogs (168)": [
+     0.041666666666666664,
+     0.017857142857142856,
+     0.07142857142857142
+    ],
+    "pets refused: Oxford pets, never trained on (999)": [
+     0.04004004004004004,
+     0.029004004004004005,
+     0.05205205205205205
+    ],
+    "non-pets accepted: all (299)": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "non-pets accepted: other animals (78)": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "non-pets accepted: no animal (221)": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "alternative: best gallery similarity, no training": {
+   "threshold": 0.3379663825035095,
+   "Oxford pets refused": 0.06606606606606606,
+   "starter pets fold 0 refused": 0.004,
+   "non-pets accepted": 0.010033444816053512
+  }
+ },
+ "species_guess_accuracy": {
+  "Oxford pets, never trained on (999)": [
+   0.996996996996997,
+   0.992992992992993,
+   1.0
+  ],
+  "Open Images cats and dogs (168)": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "starter photos, fold 0 (500)": [
+   0.992,
+   0.984,
+   0.998
+  ]
+ },
+ "visitor_with_species_filter": {
+  "site gallery, 300 animals": {
+   "same_species_top6": [
+    0.996996996996997,
+    0.992992992992993,
+    1.0
+   ],
+   "same_breed_top6": [
+    0.15544332210998876,
+    0.13692480359147027,
+    0.1750841750841751
+   ],
+   "same_breed_any_of_top6": [
+    0.5925925925925926,
+    0.5387205387205387,
+    0.6498316498316499
+   ],
+   "breed_queries": 297
+  },
+  "all adoption-test animals with a photo, 3858": {
+   "same_species_top6": [
+    0.996996996996997,
+    0.992992992992993,
+    1.0
+   ],
+   "same_breed_top6": [
+    0.22615039281705945,
+    0.20286195286195285,
+    0.2502805836139169
+   ],
+   "same_breed_any_of_top6": [
+    0.5387205387205387,
+    0.4983164983164983,
+    0.5791245791245792
+   ],
+   "breed_queries": 594
+  }
+ }
+}

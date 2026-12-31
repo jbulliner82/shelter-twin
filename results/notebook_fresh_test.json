@@ -1,0 +1,17 @@
+{
+ "folder_search": [
+  "competitions/petfinder-ai-fur-good",
+  "datasets/someone/shelter-twin-small-files"
+ ],
+ "folds_from_scratch": {
+  "seconds": 42.3,
+  "threads": 32,
+  "same_as_saved_folds_of_record": true
+ },
+ "folds_second_time_seconds": 0.1,
+ "embedding_step": {
+  "notebook_said": "computed 96 embeddings on cpu in 0.0 minutes",
+  "photos": 96,
+  "min_cosine_with_saved": 1.0
+ }
+}

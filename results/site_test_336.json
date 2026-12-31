@@ -1,0 +1,66 @@
+{
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+ "crossOriginIsolated": false,
+ "steps": [],
+ "model": "model/tmp_336_int8.onnx",
+ "model_load_ms": 312.90000000596046,
+ "huge_image": {
+  "bytes": 144268,
+  "ms": 452.59999999403954,
+  "embedding_length": 384
+ },
+ "page_flow": {
+  "status": "Cannot set properties of null (setting 'textContent')",
+  "cards": 0,
+  "how": "",
+  "first_card": ""
+ },
+ "non_image_message": "That file is not a picture. Please choose a photo (JPEG, PNG or WebP).",
+ "broken_image_message": "We could not read that picture. Please try a different photo (JPEG, PNG or WebP).",
+ "model_failure_message": "Could not download the matching model (404).",
+ "ok": true,
+ "requests_404": [
+  "\"GET /favicon.ico HTTP/1.1\" 404 -",
+  "\"GET /model/missing.onnx HTTP/1.1\" 404 -"
+ ],
+ "cross_origin_requests": "none possible to observe here; the page only names relative URLs",
+ "images": [
+  {
+   "file": "starter test photo 1",
+   "ms_runs": [
+    436.6,
+    384.6,
+    385.7,
+    376.1
+   ],
+   "cosine_browser_vs_python_8bit_own_resize": 0.985161304473877,
+   "cosine_browser_vs_python_full_precision_own_resize": 0.985161304473877
+  },
+  {
+   "file": "starter test photo 2",
+   "ms_runs": [
+    375.9,
+    375.9,
+    375.9,
+    376.2
+   ],
+   "cosine_browser_vs_python_8bit_own_resize": 0.9931308031082153,
+   "cosine_browser_vs_python_full_precision_own_resize": 0.9931308031082153
+  }
+ ],
+ "same_pixels": [
+  {
+   "file": "starter test photo 1",
+   "ms": 372.3,
+   "cosine_browser_vs_python_8bit": 0.9897266030311584,
+   "max_abs_difference": 0.021894073113799095
+  },
+  {
+   "file": "starter test photo 2",
+   "ms": 372.8,
+   "cosine_browser_vs_python_8bit": 0.9944216012954712,
+   "max_abs_difference": 0.016705995425581932
+  }
+ ],
+ "cosine_between_the_two_photos_python": 0.18746314942836761
+}

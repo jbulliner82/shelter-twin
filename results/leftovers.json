@@ -1,0 +1,479 @@
+{
+ "wait_by_subgroup": {
+  "all": {
+   "animals": 14993,
+   "still_waiting_share": 0.2799306342960048,
+   "kappa": 0.41710261999172904,
+   "pr_auc": 0.558034892670625,
+   "brier": 0.1648763287638834,
+   "mean_predicted": 0.28928054820672694,
+   "predicted_minus_actual": 0.009349913910722152,
+   "calibration_error": 0.01452585767604879
+  },
+  "species": {
+   "dog": {
+    "animals": 8132,
+    "still_waiting_share": 0.29685194294146583,
+    "kappa": 0.42355960787407787,
+    "pr_auc": 0.5896331895318693,
+    "brier": 0.1670973458149357,
+    "mean_predicted": 0.3089167747626436,
+    "predicted_minus_actual": 0.01206483182117779,
+    "calibration_error": 0.018633768368218444
+   },
+   "cat": {
+    "animals": 6861,
+    "still_waiting_share": 0.25987465384054803,
+    "kappa": 0.39116206497709416,
+    "pr_auc": 0.5091875186220582,
+    "brier": 0.1622438683850527,
+    "mean_predicted": 0.2660067113968283,
+    "predicted_minus_actual": 0.006132057556280268,
+    "calibration_error": 0.016487723991180238
+   }
+  },
+  "age": {
+   "0-2 months": {
+    "animals": 5986,
+    "still_waiting_share": 0.1667223521550284,
+    "kappa": 0.3165701188432788,
+    "pr_auc": 0.3956564672875345,
+    "brier": 0.12192643148897597,
+    "mean_predicted": 0.17796047637944104,
+    "predicted_minus_actual": 0.011238124224412643,
+    "calibration_error": 0.012043755855154142
+   },
+   "3-5 months": {
+    "animals": 3670,
+    "still_waiting_share": 0.276566757493188,
+    "kappa": 0.33376076721926007,
+    "pr_auc": 0.4907402135212602,
+    "brier": 0.1782455414743042,
+    "mean_predicted": 0.2878385739118098,
+    "predicted_minus_actual": 0.011271816418621794,
+    "calibration_error": 0.024011675662773947
+   },
+   "1-2 years": {
+    "animals": 2374,
+    "still_waiting_share": 0.43218197135636055,
+    "kappa": 0.4131678960459261,
+    "pr_auc": 0.6463164757569954,
+    "brier": 0.2066742692403215,
+    "mean_predicted": 0.44713393007955354,
+    "predicted_minus_actual": 0.014951958723192993,
+    "calibration_error": 0.02873055909971412
+   },
+   "6-11 months": {
+    "animals": 1588,
+    "still_waiting_share": 0.4086901763224181,
+    "kappa": 0.3469329787175559,
+    "pr_auc": 0.5736125959819998,
+    "brier": 0.21855222571444624,
+    "mean_predicted": 0.4142111606813781,
+    "predicted_minus_actual": 0.005520984358959979,
+    "calibration_error": 0.040417917920039764
+   },
+   "3 years and over": {
+    "animals": 1375,
+    "still_waiting_share": 0.37018181818181817,
+    "kappa": 0.4686396864472543,
+    "pr_auc": 0.6645881519250617,
+    "brier": 0.18201628468518782,
+    "mean_predicted": 0.36093164234828556,
+    "predicted_minus_actual": -0.009250175833532603,
+    "calibration_error": 0.030990004201310213
+   }
+  },
+  "state": {
+   "Selangor": {
+    "animals": 8714,
+    "still_waiting_share": 0.24695891668579298,
+    "kappa": 0.4108673339772293,
+    "pr_auc": 0.5080754703239505,
+    "brier": 0.15529799413412965,
+    "mean_predicted": 0.2584508399005036,
+    "predicted_minus_actual": 0.011491923214710625,
+    "calibration_error": 0.014862323041781846
+   },
+   "Kuala Lumpur": {
+    "animals": 3845,
+    "still_waiting_share": 0.31001300390117037,
+    "kappa": 0.4077093468554369,
+    "pr_auc": 0.6066684494219615,
+    "brier": 0.1711772409164144,
+    "mean_predicted": 0.3142386096686444,
+    "predicted_minus_actual": 0.00422560576747405,
+    "calibration_error": 0.01633542989664221
+   },
+   "Pulau Pinang": {
+    "animals": 843,
+    "still_waiting_share": 0.35587188612099646,
+    "kappa": 0.4584988772598919,
+    "pr_auc": 0.6527999454662259,
+    "brier": 0.1794556475639776,
+    "mean_predicted": 0.3725084398418725,
+    "predicted_minus_actual": 0.016636553720876024,
+    "calibration_error": 0.031154932679275403
+   },
+   "all other states": {
+    "animals": 664,
+    "still_waiting_share": 0.42168674698795183,
+    "kappa": 0.42586013886462315,
+    "pr_auc": 0.6594320175520456,
+    "brier": 0.20313492933511326,
+    "mean_predicted": 0.3860565856857802,
+    "predicted_minus_actual": -0.035630161302171615,
+    "calibration_error": 0.05780599721051397
+   },
+   "Johor": {
+    "animals": 507,
+    "still_waiting_share": 0.2603550295857988,
+    "kappa": 0.39240701154339463,
+    "pr_auc": 0.5185786601957149,
+    "brier": 0.16645744438130597,
+    "mean_predicted": 0.3085425991884768,
+    "predicted_minus_actual": 0.048187569602678004,
+    "calibration_error": 0.055764555168209724
+   },
+   "Perak": {
+    "animals": 420,
+    "still_waiting_share": 0.3357142857142857,
+    "kappa": 0.23609293193717273,
+    "pr_auc": 0.4979126268878032,
+    "brier": 0.21426418255289087,
+    "mean_predicted": 0.3571378588664679,
+    "predicted_minus_actual": 0.02142357315218224,
+    "calibration_error": 0.09386289000469364
+   }
+  },
+  "rescuer's listings": {
+   "21 and over": {
+    "animals": 4359,
+    "still_waiting_share": 0.17687543014452856,
+    "kappa": 0.39890499929942425,
+    "pr_auc": 0.49117074089035406,
+    "brier": 0.12510286606229612,
+    "mean_predicted": 0.25672605629355894,
+    "predicted_minus_actual": 0.07985062614903038,
+    "calibration_error": 0.08010772063959508
+   },
+   "2-5": {
+    "animals": 3836,
+    "still_waiting_share": 0.3021376433785193,
+    "kappa": 0.42965472542680816,
+    "pr_auc": 0.5610800193023008,
+    "brier": 0.17548428028320634,
+    "mean_predicted": 0.30077911280872865,
+    "predicted_minus_actual": -0.001358530569790628,
+    "calibration_error": 0.027403449878028913
+   },
+   "1 listing": {
+    "animals": 3783,
+    "still_waiting_share": 0.436690457309014,
+    "kappa": 0.40490854717799296,
+    "pr_auc": 0.6684608091501744,
+    "brier": 0.21766072391051514,
+    "mean_predicted": 0.33693303741378505,
+    "predicted_minus_actual": -0.09975741989522896,
+    "calibration_error": 0.10037683884728571
+   },
+   "6-20": {
+    "animals": 3015,
+    "still_waiting_share": 0.20398009950248755,
+    "kappa": 0.4059408753125443,
+    "pr_auc": 0.45001289147087986,
+    "brier": 0.14265312977495745,
+    "mean_predicted": 0.26192637565810994,
+    "predicted_minus_actual": 0.057946276155622395,
+    "calibration_error": 0.057946276155622416
+   }
+  },
+  "listing type": {
+   "single animal": {
+    "animals": 11565,
+    "still_waiting_share": 0.2663207955036749,
+    "kappa": 0.4174624837050682,
+    "pr_auc": 0.5388020976947933,
+    "brier": 0.16108925624937218,
+    "mean_predicted": 0.28023117346029686,
+    "predicted_minus_actual": 0.013910377956621978,
+    "calibration_error": 0.017089323734546327
+   },
+   "group listing": {
+    "animals": 3428,
+    "still_waiting_share": 0.3258459743290548,
+    "kappa": 0.4065417089625688,
+    "pr_auc": 0.6093017803796522,
+    "brier": 0.1776527271391231,
+    "mean_predicted": 0.3198103086916932,
+    "predicted_minus_actual": -0.006035665637361631,
+    "calibration_error": 0.016156333350521992
+   }
+  },
+  "weakest_by_kappa": [
+   [
+    "state",
+    "Perak",
+    0.236
+   ],
+   [
+    "age",
+    "0-2 months",
+    0.317
+   ],
+   [
+    "age",
+    "3-5 months",
+    0.334
+   ],
+   [
+    "age",
+    "6-11 months",
+    0.347
+   ]
+  ],
+  "worst_calibrated": [
+   [
+    "rescuer's listings",
+    "1 listing",
+    -0.1
+   ],
+   [
+    "rescuer's listings",
+    "21 and over",
+    0.08
+   ],
+   [
+    "rescuer's listings",
+    "6-20",
+    0.058
+   ],
+   [
+    "state",
+    "Johor",
+    0.048
+   ]
+  ]
+ },
+ "time_check": {
+  "date_like_columns_in_adoption_train": [],
+  "columns": [
+   "Type",
+   "Name",
+   "Age",
+   "Breed1",
+   "Breed2",
+   "Gender",
+   "Color1",
+   "Color2",
+   "Color3",
+   "MaturitySize",
+   "FurLength",
+   "Vaccinated",
+   "Dewormed",
+   "Sterilized",
+   "Health",
+   "Quantity",
+   "Fee",
+   "State",
+   "RescuerID",
+   "VideoAmt",
+   "Description",
+   "PetID",
+   "PhotoAmt",
+   "AdoptionSpeed",
+   "fold"
+  ],
+  "verdict": "no date or order field"
+ },
+ "colour_and_fur": {
+  "colour histogram only": {
+   "visitor_tuning": {
+    "half": "tuning",
+    "queries": 518,
+    "breed_queries": 308,
+    "same_species_top6": [
+     0.5608108108108109,
+     0.5405324967824968,
+     0.581081081081081
+    ],
+    "same_species_chance": 0.508833872753002,
+    "same_breed_top6": [
+     0.0037878787878787876,
+     0.0010822510822510823,
+     0.007034632034632034
+    ],
+    "same_breed_chance": 0.0030161647579999055
+   },
+   "starter_fold1": {
+    "Breed1": {
+     "queries": 288,
+     "share": [
+      0.017361111111111112,
+      0.010416666666666666,
+      0.025694444444444447
+     ],
+     "chance": 0.010206182399213374
+    },
+    "Color1": {
+     "queries": 2261,
+     "share": [
+      0.3692171605484299,
+      0.3571848739495799,
+      0.3816010614772225
+     ],
+     "chance": 0.32191723452305937
+    },
+    "FurLength": {
+     "queries": 2261,
+     "share": [
+      0.5153471915081823,
+      0.5041132242370633,
+      0.5269349845201239
+     ],
+     "chance": 0.49792988457609405
+    },
+    "MaturitySize": {
+     "queries": 2261,
+     "share": [
+      0.5442724458204334,
+      0.5314440513047324,
+      0.5570986289252543
+     ],
+     "chance": 0.5304266653098128
+    },
+    "mean_of_four": 0.36154947724703923
+   }
+  },
+  "colour + fur texture": {
+   "visitor_tuning": {
+    "half": "tuning",
+    "queries": 518,
+    "breed_queries": 308,
+    "same_species_top6": [
+     0.6032818532818532,
+     0.5826898326898328,
+     0.625168918918919
+    ],
+    "same_species_chance": 0.508833872753002,
+    "same_breed_top6": [
+     0.003787878787878788,
+     0.0010822510822510823,
+     0.007034632034632034
+    ],
+    "same_breed_chance": 0.0030161647579999055
+   },
+   "starter_fold1": {
+    "Breed1": {
+     "queries": 288,
+     "share": [
+      0.01597222222222222,
+      0.009722222222222222,
+      0.023611111111111114
+     ],
+     "chance": 0.010206182399213374
+    },
+    "Color1": {
+     "queries": 2261,
+     "share": [
+      0.3717823971693941,
+      0.3596638655462185,
+      0.3843454223794781
+     ],
+     "chance": 0.32191723452305937
+    },
+    "FurLength": {
+     "queries": 2261,
+     "share": [
+      0.5125165855816011,
+      0.5015457762052189,
+      0.5233082706766917
+     ],
+     "chance": 0.49792988457609405
+    },
+    "MaturitySize": {
+     "queries": 2261,
+     "share": [
+      0.5457762052189297,
+      0.5333038478549316,
+      0.5583392304290137
+     ],
+     "chance": 0.5304266653098128
+    },
+    "mean_of_four": 0.36151185254803675
+   }
+  },
+  "fur texture only": {
+   "visitor_tuning": {
+    "half": "tuning",
+    "queries": 518,
+    "breed_queries": 308,
+    "same_species_top6": [
+     0.6161518661518661,
+     0.5945945945945947,
+     0.638030888030888
+    ],
+    "same_species_chance": 0.508833872753002,
+    "same_breed_top6": [
+     0.00487012987012987,
+     0.0021645021645021645,
+     0.008116883116883116
+    ],
+    "same_breed_chance": 0.0030161647579999055
+   },
+   "starter_fold1": {
+    "Breed1": {
+     "queries": 288,
+     "share": [
+      0.014583333333333337,
+      0.009027777777777779,
+      0.020833333333333336
+     ],
+     "chance": 0.010206182399213374
+    },
+    "Color1": {
+     "queries": 2261,
+     "share": [
+      0.31968155683325966,
+      0.3085360459973463,
+      0.33065015479876164
+     ],
+     "chance": 0.32191723452305937
+    },
+    "FurLength": {
+     "queries": 2261,
+     "share": [
+      0.5038478549314462,
+      0.49269792127377265,
+      0.5145510835913313
+     ],
+     "chance": 0.49792988457609405
+    },
+    "MaturitySize": {
+     "queries": 2261,
+     "share": [
+      0.5419725785050863,
+      0.5291463954002654,
+      0.5553317116320211
+     ],
+     "chance": 0.5304266653098128
+    },
+    "mean_of_four": 0.34502133090078135
+   }
+  },
+  "end_to_end_colour_fur_same_rule": {
+   "same_breed_of_six": [
+    0.007856341189674522,
+    0.0044893378226711555,
+    0.012345679012345678
+   ],
+   "at_least_one_same_breed": [
+    0.04713804713804714,
+    0.026936026936026935,
+    0.07407407407407407
+   ],
+   "same_breed_of_3_closest": 0.012345679012345678,
+   "breed_queries": 297
+  }
+ }
+}

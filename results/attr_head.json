@@ -1,0 +1,2108 @@
+{
+ "definition": "The look-alike score: what we optimise and report from round 5 on. Fixed before any training.\n\nA. Visitor-style (home photos from the Oxford-IIIT Pet set, evaluation only), gallery = the first photo of every\n   adoption-TEST animal with a photo (3,858):\n     - share of the top 6 with the query's species\n     - share of the top 6 with the query's breed (queries whose breed maps to a Breed1 label present in the gallery)\n   The 999 Oxford photos are split once, by breed, seed 2027: a tuning half (14 per breed) and a locked half\n   (13 per breed). Choices use the tuning half. The locked half is reported only for the final pick.\nB. Starter photos, fold 1 (query = an animal's first photo, gallery = one photo per animal, true animal excluded),\n   share of the top 5 with the same:\n     - Breed1, for named-breed queries only (not Mixed Breed, not unknown, not a Domestic Short/Medium/Long Hair\n       catch-all, and no second breed)\n     - Color1, FurLength, MaturitySize (queries where the value is specified)\nPRIMARY number for choices: A, same breed in the top 6, tuning half.\nGUARDS: A same species must not fall by more than 0.005; the mean of the four B shares must not fall by more than 0.01.\nEvery number comes with a 95% range from resampling queries and with its chance level.\n",
+ "training_data": {
+  "train_photos": 34777,
+  "train_animals": 8789,
+  "named_breed_animals": 1247,
+  "named_breed_photos": 4240,
+  "breeds": 116,
+  "breeds_with_under_5_animals": 67,
+  "top5_breeds_share_of_named_animals": 0.382,
+  "largest_breed_animals": 166,
+  "median_animals_per_breed": 3.0
+ },
+ "as_published": {
+  "visitor": {
+   "half": "tuning",
+   "queries": 518,
+   "breed_queries": 308,
+   "same_species_top6": [
+    0.971042471042471,
+    0.9607384169884169,
+    0.9803812741312742
+   ],
+   "same_species_chance": 0.508833872753002,
+   "same_breed_top6": [
+    0.2251082251082251,
+    0.1942505411255411,
+    0.25757575757575757
+   ],
+   "same_breed_chance": 0.0030161647579999055
+  },
+  "starter": {
+   "Breed1": {
+    "queries": 288,
+    "share": [
+     0.22361111111111112,
+     0.19164930555555557,
+     0.2576562499999999
+    ],
+    "chance": 0.010206182399213374
+   },
+   "Color1": {
+    "queries": 2261,
+    "share": [
+     0.5056169836355596,
+     0.49110791685095095,
+     0.5197700132684653
+    ],
+    "chance": 0.32191723452305937
+   },
+   "FurLength": {
+    "queries": 2261,
+    "share": [
+     0.5839893852277753,
+     0.5716032728881026,
+     0.5961985846970367
+    ],
+    "chance": 0.49792988457609405
+   },
+   "MaturitySize": {
+    "queries": 2261,
+    "share": [
+     0.5940734188412207,
+     0.5809818664307828,
+     0.6079610791685095
+    ],
+    "chance": 0.5304266653098128
+   },
+   "mean_of_four": 0.4768227247039167
+  },
+  "same_animal_r1": 0.43343653250773995,
+  "same_animal_hard_r1": 0.2612732095490716
+ },
+ "runs": {
+  "same_animal_seed0": {
+   "100": {
+    "visitor_breed": 0.2424242424242424,
+    "visitor_species": 0.9568854568854569,
+    "starter_mean4": 0.48639083923042903,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5002211410880142,
+    "same_animal_hard_r1": 0.3183023872679045,
+    "loss": 1.501935601234436
+   },
+   "200": {
+    "visitor_breed": 0.23376623376623376,
+    "visitor_species": 0.9601029601029601,
+    "starter_mean4": 0.4880959291611381,
+    "starter_breed": 0.24791666666666667,
+    "same_animal_r1": 0.5196815568332597,
+    "same_animal_hard_r1": 0.33421750663129973,
+    "loss": 1.2831847667694092
+   },
+   "300": {
+    "visitor_breed": 0.23430735930735938,
+    "visitor_species": 0.9607464607464608,
+    "starter_mean4": 0.4864129533392304,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5294117647058824,
+    "same_animal_hard_r1": 0.33554376657824936,
+    "loss": 1.3364205360412598
+   },
+   "400": {
+    "visitor_breed": 0.23214285714285715,
+    "visitor_species": 0.9597812097812098,
+    "starter_mean4": 0.4861000540567104,
+    "starter_breed": 0.24444444444444446,
+    "same_animal_r1": 0.5409111012826183,
+    "same_animal_hard_r1": 0.34880636604774534,
+    "loss": 1.1270291805267334
+   },
+   "500": {
+    "visitor_breed": 0.22564935064935066,
+    "visitor_species": 0.9601029601029601,
+    "starter_mean4": 0.4869304849132635,
+    "starter_breed": 0.2465277777777778,
+    "same_animal_r1": 0.541795665634675,
+    "same_animal_hard_r1": 0.35278514588859416,
+    "loss": 1.121281623840332
+   },
+   "600": {
+    "visitor_breed": 0.22997835497835498,
+    "visitor_species": 0.9604247104247104,
+    "starter_mean4": 0.48599608703130376,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5444493586908448,
+    "same_animal_hard_r1": 0.35013262599469497,
+    "loss": 1.2344911098480225
+   },
+   "700": {
+    "visitor_breed": 0.2305194805194805,
+    "visitor_species": 0.9613899613899614,
+    "starter_mean4": 0.487483337633299,
+    "starter_breed": 0.2465277777777778,
+    "same_animal_r1": 0.5493144626271561,
+    "same_animal_hard_r1": 0.34880636604774534,
+    "loss": 1.0931755304336548
+   },
+   "800": {
+    "visitor_breed": 0.22943722943722944,
+    "visitor_species": 0.9617117117117117,
+    "starter_mean4": 0.4878470686520222,
+    "starter_breed": 0.24444444444444446,
+    "same_animal_r1": 0.5568332596196374,
+    "same_animal_hard_r1": 0.3620689655172414,
+    "loss": 1.0283055305480957
+   },
+   "900": {
+    "visitor_breed": 0.22781385281385283,
+    "visitor_species": 0.962998712998713,
+    "starter_mean4": 0.4859739729225024,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5537372843874392,
+    "same_animal_hard_r1": 0.356763925729443,
+    "loss": 1.1432018280029297
+   },
+   "1000": {
+    "visitor_breed": 0.22781385281385283,
+    "visitor_species": 0.962033462033462,
+    "starter_mean4": 0.4854851589758711,
+    "starter_breed": 0.23888888888888887,
+    "same_animal_r1": 0.5528527200353825,
+    "same_animal_hard_r1": 0.356763925729443,
+    "loss": 1.0390188694000244
+   },
+   "1100": {
+    "visitor_breed": 0.22673160173160176,
+    "visitor_species": 0.9623552123552124,
+    "starter_mean4": 0.4856112401100791,
+    "starter_breed": 0.24027777777777778,
+    "same_animal_r1": 0.5546218487394958,
+    "same_animal_hard_r1": 0.356763925729443,
+    "loss": 1.1066431999206543
+   },
+   "1200": {
+    "visitor_breed": 0.22619047619047622,
+    "visitor_species": 0.9613899613899614,
+    "starter_mean4": 0.485983878200403,
+    "starter_breed": 0.24097222222222225,
+    "same_animal_r1": 0.5550641309155241,
+    "same_animal_hard_r1": 0.35543766578249336,
+    "loss": 1.0952239036560059
+   },
+   "1300": {
+    "visitor_breed": 0.22564935064935066,
+    "visitor_species": 0.9613899613899614,
+    "starter_mean4": 0.4855891260012777,
+    "starter_breed": 0.24027777777777778,
+    "same_animal_r1": 0.5550641309155241,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.0336432456970215
+   },
+   "1400": {
+    "visitor_breed": 0.22564935064935066,
+    "visitor_species": 0.9613899613899614,
+    "starter_mean4": 0.4857881529804905,
+    "starter_breed": 0.24027777777777778,
+    "same_animal_r1": 0.5555064130915525,
+    "same_animal_hard_r1": 0.35543766578249336,
+    "loss": 1.1758912801742554
+   },
+   "1500": {
+    "visitor_breed": 0.22564935064935066,
+    "visitor_species": 0.9623552123552124,
+    "starter_mean4": 0.485766038871689,
+    "starter_breed": 0.24027777777777778,
+    "same_animal_r1": 0.5555064130915525,
+    "same_animal_hard_r1": 0.35543766578249336,
+    "loss": 1.0679645538330078
+   }
+  },
+  "same_animal_seed1": {
+   "100": {
+    "visitor_breed": 0.2451298701298701,
+    "visitor_species": 0.9572072072072073,
+    "starter_mean4": 0.48696250429996557,
+    "starter_breed": 0.24444444444444446,
+    "same_animal_r1": 0.502874834144184,
+    "same_animal_hard_r1": 0.3196286472148541,
+    "loss": 1.4788849353790283
+   },
+   "200": {
+    "visitor_breed": 0.24025974025974026,
+    "visitor_species": 0.9601029601029601,
+    "starter_mean4": 0.4868100090913558,
+    "starter_breed": 0.2486111111111111,
+    "same_animal_r1": 0.5152587350729766,
+    "same_animal_hard_r1": 0.3222811671087533,
+    "loss": 1.2433916330337524
+   },
+   "300": {
+    "visitor_breed": 0.23376623376623376,
+    "visitor_species": 0.9607464607464608,
+    "starter_mean4": 0.4881932926679444,
+    "starter_breed": 0.2506944444444445,
+    "same_animal_r1": 0.5280849181777975,
+    "same_animal_hard_r1": 0.33554376657824936,
+    "loss": 1.250058889389038
+   },
+   "400": {
+    "visitor_breed": 0.2288961038961039,
+    "visitor_species": 0.9591377091377092,
+    "starter_mean4": 0.48825072792274804,
+    "starter_breed": 0.24791666666666667,
+    "same_animal_r1": 0.5378151260504201,
+    "same_animal_hard_r1": 0.3448275862068966,
+    "loss": 1.2067387104034424
+   },
+   "500": {
+    "visitor_breed": 0.22835497835497834,
+    "visitor_species": 0.9604247104247104,
+    "starter_mean4": 0.4879919621357315,
+    "starter_breed": 0.2465277777777778,
+    "same_animal_r1": 0.5409111012826183,
+    "same_animal_hard_r1": 0.34615384615384615,
+    "loss": 1.2207260131835938
+   },
+   "600": {
+    "visitor_breed": 0.2305194805194805,
+    "visitor_species": 0.9578507078507079,
+    "starter_mean4": 0.48652782384883775,
+    "starter_breed": 0.2381944444444445,
+    "same_animal_r1": 0.5435647943387881,
+    "same_animal_hard_r1": 0.34880636604774534,
+    "loss": 1.3392575979232788
+   },
+   "700": {
+    "visitor_breed": 0.22564935064935066,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.48479962160302725,
+    "starter_breed": 0.23888888888888893,
+    "same_animal_r1": 0.5444493586908448,
+    "same_animal_hard_r1": 0.35013262599469497,
+    "loss": 1.1067261695861816
+   },
+   "800": {
+    "visitor_breed": 0.2224025974025974,
+    "visitor_species": 0.9591377091377091,
+    "starter_mean4": 0.4853491725637623,
+    "starter_breed": 0.23958333333333334,
+    "same_animal_r1": 0.5462184873949579,
+    "same_animal_hard_r1": 0.34615384615384615,
+    "loss": 1.2889199256896973
+   },
+   "900": {
+    "visitor_breed": 0.22402597402597402,
+    "visitor_species": 0.9604247104247104,
+    "starter_mean4": 0.4862393422281193,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5488721804511278,
+    "same_animal_hard_r1": 0.35278514588859416,
+    "loss": 1.1997942924499512
+   },
+   "1000": {
+    "visitor_breed": 0.2224025974025974,
+    "visitor_species": 0.9601029601029599,
+    "starter_mean4": 0.48617630166101533,
+    "starter_breed": 0.24236111111111114,
+    "same_animal_r1": 0.5528527200353825,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.1080641746520996
+   },
+   "1100": {
+    "visitor_breed": 0.22132034632034628,
+    "visitor_species": 0.9594594594594594,
+    "starter_mean4": 0.4872688000638852,
+    "starter_breed": 0.2451388888888889,
+    "same_animal_r1": 0.5519681556833259,
+    "same_animal_hard_r1": 0.35278514588859416,
+    "loss": 1.2291204929351807
+   },
+   "1200": {
+    "visitor_breed": 0.2234848484848485,
+    "visitor_species": 0.9591377091377091,
+    "starter_mean4": 0.4862835704457221,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5528527200353825,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.0977301597595215
+   },
+   "1300": {
+    "visitor_breed": 0.2234848484848485,
+    "visitor_species": 0.9591377091377091,
+    "starter_mean4": 0.48656775210084036,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5537372843874392,
+    "same_animal_hard_r1": 0.35543766578249336,
+    "loss": 1.1126856803894043
+   },
+   "1400": {
+    "visitor_breed": 0.2234848484848485,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.48637202688092784,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5528527200353825,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.1150758266448975
+   },
+   "1500": {
+    "visitor_breed": 0.2234848484848485,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.4864383692073321,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.5528527200353825,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.0718882083892822
+   }
+  },
+  "same_animal_seed2": {
+   "100": {
+    "visitor_breed": 0.2418831168831169,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.4857937582927908,
+    "starter_breed": 0.24375000000000005,
+    "same_animal_r1": 0.5019902697921274,
+    "same_animal_hard_r1": 0.31432360742705573,
+    "loss": 1.5659348964691162
+   },
+   "200": {
+    "visitor_breed": 0.237012987012987,
+    "visitor_species": 0.9620334620334621,
+    "starter_mean4": 0.4866053767998428,
+    "starter_breed": 0.24513888888888888,
+    "same_animal_r1": 0.5148164528969482,
+    "same_animal_hard_r1": 0.3222811671087533,
+    "loss": 1.3815501928329468
+   },
+   "300": {
+    "visitor_breed": 0.2332251082251082,
+    "visitor_species": 0.9610682110682112,
+    "starter_mean4": 0.48687965317706033,
+    "starter_breed": 0.24791666666666667,
+    "same_animal_r1": 0.5258735072976559,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 1.3921701908111572
+   },
+   "400": {
+    "visitor_breed": 0.22781385281385283,
+    "visitor_species": 0.9607464607464608,
+    "starter_mean4": 0.48746452528379774,
+    "starter_breed": 0.24583333333333338,
+    "same_animal_r1": 0.5347191508182221,
+    "same_animal_hard_r1": 0.3421750663129973,
+    "loss": 1.2286076545715332
+   },
+   "500": {
+    "visitor_breed": 0.22727272727272727,
+    "visitor_species": 0.9607464607464606,
+    "starter_mean4": 0.48756188879060397,
+    "starter_breed": 0.24861111111111114,
+    "same_animal_r1": 0.5440070765148165,
+    "same_animal_hard_r1": 0.3541114058355438,
+    "loss": 1.0643436908721924
+   },
+   "600": {
+    "visitor_breed": 0.22619047619047622,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.4866208873900437,
+    "starter_breed": 0.2465277777777778,
+    "same_animal_r1": 0.5444493586908448,
+    "same_animal_hard_r1": 0.34880636604774534,
+    "loss": 1.011207103729248
+   },
+   "700": {
+    "visitor_breed": 0.2251082251082251,
+    "visitor_species": 0.9597812097812097,
+    "starter_mean4": 0.4868641425868593,
+    "starter_breed": 0.2465277777777778,
+    "same_animal_r1": 0.544891640866873,
+    "same_animal_hard_r1": 0.35013262599469497,
+    "loss": 1.1939772367477417
+   },
+   "800": {
+    "visitor_breed": 0.2218614718614719,
+    "visitor_species": 0.9588159588159587,
+    "starter_mean4": 0.4866618138483464,
+    "starter_breed": 0.2472222222222223,
+    "same_animal_r1": 0.5493144626271561,
+    "same_animal_hard_r1": 0.35809018567639256,
+    "loss": 1.2044703960418701
+   },
+   "900": {
+    "visitor_breed": 0.2218614718614719,
+    "visitor_species": 0.9597812097812098,
+    "starter_mean4": 0.48643506744803183,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5510835913312694,
+    "same_animal_hard_r1": 0.35145888594164454,
+    "loss": 0.998931348323822
+   },
+   "1000": {
+    "visitor_breed": 0.22132034632034633,
+    "visitor_species": 0.9594594594594594,
+    "starter_mean4": 0.4859396499828001,
+    "starter_breed": 0.24097222222222225,
+    "same_animal_r1": 0.5532950022114109,
+    "same_animal_hard_r1": 0.35809018567639256,
+    "loss": 1.0105962753295898
+   },
+   "1100": {
+    "visitor_breed": 0.2218614718614719,
+    "visitor_species": 0.9588159588159587,
+    "starter_mean4": 0.48603140817730606,
+    "starter_breed": 0.24027777777777778,
+    "same_animal_r1": 0.5537372843874392,
+    "same_animal_hard_r1": 0.356763925729443,
+    "loss": 1.071103811264038
+   },
+   "1200": {
+    "visitor_breed": 0.2224025974025974,
+    "visitor_species": 0.9594594594594594,
+    "starter_mean4": 0.48687734962406015,
+    "starter_breed": 0.24375000000000005,
+    "same_animal_r1": 0.5559486952675807,
+    "same_animal_hard_r1": 0.363395225464191,
+    "loss": 1.1884984970092773
+   },
+   "1300": {
+    "visitor_breed": 0.22077922077922077,
+    "visitor_species": 0.9594594594594594,
+    "starter_mean4": 0.4864825974249349,
+    "starter_breed": 0.24305555555555555,
+    "same_animal_r1": 0.556390977443609,
+    "same_animal_hard_r1": 0.36074270557029176,
+    "loss": 1.2383508682250977
+   },
+   "1400": {
+    "visitor_breed": 0.22077922077922077,
+    "visitor_species": 0.9591377091377091,
+    "starter_mean4": 0.4868331214064573,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5568332596196374,
+    "same_animal_hard_r1": 0.36074270557029176,
+    "loss": 1.0425947904586792
+   },
+   "1500": {
+    "visitor_breed": 0.22077922077922077,
+    "visitor_species": 0.9591377091377091,
+    "starter_mean4": 0.4868994637328615,
+    "starter_breed": 0.24375000000000002,
+    "same_animal_r1": 0.5568332596196374,
+    "same_animal_hard_r1": 0.36074270557029176,
+    "loss": 1.1243431568145752
+   }
+  },
+  "attribute_seed0": {
+   "100": {
+    "visitor_breed": 0.25216450216450215,
+    "visitor_species": 0.9790862290862291,
+    "starter_mean4": 0.4895201391960293,
+    "starter_breed": 0.25069444444444444,
+    "same_animal_r1": 0.44272445820433437,
+    "same_animal_hard_r1": 0.2718832891246684,
+    "loss": 4.27685546875
+   },
+   "200": {
+    "visitor_breed": 0.26082251082251073,
+    "visitor_species": 0.9803732303732303,
+    "starter_mean4": 0.4925986074254264,
+    "starter_breed": 0.25902777777777775,
+    "same_animal_r1": 0.44095532950022115,
+    "same_animal_hard_r1": 0.2718832891246684,
+    "loss": 4.042423725128174
+   },
+   "300": {
+    "visitor_breed": 0.25162337662337664,
+    "visitor_species": 0.9803732303732304,
+    "starter_mean4": 0.4921817411174996,
+    "starter_breed": 0.25833333333333336,
+    "same_animal_r1": 0.43609022556390975,
+    "same_animal_hard_r1": 0.26525198938992045,
+    "loss": 3.8836984634399414
+   },
+   "400": {
+    "visitor_breed": 0.2494588744588744,
+    "visitor_species": 0.9816602316602316,
+    "starter_mean4": 0.4928309591380412,
+    "starter_breed": 0.2659722222222222,
+    "same_animal_r1": 0.4294559929234852,
+    "same_animal_hard_r1": 0.2546419098143236,
+    "loss": 4.020712852478027
+   },
+   "500": {
+    "visitor_breed": 0.24783549783549777,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49202824770258985,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.42016806722689076,
+    "same_animal_hard_r1": 0.2413793103448276,
+    "loss": 3.8697915077209473
+   },
+   "600": {
+    "visitor_breed": 0.24783549783549783,
+    "visitor_species": 0.9790862290862291,
+    "starter_mean4": 0.4912166291955379,
+    "starter_breed": 0.2659722222222222,
+    "same_animal_r1": 0.4206103494029191,
+    "same_animal_hard_r1": 0.2440318302387268,
+    "loss": 3.6693687438964844
+   },
+   "700": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.979086229086229,
+    "starter_mean4": 0.49199953007518804,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.4179566563467492,
+    "same_animal_hard_r1": 0.24005305039787797,
+    "loss": 3.700946807861328
+   },
+   "800": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9794079794079795,
+    "starter_mean4": 0.4926375374711288,
+    "starter_breed": 0.2694444444444445,
+    "same_animal_r1": 0.41264927023440956,
+    "same_animal_hard_r1": 0.23209549071618038,
+    "loss": 3.6610777378082275
+   },
+   "900": {
+    "visitor_breed": 0.24458874458874452,
+    "visitor_species": 0.9787644787644789,
+    "starter_mean4": 0.49272829745933455,
+    "starter_breed": 0.27361111111111114,
+    "same_animal_r1": 0.41132242370632466,
+    "same_animal_hard_r1": 0.22811671087533156,
+    "loss": 3.839313268661499
+   },
+   "1000": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.4932082043343653,
+    "starter_breed": 0.275,
+    "same_animal_r1": 0.4117647058823529,
+    "same_animal_hard_r1": 0.23209549071618038,
+    "loss": 3.79438853263855
+   },
+   "1100": {
+    "visitor_breed": 0.24458874458874458,
+    "visitor_species": 0.9790862290862291,
+    "starter_mean4": 0.4941525074942258,
+    "starter_breed": 0.27638888888888885,
+    "same_animal_r1": 0.4091110128261831,
+    "same_animal_hard_r1": 0.22944297082228116,
+    "loss": 3.7010743618011475
+   },
+   "1200": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49395348051501303,
+    "starter_breed": 0.27638888888888885,
+    "same_animal_r1": 0.4073418841220699,
+    "same_animal_hard_r1": 0.22679045092838196,
+    "loss": 3.88832426071167
+   },
+   "1300": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49544073111700815,
+    "starter_breed": 0.2798611111111111,
+    "same_animal_r1": 0.40601503759398494,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.528806209564209
+   },
+   "1400": {
+    "visitor_breed": 0.24458874458874458,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.4950869053761855,
+    "starter_breed": 0.2798611111111111,
+    "same_animal_r1": 0.40601503759398494,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.7613847255706787
+   },
+   "1500": {
+    "visitor_breed": 0.24458874458874458,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.4951311335937884,
+    "starter_breed": 0.2798611111111111,
+    "same_animal_r1": 0.40601503759398494,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.7028653621673584
+   }
+  },
+  "attribute_seed1": {
+   "100": {
+    "visitor_breed": 0.24783549783549783,
+    "visitor_species": 0.9803732303732304,
+    "starter_mean4": 0.4903505700525824,
+    "starter_breed": 0.2527777777777778,
+    "same_animal_r1": 0.44272445820433437,
+    "same_animal_hard_r1": 0.27320954907161804,
+    "loss": 4.476821422576904
+   },
+   "200": {
+    "visitor_breed": 0.2602813852813852,
+    "visitor_species": 0.9813384813384814,
+    "starter_mean4": 0.49326763600176915,
+    "starter_breed": 0.26249999999999996,
+    "same_animal_r1": 0.44360902255639095,
+    "same_animal_hard_r1": 0.27055702917771884,
+    "loss": 4.145138263702393
+   },
+   "300": {
+    "visitor_breed": 0.2516233766233766,
+    "visitor_species": 0.9797297297297297,
+    "starter_mean4": 0.49554108924271467,
+    "starter_breed": 0.2680555555555555,
+    "same_animal_r1": 0.4307828394515701,
+    "same_animal_hard_r1": 0.2546419098143236,
+    "loss": 3.9112677574157715
+   },
+   "400": {
+    "visitor_breed": 0.25216450216450215,
+    "visitor_species": 0.9797297297297296,
+    "starter_mean4": 0.49429609563123494,
+    "starter_breed": 0.26944444444444443,
+    "same_animal_r1": 0.4254754533392304,
+    "same_animal_hard_r1": 0.25862068965517243,
+    "loss": 3.821378231048584
+   },
+   "500": {
+    "visitor_breed": 0.24783549783549777,
+    "visitor_species": 0.98005148005148,
+    "starter_mean4": 0.49309863199665827,
+    "starter_breed": 0.2701388888888889,
+    "same_animal_r1": 0.4254754533392304,
+    "same_animal_hard_r1": 0.2506631299734748,
+    "loss": 3.756657600402832
+   },
+   "600": {
+    "visitor_breed": 0.24567099567099565,
+    "visitor_species": 0.9787644787644789,
+    "starter_mean4": 0.4916146831539634,
+    "starter_breed": 0.2659722222222222,
+    "same_animal_r1": 0.4175143741707209,
+    "same_animal_hard_r1": 0.23740053050397877,
+    "loss": 3.6640985012054443
+   },
+   "700": {
+    "visitor_breed": 0.2429653679653679,
+    "visitor_species": 0.9794079794079795,
+    "starter_mean4": 0.4909601669615215,
+    "starter_breed": 0.26875,
+    "same_animal_r1": 0.4099955771782397,
+    "same_animal_hard_r1": 0.23076923076923078,
+    "loss": 3.703446865081787
+   },
+   "800": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9797297297297297,
+    "starter_mean4": 0.49030334721607943,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.4099955771782397,
+    "same_animal_hard_r1": 0.22944297082228116,
+    "loss": 3.6989126205444336
+   },
+   "900": {
+    "visitor_breed": 0.2424242424242424,
+    "visitor_species": 0.9797297297297297,
+    "starter_mean4": 0.49139254385964914,
+    "starter_breed": 0.2708333333333333,
+    "same_animal_r1": 0.40778416629809816,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.7793474197387695
+   },
+   "1000": {
+    "visitor_breed": 0.24296536796536794,
+    "visitor_species": 0.9794079794079795,
+    "starter_mean4": 0.4904924689173915,
+    "starter_breed": 0.26944444444444443,
+    "same_animal_r1": 0.40601503759398494,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.8252480030059814
+   },
+   "1100": {
+    "visitor_breed": 0.24134199134199133,
+    "visitor_species": 0.9803732303732304,
+    "starter_mean4": 0.4914743967762543,
+    "starter_breed": 0.27222222222222225,
+    "same_animal_r1": 0.40645731977001326,
+    "same_animal_hard_r1": 0.22679045092838196,
+    "loss": 3.8058438301086426
+   },
+   "1200": {
+    "visitor_breed": 0.24134199134199133,
+    "visitor_species": 0.9797297297297297,
+    "starter_mean4": 0.4922672029338051,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.40468819106590004,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.7017102241516113
+   },
+   "1300": {
+    "visitor_breed": 0.2418831168831169,
+    "visitor_species": 0.9794079794079795,
+    "starter_mean4": 0.4917364643225711,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.40468819106590004,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.7664635181427
+   },
+   "1400": {
+    "visitor_breed": 0.2424242424242424,
+    "visitor_species": 0.9787644787644789,
+    "starter_mean4": 0.4914489809081527,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.40513047324192836,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.742360830307007
+   },
+   "1500": {
+    "visitor_breed": 0.2424242424242424,
+    "visitor_species": 0.9787644787644789,
+    "starter_mean4": 0.4915816655609612,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.40513047324192836,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.778660535812378
+   }
+  },
+  "attribute_seed2": {
+   "100": {
+    "visitor_breed": 0.24945887445887444,
+    "visitor_species": 0.9781209781209781,
+    "starter_mean4": 0.4910139933166249,
+    "starter_breed": 0.2527777777777778,
+    "same_animal_r1": 0.4449358690844759,
+    "same_animal_hard_r1": 0.27984084880636606,
+    "loss": 4.265079498291016
+   },
+   "200": {
+    "visitor_breed": 0.2559523809523809,
+    "visitor_species": 0.9784427284427284,
+    "starter_mean4": 0.49453044375644994,
+    "starter_breed": 0.26666666666666666,
+    "same_animal_r1": 0.4449358690844759,
+    "same_animal_hard_r1": 0.27586206896551724,
+    "loss": 4.092574596405029
+   },
+   "300": {
+    "visitor_breed": 0.251082251082251,
+    "visitor_species": 0.9794079794079794,
+    "starter_mean4": 0.49453274730945007,
+    "starter_breed": 0.27083333333333337,
+    "same_animal_r1": 0.4281291463954003,
+    "same_animal_hard_r1": 0.2625994694960212,
+    "loss": 3.978114128112793
+   },
+   "400": {
+    "visitor_breed": 0.2505411255411255,
+    "visitor_species": 0.9790862290862291,
+    "starter_mean4": 0.49144437380215245,
+    "starter_breed": 0.26458333333333334,
+    "same_animal_r1": 0.4268022998673153,
+    "same_animal_hard_r1": 0.2506631299734748,
+    "loss": 4.14356803894043
+   },
+   "500": {
+    "visitor_breed": 0.24675324675324675,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49231903287630846,
+    "starter_breed": 0.2666666666666667,
+    "same_animal_r1": 0.421937195931004,
+    "same_animal_hard_r1": 0.2453580901856764,
+    "loss": 4.055717945098877
+   },
+   "600": {
+    "visitor_breed": 0.24783549783549777,
+    "visitor_species": 0.979086229086229,
+    "starter_mean4": 0.4916202884662637,
+    "starter_breed": 0.2694444444444445,
+    "same_animal_r1": 0.41707209199469264,
+    "same_animal_hard_r1": 0.23076923076923078,
+    "loss": 3.6710455417633057
+   },
+   "700": {
+    "visitor_breed": 0.24458874458874452,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.4918635436630792,
+    "starter_breed": 0.2694444444444445,
+    "same_animal_r1": 0.41132242370632466,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.6750097274780273
+   },
+   "800": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49341713659147873,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.4117647058823529,
+    "same_animal_hard_r1": 0.22811671087533156,
+    "loss": 3.8304147720336914
+   },
+   "900": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9787644787644788,
+    "starter_mean4": 0.49302798970465384,
+    "starter_breed": 0.27569444444444446,
+    "same_animal_r1": 0.40778416629809816,
+    "same_animal_hard_r1": 0.22281167108753316,
+    "loss": 3.746967077255249
+   },
+   "1000": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9794079794079795,
+    "starter_mean4": 0.49164800788736546,
+    "starter_breed": 0.27291666666666664,
+    "same_animal_r1": 0.41088014153029634,
+    "same_animal_hard_r1": 0.22811671087533156,
+    "loss": 3.5435662269592285
+   },
+   "1100": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.4912875786279425,
+    "starter_breed": 0.2743055555555556,
+    "same_animal_r1": 0.4082264484741265,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.8362789154052734
+   },
+   "1200": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.4927814327485379,
+    "starter_breed": 0.27638888888888885,
+    "same_animal_r1": 0.4073418841220699,
+    "same_animal_hard_r1": 0.22546419098143236,
+    "loss": 3.5603740215301514
+   },
+   "1300": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.4921024988942946,
+    "starter_breed": 0.275,
+    "same_animal_r1": 0.4073418841220699,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.754110336303711
+   },
+   "1400": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.4921909553295002,
+    "starter_breed": 0.275,
+    "same_animal_r1": 0.40778416629809816,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.8311586380004883
+   },
+   "1500": {
+    "visitor_breed": 0.2435064935064935,
+    "visitor_species": 0.9784427284427285,
+    "starter_mean4": 0.49223518354710305,
+    "starter_breed": 0.275,
+    "same_animal_r1": 0.40778416629809816,
+    "same_animal_hard_r1": 0.22413793103448276,
+    "loss": 3.424204111099243
+   }
+  },
+  "mix_seed0": {
+   "100": {
+    "visitor_breed": 0.2543290043290043,
+    "visitor_species": 0.9668597168597169,
+    "starter_mean4": 0.49105392156862737,
+    "starter_breed": 0.25833333333333336,
+    "same_animal_r1": 0.5002211410880142,
+    "same_animal_hard_r1": 0.3169761273209549,
+    "loss": 5.788506507873535
+   },
+   "200": {
+    "visitor_breed": 0.25541125541125537,
+    "visitor_species": 0.9684684684684685,
+    "starter_mean4": 0.4930012684898521,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.5139318885448917,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.792212009429932
+   },
+   "300": {
+    "visitor_breed": 0.25270562770562766,
+    "visitor_species": 0.9700772200772202,
+    "starter_mean4": 0.49392345754091105,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5157010172490049,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.746628761291504
+   },
+   "400": {
+    "visitor_breed": 0.24729437229437226,
+    "visitor_species": 0.9713642213642215,
+    "starter_mean4": 0.4943403238488378,
+    "starter_breed": 0.2694444444444445,
+    "same_animal_r1": 0.5174701459531181,
+    "same_animal_hard_r1": 0.3302387267904509,
+    "loss": 5.66729211807251
+   },
+   "500": {
+    "visitor_breed": 0.24999999999999994,
+    "visitor_species": 0.972972972972973,
+    "starter_mean4": 0.49384160462430593,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.5174701459531181,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.194562911987305
+   },
+   "600": {
+    "visitor_breed": 0.2456709956709956,
+    "visitor_species": 0.9726512226512226,
+    "starter_mean4": 0.49422975330483065,
+    "starter_breed": 0.26944444444444443,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3328912466843501,
+    "loss": 5.11463737487793
+   },
+   "700": {
+    "visitor_breed": 0.24567099567099565,
+    "visitor_species": 0.9707207207207207,
+    "starter_mean4": 0.49249924750602,
+    "starter_breed": 0.2659722222222223,
+    "same_animal_r1": 0.5205661211853162,
+    "same_animal_hard_r1": 0.32891246684350134,
+    "loss": 5.4971604347229
+   },
+   "800": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.971042471042471,
+    "starter_mean4": 0.49224048171900336,
+    "starter_breed": 0.26458333333333334,
+    "same_animal_r1": 0.5227775320654577,
+    "same_animal_hard_r1": 0.33156498673740054,
+    "loss": 5.442087650299072
+   },
+   "900": {
+    "visitor_breed": 0.24621212121212116,
+    "visitor_species": 0.971042471042471,
+    "starter_mean4": 0.49173846073517125,
+    "starter_breed": 0.26319444444444445,
+    "same_animal_r1": 0.524546660769571,
+    "same_animal_hard_r1": 0.33421750663129973,
+    "loss": 5.257587909698486
+   },
+   "1000": {
+    "visitor_breed": 0.2451298701298701,
+    "visitor_species": 0.9713642213642214,
+    "starter_mean4": 0.49170313958916895,
+    "starter_breed": 0.2659722222222223,
+    "same_animal_r1": 0.524546660769571,
+    "same_animal_hard_r1": 0.33156498673740054,
+    "loss": 5.638737201690674
+   },
+   "1100": {
+    "visitor_breed": 0.24567099567099565,
+    "visitor_species": 0.9726512226512227,
+    "starter_mean4": 0.49220185881370093,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3249336870026525,
+    "loss": 5.027721881866455
+   },
+   "1200": {
+    "visitor_breed": 0.24458874458874452,
+    "visitor_species": 0.9723294723294724,
+    "starter_mean4": 0.4919110736399823,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5214506855373728,
+    "same_animal_hard_r1": 0.32360742705570295,
+    "loss": 5.378645896911621
+   },
+   "1300": {
+    "visitor_breed": 0.24458874458874452,
+    "visitor_species": 0.9720077220077221,
+    "starter_mean4": 0.4920249459432896,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.429943084716797
+   },
+   "1400": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9716859716859717,
+    "starter_mean4": 0.4920249459432896,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.380745887756348
+   },
+   "1500": {
+    "visitor_breed": 0.244047619047619,
+    "visitor_species": 0.9716859716859717,
+    "starter_mean4": 0.49198071772568674,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.441028594970703
+   }
+  },
+  "mix_seed1": {
+   "100": {
+    "visitor_breed": 0.25811688311688313,
+    "visitor_species": 0.9662162162162162,
+    "starter_mean4": 0.49238867696201294,
+    "starter_breed": 0.2659722222222222,
+    "same_animal_r1": 0.4940291906236179,
+    "same_animal_hard_r1": 0.3169761273209549,
+    "loss": 5.866025924682617
+   },
+   "200": {
+    "visitor_breed": 0.2581168831168831,
+    "visitor_species": 0.9700772200772201,
+    "starter_mean4": 0.4951928688141924,
+    "starter_breed": 0.2715277777777778,
+    "same_animal_r1": 0.5117204776647502,
+    "same_animal_hard_r1": 0.3222811671087533,
+    "loss": 5.88056755065918
+   },
+   "300": {
+    "visitor_breed": 0.25216450216450215,
+    "visitor_species": 0.9716859716859717,
+    "starter_mean4": 0.4938792293233083,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5196815568332597,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.637236595153809
+   },
+   "400": {
+    "visitor_breed": 0.2505411255411255,
+    "visitor_species": 0.972007722007722,
+    "starter_mean4": 0.4933329801218733,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.5205661211853162,
+    "same_animal_hard_r1": 0.32360742705570295,
+    "loss": 5.4691057205200195
+   },
+   "500": {
+    "visitor_breed": 0.24783549783549783,
+    "visitor_species": 0.972007722007722,
+    "starter_mean4": 0.49482683424246887,
+    "starter_breed": 0.26944444444444443,
+    "same_animal_r1": 0.5183547103051747,
+    "same_animal_hard_r1": 0.3249336870026525,
+    "loss": 5.638504981994629
+   },
+   "600": {
+    "visitor_breed": 0.24891774891774884,
+    "visitor_species": 0.9723294723294723,
+    "starter_mean4": 0.49433141677723713,
+    "starter_breed": 0.2666666666666667,
+    "same_animal_r1": 0.5179124281291464,
+    "same_animal_hard_r1": 0.32360742705570295,
+    "loss": 5.414693355560303
+   },
+   "700": {
+    "visitor_breed": 0.24567099567099565,
+    "visitor_species": 0.9723294723294723,
+    "starter_mean4": 0.4926286303995282,
+    "starter_breed": 0.26666666666666666,
+    "same_animal_r1": 0.5218929677134011,
+    "same_animal_hard_r1": 0.3302387267904509,
+    "loss": 5.332835674285889
+   },
+   "800": {
+    "visitor_breed": 0.24350649350649345,
+    "visitor_species": 0.9723294723294723,
+    "starter_mean4": 0.4928177521008403,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5183547103051747,
+    "same_animal_hard_r1": 0.3302387267904509,
+    "loss": 5.5103254318237305
+   },
+   "900": {
+    "visitor_breed": 0.24188311688311684,
+    "visitor_species": 0.9732947232947232,
+    "starter_mean4": 0.492609818050027,
+    "starter_breed": 0.2659722222222223,
+    "same_animal_r1": 0.5210084033613446,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.637369155883789
+   },
+   "1000": {
+    "visitor_breed": 0.24458874458874458,
+    "visitor_species": 0.9732947232947232,
+    "starter_mean4": 0.4931306513833603,
+    "starter_breed": 0.2680555555555556,
+    "same_animal_r1": 0.5214506855373728,
+    "same_animal_hard_r1": 0.32891246684350134,
+    "loss": 5.402393341064453
+   },
+   "1100": {
+    "visitor_breed": 0.2467532467532467,
+    "visitor_species": 0.9729729729729729,
+    "starter_mean4": 0.4930200808393532,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5218929677134011,
+    "same_animal_hard_r1": 0.3302387267904509,
+    "loss": 4.992498397827148
+   },
+   "1200": {
+    "visitor_breed": 0.24567099567099565,
+    "visitor_species": 0.9723294723294723,
+    "starter_mean4": 0.49252136161482135,
+    "starter_breed": 0.2659722222222222,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.492215633392334
+   },
+   "1300": {
+    "visitor_breed": 0.2462121212121212,
+    "visitor_species": 0.972007722007722,
+    "starter_mean4": 0.49278012740183796,
+    "starter_breed": 0.2673611111111111,
+    "same_animal_r1": 0.5218929677134011,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.199572563171387
+   },
+   "1400": {
+    "visitor_breed": 0.2467532467532467,
+    "visitor_species": 0.9726512226512226,
+    "starter_mean4": 0.49332967836257313,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.225133895874023
+   },
+   "1500": {
+    "visitor_breed": 0.2467532467532467,
+    "visitor_species": 0.9726512226512226,
+    "starter_mean4": 0.49330426249447146,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.400814533233643
+   }
+  },
+  "mix_seed2": {
+   "100": {
+    "visitor_breed": 0.2543290043290043,
+    "visitor_species": 0.9681467181467182,
+    "starter_mean4": 0.49184572951987815,
+    "starter_breed": 0.2638888888888889,
+    "same_animal_r1": 0.497125165855816,
+    "same_animal_hard_r1": 0.3169761273209549,
+    "loss": 6.139959335327148
+   },
+   "200": {
+    "visitor_breed": 0.2527056277056277,
+    "visitor_species": 0.9700772200772202,
+    "starter_mean4": 0.49403402808491814,
+    "starter_breed": 0.26875000000000004,
+    "same_animal_r1": 0.5095090667846086,
+    "same_animal_hard_r1": 0.3196286472148541,
+    "loss": 5.982457160949707
+   },
+   "300": {
+    "visitor_breed": 0.2494588744588744,
+    "visitor_species": 0.9700772200772201,
+    "starter_mean4": 0.4938383028650057,
+    "starter_breed": 0.2680555555555556,
+    "same_animal_r1": 0.5139318885448917,
+    "same_animal_hard_r1": 0.3249336870026525,
+    "loss": 5.720711708068848
+   },
+   "400": {
+    "visitor_breed": 0.25216450216450215,
+    "visitor_species": 0.971042471042471,
+    "starter_mean4": 0.49547474691631044,
+    "starter_breed": 0.26805555555555555,
+    "same_animal_r1": 0.5139318885448917,
+    "same_animal_hard_r1": 0.32625994694960214,
+    "loss": 5.6387457847595215
+   },
+   "500": {
+    "visitor_breed": 0.2510822510822511,
+    "visitor_species": 0.9723294723294723,
+    "starter_mean4": 0.49411027568922306,
+    "starter_breed": 0.26666666666666666,
+    "same_animal_r1": 0.5148164528969482,
+    "same_animal_hard_r1": 0.3209549071618037,
+    "loss": 5.467545986175537
+   },
+   "600": {
+    "visitor_breed": 0.2489177489177489,
+    "visitor_species": 0.9726512226512227,
+    "starter_mean4": 0.4955377874834145,
+    "starter_breed": 0.26875,
+    "same_animal_r1": 0.5170278637770898,
+    "same_animal_hard_r1": 0.3222811671087533,
+    "loss": 5.537938117980957
+   },
+   "700": {
+    "visitor_breed": 0.2489177489177489,
+    "visitor_species": 0.9732947232947233,
+    "starter_mean4": 0.4934346435942798,
+    "starter_breed": 0.26458333333333334,
+    "same_animal_r1": 0.5192392746572313,
+    "same_animal_hard_r1": 0.3275862068965517,
+    "loss": 5.477983474731445
+   },
+   "800": {
+    "visitor_breed": 0.24458874458874452,
+    "visitor_species": 0.972972972972973,
+    "starter_mean4": 0.49235765578161084,
+    "starter_breed": 0.2631944444444445,
+    "same_animal_r1": 0.5205661211853162,
+    "same_animal_hard_r1": 0.33156498673740054,
+    "loss": 5.648436069488525
+   },
+   "900": {
+    "visitor_breed": 0.24621212121212116,
+    "visitor_species": 0.9736164736164736,
+    "starter_mean4": 0.4908704051796158,
+    "starter_breed": 0.25972222222222224,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.33554376657824936,
+    "loss": 5.507040977478027
+   },
+   "1000": {
+    "visitor_breed": 0.24621212121212116,
+    "visitor_species": 0.9732947232947232,
+    "starter_mean4": 0.4924428104575163,
+    "starter_breed": 0.2638888888888889,
+    "same_animal_r1": 0.5223352498894295,
+    "same_animal_hard_r1": 0.3328912466843501,
+    "loss": 5.152768611907959
+   },
+   "1100": {
+    "visitor_breed": 0.2451298701298701,
+    "visitor_species": 0.9736164736164736,
+    "starter_mean4": 0.49238637340901276,
+    "starter_breed": 0.26180555555555557,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.33819628647214856,
+    "loss": 5.082060813903809
+   },
+   "1200": {
+    "visitor_breed": 0.2467532467532467,
+    "visitor_species": 0.9736164736164736,
+    "starter_mean4": 0.49224708523760385,
+    "starter_breed": 0.2631944444444445,
+    "same_animal_r1": 0.5236620964175144,
+    "same_animal_hard_r1": 0.33819628647214856,
+    "loss": 5.609586715698242
+   },
+   "1300": {
+    "visitor_breed": 0.24783549783549777,
+    "visitor_species": 0.9739382239382238,
+    "starter_mean4": 0.49185233303847853,
+    "starter_breed": 0.26249999999999996,
+    "same_animal_r1": 0.5227775320654577,
+    "same_animal_hard_r1": 0.33687002652519893,
+    "loss": 5.708301067352295
+   },
+   "1400": {
+    "visitor_breed": 0.24729437229437226,
+    "visitor_species": 0.9742599742599742,
+    "starter_mean4": 0.4923101258047078,
+    "starter_breed": 0.2638888888888889,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.33687002652519893,
+    "loss": 5.15175724029541
+   },
+   "1500": {
+    "visitor_breed": 0.24783549783549777,
+    "visitor_species": 0.9742599742599742,
+    "starter_mean4": 0.4921774411518993,
+    "starter_breed": 0.2638888888888889,
+    "same_animal_r1": 0.5232198142414861,
+    "same_animal_hard_r1": 0.33687002652519893,
+    "loss": 5.386717319488525
+   }
+  }
+ },
+ "table": [
+  {
+   "mode": "same_animal",
+   "step": 100,
+   "visitor_breed": 0.24314574314574314,
+   "visitor_species": 0.9579579579579579,
+   "starter_mean4": 0.48638236727439516,
+   "starter_breed": 0.2439814814814815,
+   "same_animal_r1": 0.5016954150081085,
+   "same_animal_hard_r1": 0.31741821396993813,
+   "loss": 1.5155851443608601,
+   "visitor_breed_seed_std": 0.0017394752454893251,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 200,
+   "visitor_breed": 0.237012987012987,
+   "visitor_species": 0.9607464607464609,
+   "starter_mean4": 0.4871704383507789,
+   "starter_breed": 0.24722222222222223,
+   "same_animal_r1": 0.5165855816010615,
+   "same_animal_hard_r1": 0.32625994694960214,
+   "loss": 1.3027088642120361,
+   "visitor_breed_seed_std": 0.003246753246753248,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 300,
+   "visitor_breed": 0.23376623376623376,
+   "visitor_species": 0.9608537108537109,
+   "starter_mean4": 0.48716196639474507,
+   "starter_breed": 0.24745370370370376,
+   "same_animal_r1": 0.5277900633937785,
+   "same_animal_hard_r1": 0.33289124668435016,
+   "loss": 1.3262165387471516,
+   "visitor_breed_seed_std": 0.0005411255411255922,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 400,
+   "visitor_breed": 0.2296176046176046,
+   "visitor_species": 0.9598884598884599,
+   "starter_mean4": 0.4872717690877521,
+   "starter_breed": 0.24606481481481482,
+   "same_animal_r1": 0.5378151260504201,
+   "same_animal_hard_r1": 0.3452696728558798,
+   "loss": 1.1874585151672363,
+   "visitor_breed_seed_std": 0.0022528852808075,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 500,
+   "visitor_breed": 0.2270923520923521,
+   "visitor_species": 0.9604247104247104,
+   "starter_mean4": 0.4874947786131996,
+   "starter_breed": 0.24722222222222223,
+   "same_animal_r1": 0.5422379478107032,
+   "same_animal_hard_r1": 0.3510167992926614,
+   "loss": 1.1354504426320393,
+   "visitor_breed_seed_std": 0.0013618027480646984,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 600,
+   "visitor_breed": 0.22889610389610393,
+   "visitor_species": 0.9593522093522093,
+   "starter_mean4": 0.4863815994233951,
+   "starter_breed": 0.2425925925925926,
+   "same_animal_r1": 0.5441545039068258,
+   "same_animal_hard_r1": 0.34924845269672855,
+   "loss": 1.194985270500183,
+   "visitor_breed_seed_std": 0.002358711549534977,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 700,
+   "visitor_breed": 0.2270923520923521,
+   "visitor_species": 0.9603174603174603,
+   "starter_mean4": 0.4863823672743952,
+   "starter_breed": 0.2439814814814815,
+   "same_animal_r1": 0.5462184873949579,
+   "same_animal_hard_r1": 0.34969053934571176,
+   "loss": 1.1312929789225261,
+   "visitor_breed_seed_std": 0.0029802870926872852,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 800,
+   "visitor_breed": 0.22456709956709955,
+   "visitor_species": 0.9598884598884597,
+   "starter_mean4": 0.48661935168804366,
+   "starter_breed": 0.24375000000000005,
+   "same_animal_r1": 0.5507887365472505,
+   "same_animal_hard_r1": 0.35543766578249336,
+   "loss": 1.1738986174265544,
+   "visitor_breed_seed_std": 0.004226325582200559,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 900,
+   "visitor_breed": 0.22456709956709955,
+   "visitor_species": 0.961068211068211,
+   "starter_mean4": 0.4862161275328845,
+   "starter_breed": 0.24328703703703702,
+   "same_animal_r1": 0.5512310187232788,
+   "same_animal_hard_r1": 0.3536693191865606,
+   "loss": 1.1139758229255676,
+   "visitor_breed_seed_std": 0.003012859503695892,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1000,
+   "visitor_breed": 0.22384559884559885,
+   "visitor_species": 0.9605319605319605,
+   "starter_mean4": 0.4858670368732288,
+   "starter_breed": 0.24074074074074078,
+   "same_animal_r1": 0.553000147427392,
+   "same_animal_hard_r1": 0.3563218390804597,
+   "loss": 1.052559773127238,
+   "visitor_breed_seed_std": 0.0034789504909787028,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1100,
+   "visitor_breed": 0.2233044733044733,
+   "visitor_species": 0.9602102102102101,
+   "starter_mean4": 0.4863038161170901,
+   "starter_breed": 0.24189814814814817,
+   "same_animal_r1": 0.5534424296034204,
+   "same_animal_hard_r1": 0.35543766578249336,
+   "loss": 1.135622501373291,
+   "visitor_breed_seed_std": 0.002980287092687304,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1200,
+   "visitor_breed": 0.22402597402597405,
+   "visitor_species": 0.95999570999571,
+   "starter_mean4": 0.4863815994233951,
+   "starter_breed": 0.2425925925925926,
+   "same_animal_r1": 0.5546218487394957,
+   "same_animal_hard_r1": 0.3576480990274094,
+   "loss": 1.1271508534749348,
+   "visitor_breed_seed_std": 0.001951055884991347,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1300,
+   "visitor_breed": 0.2233044733044733,
+   "visitor_species": 0.95999570999571,
+   "starter_mean4": 0.48621315850901764,
+   "starter_breed": 0.24236111111111114,
+   "same_animal_r1": 0.5550641309155241,
+   "same_animal_hard_r1": 0.356763925729443,
+   "loss": 1.128226598103841,
+   "visitor_breed_seed_std": 0.00244007021256651,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1400,
+   "visitor_breed": 0.2233044733044733,
+   "visitor_species": 0.9601029601029601,
+   "starter_mean4": 0.4863311004226252,
+   "starter_breed": 0.2423611111111111,
+   "same_animal_r1": 0.5550641309155241,
+   "same_animal_hard_r1": 0.356763925729443,
+   "loss": 1.1111872990926106,
+   "visitor_breed_seed_std": 0.00244007021256651,
+   "passes_guards": false
+  },
+  {
+   "mode": "same_animal",
+   "step": 1500,
+   "visitor_breed": 0.2233044733044733,
+   "visitor_species": 0.9604247104247104,
+   "starter_mean4": 0.4863679572706275,
+   "starter_breed": 0.2423611111111111,
+   "same_animal_r1": 0.5550641309155241,
+   "same_animal_hard_r1": 0.356763925729443,
+   "loss": 1.0880653063456218,
+   "visitor_breed_seed_std": 0.00244007021256651,
+   "passes_guards": false
+  },
+  {
+   "mode": "attribute",
+   "step": 100,
+   "visitor_breed": 0.2498196248196248,
+   "visitor_species": 0.9791934791934792,
+   "starter_mean4": 0.4902949008550788,
+   "starter_breed": 0.2520833333333334,
+   "same_animal_r1": 0.4434615951643816,
+   "same_animal_hard_r1": 0.2749778956675509,
+   "loss": 4.339585463205974,
+   "visitor_breed_seed_std": 0.0021869328378394883,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 200,
+   "visitor_breed": 0.2590187590187589,
+   "visitor_species": 0.98005148005148,
+   "starter_mean4": 0.4934655623945485,
+   "starter_breed": 0.26273148148148145,
+   "same_animal_r1": 0.4431667403803627,
+   "same_animal_hard_r1": 0.27276746242263483,
+   "loss": 4.093378861745198,
+   "visitor_breed_seed_std": 0.002669308908179788,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 300,
+   "visitor_breed": 0.2514430014430014,
+   "visitor_species": 0.9798369798369798,
+   "starter_mean4": 0.4940851925565548,
+   "starter_breed": 0.2657407407407407,
+   "same_animal_r1": 0.4316674038036267,
+   "same_animal_hard_r1": 0.2608311229000884,
+   "loss": 3.9243601163228354,
+   "visitor_breed_seed_std": 0.0003124189768342425,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 400,
+   "visitor_breed": 0.2507215007215007,
+   "visitor_species": 0.9801587301587301,
+   "starter_mean4": 0.4928571428571429,
+   "starter_breed": 0.26666666666666666,
+   "same_animal_r1": 0.42724458204334365,
+   "same_animal_hard_r1": 0.2546419098143236,
+   "loss": 3.9952197074890137,
+   "visitor_breed_seed_std": 0.001361802748064726,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 500,
+   "visitor_breed": 0.24747474747474743,
+   "visitor_species": 0.9791934791934792,
+   "starter_mean4": 0.49248197085851886,
+   "starter_breed": 0.26805555555555555,
+   "same_animal_r1": 0.42252690549904176,
+   "same_animal_hard_r1": 0.2458001768346596,
+   "loss": 3.8940556844075522,
+   "visitor_breed_seed_std": 0.000624837953668389,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 600,
+   "visitor_breed": 0.24711399711399706,
+   "visitor_species": 0.978978978978979,
+   "starter_mean4": 0.4914838669385883,
+   "starter_breed": 0.26712962962962966,
+   "same_animal_r1": 0.41839893852277754,
+   "same_animal_hard_r1": 0.2374005305039788,
+   "loss": 3.668170928955078,
+   "visitor_breed_seed_std": 0.001249675907336842,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 700,
+   "visitor_breed": 0.2438672438672438,
+   "visitor_species": 0.978978978978979,
+   "starter_mean4": 0.4916077468999296,
+   "starter_breed": 0.26898148148148154,
+   "same_animal_r1": 0.4130915524104379,
+   "same_animal_hard_r1": 0.23209549071618038,
+   "loss": 3.6931344668070474,
+   "visitor_breed_seed_std": 0.0008265829175605734,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 800,
+   "visitor_breed": 0.24368686868686865,
+   "visitor_species": 0.9793007293007293,
+   "starter_mean4": 0.492119340426229,
+   "starter_breed": 0.26990740740740743,
+   "same_animal_r1": 0.41146985109833406,
+   "same_animal_hard_r1": 0.2298850574712644,
+   "loss": 3.7301350434621177,
+   "visitor_breed_seed_std": 0.0003124189768341945,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 900,
+   "visitor_breed": 0.24350649350649345,
+   "visitor_species": 0.9790862290862291,
+   "starter_mean4": 0.4923829436745459,
+   "starter_breed": 0.27337962962962964,
+   "same_animal_r1": 0.4089635854341736,
+   "same_animal_hard_r1": 0.22502210433244918,
+   "loss": 3.7885425885518393,
+   "visitor_breed_seed_std": 0.0010822510822510595,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1000,
+   "visitor_breed": 0.24368686868686865,
+   "visitor_species": 0.9791934791934794,
+   "starter_mean4": 0.4917828937130408,
+   "starter_breed": 0.27245370370370375,
+   "same_animal_r1": 0.4095532950022114,
+   "same_animal_hard_r1": 0.22811671087533159,
+   "loss": 3.7210675875345864,
+   "visitor_breed_seed_std": 0.000624837953668421,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1100,
+   "visitor_breed": 0.2433261183261183,
+   "visitor_species": 0.9793007293007294,
+   "starter_mean4": 0.49230482763280753,
+   "starter_breed": 0.2743055555555556,
+   "same_animal_r1": 0.4079315936901076,
+   "same_animal_hard_r1": 0.22679045092838193,
+   "loss": 3.7810657024383545,
+   "visitor_breed_seed_std": 0.0017394752454893455,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1200,
+   "visitor_breed": 0.2431457431457431,
+   "visitor_species": 0.978978978978979,
+   "starter_mean4": 0.4930007053991187,
+   "starter_breed": 0.2752314814814814,
+   "same_animal_r1": 0.40645731977001326,
+   "same_animal_hard_r1": 0.22590627763041557,
+   "loss": 3.7168028354644775,
+   "visitor_breed_seed_std": 0.0015620948841710525,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1300,
+   "visitor_breed": 0.2431457431457431,
+   "visitor_species": 0.978871728871729,
+   "starter_mean4": 0.49309323144462464,
+   "starter_breed": 0.27592592592592596,
+   "same_animal_r1": 0.406015037593985,
+   "same_animal_hard_r1": 0.22458001768346594,
+   "loss": 3.68312668800354,
+   "visitor_breed_seed_std": 0.001126442640403731,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1400,
+   "visitor_breed": 0.24350649350649353,
+   "visitor_species": 0.9786572286572288,
+   "starter_mean4": 0.4929089472046128,
+   "starter_breed": 0.27592592592592596,
+   "same_animal_r1": 0.4063098923780038,
+   "same_animal_hard_r1": 0.22458001768346594,
+   "loss": 3.778301397959391,
+   "visitor_breed_seed_std": 0.0010822510822510872,
+   "passes_guards": true
+  },
+  {
+   "mode": "attribute",
+   "step": 1500,
+   "visitor_breed": 0.24350649350649353,
+   "visitor_species": 0.9786572286572288,
+   "starter_mean4": 0.49298266090061754,
+   "starter_breed": 0.27592592592592596,
+   "same_animal_r1": 0.4063098923780038,
+   "same_animal_hard_r1": 0.22458001768346594,
+   "loss": 3.6352433363596597,
+   "visitor_breed_seed_std": 0.0010822510822510872,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 100,
+   "visitor_breed": 0.2555916305916306,
+   "visitor_species": 0.967074217074217,
+   "starter_mean4": 0.4917627760168395,
+   "starter_breed": 0.26273148148148145,
+   "same_animal_r1": 0.497125165855816,
+   "same_animal_hard_r1": 0.3169761273209549,
+   "loss": 5.931497255961101,
+   "visitor_breed_seed_std": 0.0021869328378395217,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 200,
+   "visitor_breed": 0.25541125541125537,
+   "visitor_species": 0.9695409695409696,
+   "starter_mean4": 0.4940760551296542,
+   "starter_breed": 0.269212962962963,
+   "same_animal_r1": 0.51172047766475,
+   "same_animal_hard_r1": 0.32272325375773653,
+   "loss": 5.8850789070129395,
+   "visitor_breed_seed_std": 0.0027056277056276834,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 300,
+   "visitor_breed": 0.2514430014430014,
+   "visitor_species": 0.9706134706134707,
+   "starter_mean4": 0.4938803299097417,
+   "starter_breed": 0.26851851851851855,
+   "same_animal_r1": 0.5164381542090521,
+   "same_animal_hard_r1": 0.3267020335985853,
+   "loss": 5.701525688171387,
+   "visitor_breed_seed_std": 0.0017394752454893572,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 400,
+   "visitor_breed": 0.24999999999999997,
+   "visitor_species": 0.9714714714714715,
+   "starter_mean4": 0.4943826836290072,
+   "starter_breed": 0.268287037037037,
+   "same_animal_r1": 0.5173227185611088,
+   "same_animal_hard_r1": 0.32670203359858535,
+   "loss": 5.591714541117351,
+   "visitor_breed_seed_std": 0.0024797487526817385,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 500,
+   "visitor_breed": 0.24963924963924958,
+   "visitor_species": 0.9724367224367224,
+   "starter_mean4": 0.49425957151866595,
+   "starter_breed": 0.26782407407407405,
+   "same_animal_r1": 0.5168804363850804,
+   "same_animal_hard_r1": 0.3244916003536693,
+   "loss": 5.43353796005249,
+   "visitor_breed_seed_std": 0.0016531658351211498,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 600,
+   "visitor_breed": 0.24783549783549777,
+   "visitor_species": 0.9725439725439725,
+   "starter_mean4": 0.49469965252182746,
+   "starter_breed": 0.2682870370370371,
+   "same_animal_r1": 0.5190918472652218,
+   "same_animal_hard_r1": 0.32625994694960214,
+   "loss": 5.3557562828063965,
+   "visitor_breed_seed_std": 0.0018745138610052952,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 700,
+   "visitor_breed": 0.24675324675324672,
+   "visitor_species": 0.9721149721149721,
+   "starter_mean4": 0.49285417383327595,
+   "starter_breed": 0.2657407407407408,
+   "same_animal_r1": 0.5205661211853162,
+   "same_animal_hard_r1": 0.32891246684350134,
+   "loss": 5.435993194580078,
+   "visitor_breed_seed_std": 0.001874513861005279,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 800,
+   "visitor_breed": 0.24404761904761899,
+   "visitor_species": 0.972114972114972,
+   "starter_mean4": 0.4924719632004848,
+   "starter_breed": 0.26550925925925933,
+   "same_animal_r1": 0.5205661211853162,
+   "same_animal_hard_r1": 0.3311229000884173,
+   "loss": 5.533616383870442,
+   "visitor_breed_seed_std": 0.0005411255411255367,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 900,
+   "visitor_breed": 0.24476911976911975,
+   "visitor_species": 0.9726512226512227,
+   "starter_mean4": 0.4917395613216047,
+   "starter_breed": 0.262962962962963,
+   "same_animal_r1": 0.5229249594574672,
+   "same_animal_hard_r1": 0.33200707338638374,
+   "loss": 5.467332681020101,
+   "visitor_breed_seed_std": 0.0024993518146737,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1000,
+   "visitor_breed": 0.24531024531024528,
+   "visitor_species": 0.9726512226512226,
+   "starter_mean4": 0.4924255338100152,
+   "starter_breed": 0.2659722222222223,
+   "same_animal_r1": 0.5227775320654579,
+   "same_animal_hard_r1": 0.3311229000884173,
+   "loss": 5.397966384887695,
+   "visitor_breed_seed_std": 0.0008265829175605583,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1100,
+   "visitor_breed": 0.2458513708513708,
+   "visitor_species": 0.9730802230802231,
+   "starter_mean4": 0.49253610435402234,
+   "starter_breed": 0.2659722222222222,
+   "same_animal_r1": 0.5224826772814389,
+   "same_animal_hard_r1": 0.3311229000884173,
+   "loss": 5.034093697865804,
+   "visitor_breed_seed_std": 0.0008265829175605674,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1200,
+   "visitor_breed": 0.24567099567099562,
+   "visitor_species": 0.9727584727584727,
+   "starter_mean4": 0.49222650683080255,
+   "starter_breed": 0.2659722222222223,
+   "same_animal_r1": 0.5224826772814389,
+   "same_animal_hard_r1": 0.32979664014146776,
+   "loss": 5.493482748667399,
+   "visitor_breed_seed_std": 0.0010822510822510872,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1300,
+   "visitor_breed": 0.24621212121212113,
+   "visitor_species": 0.9726512226512227,
+   "starter_mean4": 0.49221913546120205,
+   "starter_breed": 0.2659722222222222,
+   "same_animal_r1": 0.5226301046734483,
+   "same_animal_hard_r1": 0.3302387267904509,
+   "loss": 5.445938905080159,
+   "visitor_breed_seed_std": 0.001623376623376624,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1400,
+   "visitor_breed": 0.24603174603174596,
+   "visitor_species": 0.9728657228657228,
+   "starter_mean4": 0.49255491670352347,
+   "starter_breed": 0.26666666666666666,
+   "same_animal_r1": 0.5229249594574672,
+   "same_animal_hard_r1": 0.3302387267904509,
+   "loss": 5.252545674641927,
+   "visitor_breed_seed_std": 0.0017394752454893455,
+   "passes_guards": true
+  },
+  {
+   "mode": "mix",
+   "step": 1500,
+   "visitor_breed": 0.24621212121212113,
+   "visitor_species": 0.9728657228657228,
+   "starter_mean4": 0.49248747379068586,
+   "starter_breed": 0.2668981481481481,
+   "same_animal_r1": 0.5229249594574672,
+   "same_animal_hard_r1": 0.3302387267904509,
+   "loss": 5.409520149230957,
+   "visitor_breed_seed_std": 0.0019510558849913202,
+   "passes_guards": true
+  }
+ ],
+ "best_on_tuning": {
+  "mode": "attribute",
+  "step": 200,
+  "visitor_breed": 0.2590187590187589,
+  "visitor_species": 0.98005148005148,
+  "starter_mean4": 0.4934655623945485,
+  "starter_breed": 0.26273148148148145,
+  "same_animal_r1": 0.4431667403803627,
+  "same_animal_hard_r1": 0.27276746242263483,
+  "loss": 4.093378861745198,
+  "visitor_breed_seed_std": 0.002669308908179788,
+  "passes_guards": true
+ },
+ "summary_by_mode": {
+  "same_animal": {
+   "best_step_any": {
+    "mode": "same_animal",
+    "step": 100,
+    "visitor_breed": 0.24314574314574314,
+    "visitor_species": 0.9579579579579579,
+    "starter_mean4": 0.48638236727439516,
+    "starter_breed": 0.2439814814814815,
+    "same_animal_r1": 0.5016954150081085,
+    "same_animal_hard_r1": 0.31741821396993813,
+    "loss": 1.5155851443608601,
+    "visitor_breed_seed_std": 0.0017394752454893251,
+    "passes_guards": false
+   },
+   "best_step_passing_guards": null,
+   "at_last_step": {
+    "mode": "same_animal",
+    "step": 1500,
+    "visitor_breed": 0.2233044733044733,
+    "visitor_species": 0.9604247104247104,
+    "starter_mean4": 0.4863679572706275,
+    "starter_breed": 0.2423611111111111,
+    "same_animal_r1": 0.5550641309155241,
+    "same_animal_hard_r1": 0.356763925729443,
+    "loss": 1.0880653063456218,
+    "visitor_breed_seed_std": 0.00244007021256651,
+    "passes_guards": false
+   }
+  },
+  "attribute": {
+   "best_step_any": {
+    "mode": "attribute",
+    "step": 200,
+    "visitor_breed": 0.2590187590187589,
+    "visitor_species": 0.98005148005148,
+    "starter_mean4": 0.4934655623945485,
+    "starter_breed": 0.26273148148148145,
+    "same_animal_r1": 0.4431667403803627,
+    "same_animal_hard_r1": 0.27276746242263483,
+    "loss": 4.093378861745198,
+    "visitor_breed_seed_std": 0.002669308908179788,
+    "passes_guards": true
+   },
+   "best_step_passing_guards": {
+    "mode": "attribute",
+    "step": 200,
+    "visitor_breed": 0.2590187590187589,
+    "visitor_species": 0.98005148005148,
+    "starter_mean4": 0.4934655623945485,
+    "starter_breed": 0.26273148148148145,
+    "same_animal_r1": 0.4431667403803627,
+    "same_animal_hard_r1": 0.27276746242263483,
+    "loss": 4.093378861745198,
+    "visitor_breed_seed_std": 0.002669308908179788,
+    "passes_guards": true
+   },
+   "at_last_step": {
+    "mode": "attribute",
+    "step": 1500,
+    "visitor_breed": 0.24350649350649353,
+    "visitor_species": 0.9786572286572288,
+    "starter_mean4": 0.49298266090061754,
+    "starter_breed": 0.27592592592592596,
+    "same_animal_r1": 0.4063098923780038,
+    "same_animal_hard_r1": 0.22458001768346594,
+    "loss": 3.6352433363596597,
+    "visitor_breed_seed_std": 0.0010822510822510872,
+    "passes_guards": true
+   }
+  },
+  "mix": {
+   "best_step_any": {
+    "mode": "mix",
+    "step": 100,
+    "visitor_breed": 0.2555916305916306,
+    "visitor_species": 0.967074217074217,
+    "starter_mean4": 0.4917627760168395,
+    "starter_breed": 0.26273148148148145,
+    "same_animal_r1": 0.497125165855816,
+    "same_animal_hard_r1": 0.3169761273209549,
+    "loss": 5.931497255961101,
+    "visitor_breed_seed_std": 0.0021869328378395217,
+    "passes_guards": true
+   },
+   "best_step_passing_guards": {
+    "mode": "mix",
+    "step": 100,
+    "visitor_breed": 0.2555916305916306,
+    "visitor_species": 0.967074217074217,
+    "starter_mean4": 0.4917627760168395,
+    "starter_breed": 0.26273148148148145,
+    "same_animal_r1": 0.497125165855816,
+    "same_animal_hard_r1": 0.3169761273209549,
+    "loss": 5.931497255961101,
+    "visitor_breed_seed_std": 0.0021869328378395217,
+    "passes_guards": true
+   },
+   "at_last_step": {
+    "mode": "mix",
+    "step": 1500,
+    "visitor_breed": 0.24621212121212113,
+    "visitor_species": 0.9728657228657228,
+    "starter_mean4": 0.49248747379068586,
+    "starter_breed": 0.2668981481481481,
+    "same_animal_r1": 0.5229249594574672,
+    "same_animal_hard_r1": 0.3302387267904509,
+    "loss": 5.409520149230957,
+    "visitor_breed_seed_std": 0.0019510558849913202,
+    "passes_guards": true
+   }
+  }
+ },
+ "locked_half": {
+  "as_published": {
+   "half": "locked",
+   "queries": 481,
+   "breed_queries": 286,
+   "same_species_top6": [
+    0.9760914760914761,
+    0.9656878031878032,
+    0.9847539847539848
+   ],
+   "same_species_chance": 0.508833872753002,
+   "same_breed_top6": [
+    0.2348484848484848,
+    0.20161713286713284,
+    0.270979020979021
+   ],
+   "same_breed_chance": 0.003016164757999906
+  },
+  "pick_seed0": {
+   "half": "locked",
+   "queries": 481,
+   "breed_queries": 286,
+   "same_species_top6": [
+    0.9819819819819819,
+    0.9712318087318087,
+    0.9906444906444907
+   ],
+   "same_species_chance": 0.508833872753002,
+   "same_breed_top6": [
+    0.27039627039627034,
+    0.23251748251748253,
+    0.3071241258741258
+   ],
+   "same_breed_chance": 0.003016164757999906
+  },
+  "pick_seed1": {
+   "half": "locked",
+   "queries": 481,
+   "breed_queries": 286,
+   "same_species_top6": [
+    0.9823284823284824,
+    0.9712404712404712,
+    0.9909909909909911
+   ],
+   "same_species_chance": 0.508833872753002,
+   "same_breed_top6": [
+    0.2651515151515151,
+    0.22727272727272727,
+    0.3018793706293706
+   ],
+   "same_breed_chance": 0.003016164757999906
+  },
+  "pick_seed2": {
+   "half": "locked",
+   "queries": 481,
+   "breed_queries": 286,
+   "same_species_top6": [
+    0.9788634788634788,
+    0.9663894663894663,
+    0.9885654885654885
+   ],
+   "same_species_chance": 0.508833872753002,
+   "same_breed_top6": [
+    0.2622377622377622,
+    0.22435897435897434,
+    0.29895104895104896
+   ],
+   "same_breed_chance": 0.003016164757999906
+  }
+ },
+ "verdict": {
+  "mode": "attribute",
+  "step": 200,
+  "gain_visitor_breed_tuning": [
+   0.03391053391053391,
+   0.020738636363636365,
+   0.0477994227994228
+  ],
+  "seed_std": 0.002669308908179788,
+  "beats_as_published": true,
+  "gain_visitor_breed_locked": [
+   0.031080031080031077,
+   0.01728341103341103,
+   0.044876651126651096
+  ]
+ }
+}

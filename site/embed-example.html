@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add-on example: Shelter Twin on a listing page (our own test page)</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  body { margin: 0; font: 16px/1.5 Georgia, "Times New Roman", serif; color: #222; background: #fff; }
+  .bar { background: #4b2e83; color: #fff; padding: 12px 20px; font-family: system-ui, sans-serif; font-weight: 600; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 16px 20px 40px; }
+  .mock { border: 1px dashed #999; padding: 10px 14px; border-radius: 8px; background: #fafafa; font-family: system-ui, sans-serif; font-size: 0.92rem; }
+  h1 { font-size: 1.6rem; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 26px 0 8px; font-family: system-ui, sans-serif; }
+  pre { background: #f2f2f2; padding: 10px 12px; border-radius: 8px; overflow-x: auto; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="bar">Example host page (a stand-in we wrote; not PetFinder.my)</div>
+<div class="wrap">
+  <p class="mock">This page stands in for a listing or home page on a host site. Everything on it except the box below belongs to the "host". The box is added by one script tag.</p>
+  <h1>Milo needs a home</h1>
+  <p>Host page text: Milo is a made-up listing used only to show where the add-on would sit.</p>
+
+  <h2>Does your pet have a twin in a shelter?</h2>
+  <div id="shelter-twin"></div>
+  <script src="embed.js" data-target="#shelter-twin" async></script>
+
+  <h2>How a host adds it</h2>
+  <pre>&lt;div id="shelter-twin"&gt;&lt;/div&gt;
+&lt;script src="https://YOUR-HOST/embed.js" data-target="#shelter-twin" async&gt;&lt;/script&gt;</pre>
+  <p>More host page text below the box, to show the box grows and shrinks with its content.</p>
+</div>
+</body>
+</html>

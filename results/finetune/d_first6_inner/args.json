@@ -1,0 +1,22 @@
+{
+ "run": "d_first6_inner",
+ "student": "dinov2_first",
+ "blocks_kept": 6,
+ "img": 224,
+ "epochs": 42,
+ "batch": 64,
+ "steps_per_epoch": 0,
+ "lr": 0.0003,
+ "wd": 0.05,
+ "seed": 2027,
+ "workers": 8,
+ "device": "cuda",
+ "time_budget_min": 125.0,
+ "subset": 0,
+ "val_subset": 0,
+ "stop_after_epoch": 0,
+ "inner": true,
+ "inner_weight": 1.0,
+ "size_limit_mb": 12.0,
+ "species_gap": 0.005
+}

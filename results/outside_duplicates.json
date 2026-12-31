@@ -1,0 +1,11 @@
+{
+ "oxford_photos": 999,
+ "open_images_photos": 2343,
+ "starter_photos": 82688,
+ "oxford_vs_oxford_pairs": 1,
+ "oxford_pairs_across_tuning_and_locked": 0,
+ "oxford_vs_open_images_pairs": 0,
+ "open_images_vs_open_images_pairs": 0,
+ "oxford_vs_starter_pairs": 0,
+ "open_images_vs_starter_pairs": 0
+}

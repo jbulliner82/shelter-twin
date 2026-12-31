@@ -1,0 +1,344 @@
+{
+ "feature": "rescuer_listings: listings by the same rescuer, counted among training rows for training rows and among scoring rows for scoring rows",
+ "rescuers_split_across_folds": 0,
+ "five_folds": {
+  "table+photo": {
+   "qwk": {
+    "mean": 0.41709899443809506,
+    "std": 0.013396237110792323,
+    "folds": [
+     0.42337,
+     0.43405,
+     0.39902,
+     0.40947,
+     0.41958
+    ],
+    "diff_mean": 0.0,
+    "diff_std": 0.0,
+    "diff_folds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "folds_better": 0
+   },
+   "pr_auc_class4": {
+    "mean": 0.5647432028231989,
+    "std": 0.03744030480866879,
+    "folds": [
+     0.62643,
+     0.56388,
+     0.52664,
+     0.54663,
+     0.56013
+    ],
+    "diff_mean": 0.0,
+    "diff_std": 0.0,
+    "diff_folds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "folds_better": 0
+   },
+   "brier_class4": {
+    "mean": 0.16488375414519257,
+    "std": 0.007973061116626925,
+    "folds": [
+     0.15129,
+     0.16522,
+     0.17184,
+     0.16875,
+     0.16732
+    ],
+    "diff_mean": 0.0,
+    "diff_std": 0.0,
+    "diff_folds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "folds_better": 0
+   }
+  },
+  "table+photo+rescuer count": {
+   "qwk": {
+    "mean": 0.4307285515743583,
+    "std": 0.016493963030639325,
+    "folds": [
+     0.42505,
+     0.45911,
+     0.4284,
+     0.41622,
+     0.42486
+    ],
+    "diff_mean": 0.01362955713626326,
+    "diff_std": 0.012633631849221685,
+    "diff_folds": [
+     0.00168,
+     0.02506,
+     0.02937,
+     0.00675,
+     0.00528
+    ],
+    "folds_better": 5
+   },
+   "pr_auc_class4": {
+    "mean": 0.5859360415608326,
+    "std": 0.033119165545494635,
+    "folds": [
+     0.63369,
+     0.5834,
+     0.55824,
+     0.55288,
+     0.60147
+    ],
+    "diff_mean": 0.021192838737633623,
+    "diff_std": 0.015284825276152787,
+    "diff_folds": [
+     0.00726,
+     0.01951,
+     0.0316,
+     0.00625,
+     0.04134
+    ],
+    "folds_better": 5
+   },
+   "brier_class4": {
+    "mean": 0.15940157047816028,
+    "std": 0.007582098958936405,
+    "folds": [
+     0.14714,
+     0.16091,
+     0.16368,
+     0.167,
+     0.15827
+    ],
+    "diff_mean": -0.005482183667032303,
+    "diff_std": 0.00304110600764822,
+    "diff_folds": [
+     -0.00414,
+     -0.00431,
+     -0.00816,
+     -0.00175,
+     -0.00905
+    ],
+    "folds_better": 5
+   }
+  }
+ },
+ "subgroups": {
+  "rescuer: 1 listing": {
+   "animals": 3783,
+   "still_waiting_share": 0.436690457309014,
+   "table+photo": {
+    "kappa": 0.40490854717799296,
+    "mean_predicted": 0.33693303741378505,
+    "predicted_minus_actual": -0.09975741989522896
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.3880271524423361,
+    "mean_predicted": 0.4383689322570165,
+    "predicted_minus_actual": 0.0016784749480024952
+   }
+  },
+  "rescuer: 2-5": {
+   "animals": 3836,
+   "still_waiting_share": 0.3021376433785193,
+   "table+photo": {
+    "kappa": 0.42965472542680816,
+    "mean_predicted": 0.30077911280872865,
+    "predicted_minus_actual": -0.001358530569790628
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.43106162020919214,
+    "mean_predicted": 0.3114173762654542,
+    "predicted_minus_actual": 0.0092797328869349
+   }
+  },
+  "rescuer: 6-20": {
+   "animals": 3015,
+   "still_waiting_share": 0.20398009950248755,
+   "table+photo": {
+    "kappa": 0.4059408753125443,
+    "mean_predicted": 0.26192637565810994,
+    "predicted_minus_actual": 0.057946276155622395
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.4104799249646901,
+    "mean_predicted": 0.21377959189299,
+    "predicted_minus_actual": 0.009799492390502457
+   }
+  },
+  "rescuer: 21 and over": {
+   "animals": 4359,
+   "still_waiting_share": 0.17687543014452856,
+   "table+photo": {
+    "kappa": 0.39890499929942425,
+    "mean_predicted": 0.25672605629355894,
+    "predicted_minus_actual": 0.07985062614903038
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.4047099322075901,
+    "mean_predicted": 0.18108779212625528,
+    "predicted_minus_actual": 0.0042123619817267255
+   }
+  },
+  "age 0-2 months": {
+   "animals": 5986,
+   "still_waiting_share": 0.1667223521550284,
+   "table+photo": {
+    "kappa": 0.3165701188432788,
+    "mean_predicted": 0.17796047637944104,
+    "predicted_minus_actual": 0.011238124224412643
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.3459945892237244,
+    "mean_predicted": 0.1763241711970043,
+    "predicted_minus_actual": 0.009601819041975906
+   }
+  },
+  "state Perak": {
+   "animals": 420,
+   "still_waiting_share": 0.3357142857142857,
+   "table+photo": {
+    "kappa": 0.23609293193717273,
+    "mean_predicted": 0.3571378588664679,
+    "predicted_minus_actual": 0.02142357315218224
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.2552447552447551,
+    "mean_predicted": 0.3723159507452615,
+    "predicted_minus_actual": 0.03660166503097584
+   }
+  },
+  "dogs": {
+   "animals": 8132,
+   "still_waiting_share": 0.29685194294146583,
+   "table+photo": {
+    "kappa": 0.42355960787407787,
+    "mean_predicted": 0.3089167747626436,
+    "predicted_minus_actual": 0.01206483182117779
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.43469063879015246,
+    "mean_predicted": 0.30374696645576016,
+    "predicted_minus_actual": 0.0068950235142943295
+   }
+  },
+  "cats": {
+   "animals": 6861,
+   "still_waiting_share": 0.25987465384054803,
+   "table+photo": {
+    "kappa": 0.39116206497709416,
+    "mean_predicted": 0.2660067113968283,
+    "predicted_minus_actual": 0.006132057556280268
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.40976131791279313,
+    "mean_predicted": 0.2647986518437612,
+    "predicted_minus_actual": 0.0049239980032131925
+   }
+  },
+  "all": {
+   "animals": 14993,
+   "still_waiting_share": 0.2799306342960048,
+   "table+photo": {
+    "kappa": 0.41710261999172904,
+    "mean_predicted": 0.28928054820672694,
+    "predicted_minus_actual": 0.009349913910722152
+   },
+   "table+photo+rescuer count": {
+    "kappa": 0.4307193568395017,
+    "mean_predicted": 0.2859236898231366,
+    "predicted_minus_actual": 0.0059930555271318076
+   }
+  }
+ },
+ "nested": {
+  "chosen": [
+   {
+    "outer_fold": 0,
+    "with_count": true,
+    "trees": 200,
+    "inner_brier": 0.16111851507191893,
+    "inner_brier_without_count_400": 0.16884790911110134,
+    "inner_brier_with_count_400": 0.1623713137798597
+   },
+   {
+    "outer_fold": 1,
+    "with_count": true,
+    "trees": 200,
+    "inner_brier": 0.1627315380651473,
+    "inner_brier_without_count_400": 0.1662790403334179,
+    "inner_brier_with_count_400": 0.16375631271886784
+   },
+   {
+    "outer_fold": 2,
+    "with_count": true,
+    "trees": 200,
+    "inner_brier": 0.15913785939085812,
+    "inner_brier_without_count_400": 0.1644266918186711,
+    "inner_brier_with_count_400": 0.16063386710244965
+   },
+   {
+    "outer_fold": 3,
+    "with_count": true,
+    "trees": 200,
+    "inner_brier": 0.1578585032475378,
+    "inner_brier_without_count_400": 0.16566181462923943,
+    "inner_brier_with_count_400": 0.1587031442653147
+   },
+   {
+    "outer_fold": 4,
+    "with_count": true,
+    "trees": 200,
+    "inner_brier": 0.16088905507364598,
+    "inner_brier_without_count_400": 0.1662276708754901,
+    "inner_brier_with_count_400": 0.16213756150641953
+   }
+  ],
+  "outer": {
+   "qwk": {
+    "mean": 0.4288527077637996,
+    "std": 0.01533890654151128,
+    "folds": [
+     0.42313,
+     0.4555,
+     0.42695,
+     0.4167,
+     0.42198
+    ]
+   },
+   "pr_auc_class4": {
+    "mean": 0.5863122707291225,
+    "std": 0.032847559257496044,
+    "folds": [
+     0.6365,
+     0.58267,
+     0.5592,
+     0.55586,
+     0.59733
+    ]
+   },
+   "brier_class4": {
+    "mean": 0.1587710812169192,
+    "std": 0.007057262893124874,
+    "folds": [
+     0.14691,
+     0.16064,
+     0.16245,
+     0.16521,
+     0.15865
+    ]
+   }
+  }
+ },
+ "minutes": 5.7818106452624
+}

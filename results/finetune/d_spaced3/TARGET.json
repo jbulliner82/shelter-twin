@@ -1,0 +1,30 @@
+{
+ "target_met": false,
+ "teacher_visitor_breed": 0.26082251082251073,
+ "student_visitor_breed_best_epoch": 0.04329004329004329,
+ "student_8bit_visitor_breed": 0.040584415584415584,
+ "gap_8bit": 0.22023809523809515,
+ "allowed_gap": 0.02,
+ "size_limit_mb": 8.0,
+ "best_epoch": 26,
+ "onnx_fp32_mb": 23.23,
+ "onnx_int8_mb": 6.22,
+ "int8_visitor": {
+  "half": "tuning",
+  "queries": 518,
+  "breed_queries": 308,
+  "same_species_top6": [
+   0.8085585585585586,
+   0.7808799871299872,
+   0.8362290862290863
+  ],
+  "same_species_chance": 0.508833872753002,
+  "same_breed_top6": [
+   0.040584415584415584,
+   0.02922077922077922,
+   0.05248917748917748
+  ],
+  "same_breed_chance": 0.0030161647579999055
+ },
+ "int8_ms_per_photo_1_thread": 9.4
+}

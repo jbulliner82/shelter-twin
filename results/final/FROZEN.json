@@ -1,0 +1,18 @@
+{
+ "frozen_at": "2026-12-31T17:25:29",
+ "files": {
+  "site/model/dinov2_vits14_int8.onnx": "cab7497bb61cae02e4a8a91d5737c74f8f2c1b8f99343dca226a8a7756f46548",
+  "site/gallery/embeddings.bin": "7de9c2a6c83d99de935df6c8903a3f24e28ecf026f63c669328131d3c25f62f5",
+  "site/gallery/projection.bin": "fb7e1baeaf325c0e7416d361fc5a5d940057249072aea0c2a34894fdec31b484",
+  "site/gallery/petcheck.bin": "d7aedcc76410b5126d14ed82f43d569e43b223d3ac331020a69171c78fc635a4",
+  "site/gallery/species.bin": "c93a1d46fb1c9fd518f0f39c4d4bf342348a91338e28b4dcaea32f7786ed7230",
+  "site/gallery/gallery.json": "c3cec024719062f5b50cf5566b326b42981bc8c9d7b5baa11a08e5f3a12db628",
+  "site/app.js": "0633fad61d3fda5ab98601762fb079f32e245bb3a8f67003db6e636ec1a3ad2c",
+  "src/lookalike.py": "5781fee9a4f1913349b30a00113780650bcd3b7a634dca6646b81436e0cc5093",
+  "src/leftovers.py": "b64d05a7868e00a9a5b30c1f12a21f2cfb6485544acce867a74267be5fd3857e",
+  "src/embed_all.py": "23343b163f10677c46ec8dc6a90fd422a9d8a97431022ec80e33d79143cf31e0",
+  "src/final_test.py": "f1abc12a12b31d291718e72ed731986a43659b5cc9921741c29fb838476c5b71",
+  "results/site_gallery_ids.csv": "47f924d9f1fb9d371c58328c00ce9c1a1380410a263061aa37adef8a0a6d978a",
+  "git_commit": "2c4a0c880685d6b6cbcc154020948f938acb2fa3"
+ }
+}

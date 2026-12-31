@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelter Twin: rescuer view (simulated)</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Rescuer view</h1>
+  <p class="lede">Check the care list we estimated for your animal before sponsors rely on it.</p>
+</header>
+
+<main>
+  <p class="rescuer-banner">Simulated. This screen stands in for a rescuer's account on the host site. The demo has no sign-in, so anyone can open any animal here; on a real site only the animal's own rescuer could. Your choices are kept in this browser only, and nothing is sent anywhere.</p>
+
+  <section aria-labelledby="r-pick-h">
+    <h2 id="r-pick-h" class="visually-hidden">Choose an animal</h2>
+    <form class="rescuer-pick" id="r-form">
+      <label for="r-id">Animal number</label>
+      <input id="r-id" type="number" min="1" step="1" inputmode="numeric" required>
+      <button type="submit" class="primary">Open</button>
+      <span class="note" id="r-range"></span>
+    </form>
+  </section>
+
+  <section id="r-animal" hidden aria-labelledby="r-name">
+    <div class="rescuer-animal">
+      <img id="r-photo" alt="" draggable="false">
+      <div>
+        <h2 id="r-name"></h2>
+        <p class="facts" id="r-facts"></p>
+        <p class="note">Each line below was worked out from the listing record. Until you decide, sponsors see it marked "estimated from the listing". Confirm it (correct the price first if it is wrong), or reject it and sponsors will not see it.</p>
+        <table class="rescuer-items">
+          <thead><tr><th>Item</th><th>Our estimate</th><th>Your price (RM)</th><th>Status</th><th>Decide</th></tr></thead>
+          <tbody id="r-items"></tbody>
+        </table>
+        <p id="r-msg" role="status"></p>
+        <p class="note">Food is the same 30 days for every animal. An item that a sponsor has already funded in this demo cannot be changed here.</p>
+      </div>
+    </div>
+  </section>
+
+  <p><a href="index.html">Back to the visitor page</a></p>
+</main>
+
+<footer>
+  <p>Animal photos and records: PetFinder.my starter datasets, used with credit for this competition demo.</p>
+  <p>Everything on this page is simulated: there is no real rescuer account, no sign-in and no payment.</p>
+</footer>
+
+<script src="ledger.js"></script>
+<script src="rescuer.js"></script>
+<script src="rescuer-page.js"></script>
+</body>
+</html>

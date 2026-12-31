@@ -1,0 +1,104 @@
+{
+ "page": {
+  "first visit": {
+   "cards": 6,
+   "seconds_to_results": 0.7452999999970198,
+   "sw": true,
+   "progress_text_seen": "One-time download of the matching model: 37 of 37 MB. It is kept on this device for next time."
+  },
+  "repeat visit": {
+   "cards": 6,
+   "seconds_to_results": 0.5268999999985099,
+   "sw": true,
+   "progress_text_seen": "One-time download of the matching model: 37 of 37 MB. It is kept on this device for next time."
+  },
+  "third visit": {
+   "cards": 6,
+   "seconds_to_results": 0.6383000000044704,
+   "sw": true,
+   "progress_text_seen": "One-time download of the matching model: 37 of 37 MB. It is kept on this device for next time."
+  }
+ },
+ "phases": {
+  "first visit: arrive": {
+   "body_bytes": 109501,
+   "requests": 7,
+   "not_changed_304": 0,
+   "files": {
+    "/index.html": 4282,
+    "/style.css": 6564,
+    "/vendor/onnxruntime-web-1.31.1/ort.wasm.min.js": 53796,
+    "/ledger.js": 8735,
+    "/app.js": 33773,
+    "/favicon.svg": 522,
+    "/sw.js": 1829
+   }
+  },
+  "first visit: choose a photo": {
+   "body_bytes": 38527944,
+   "requests": 15,
+   "not_changed_304": 0,
+   "files": {
+    "/gallery/gallery.json": 50519,
+    "/prices.json": 1377,
+    "/model/dinov2_vits14_int8.onnx": 22397617,
+    "/vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.wasm": 14848852,
+    "/gallery/embeddings.bin": 460800,
+    "/gallery/petcheck.bin": 1540,
+    "/gallery/species.bin": 1540,
+    "/gallery/projection.bin": 589824,
+    "/vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.mjs": 24738,
+    "/gallery/photos/009.jpg": 25914,
+    "/gallery/photos/104.jpg": 18179,
+    "/gallery/photos/286.jpg": 26203,
+    "/gallery/photos/065.jpg": 26848,
+    "/gallery/photos/266.jpg": 30087,
+    "/gallery/photos/147.jpg": 23906
+   }
+  },
+  "repeat visit: arrive": {
+   "body_bytes": 0,
+   "requests": 6,
+   "not_changed_304": 6,
+   "files": {}
+  },
+  "repeat visit: choose a photo": {
+   "body_bytes": 0,
+   "requests": 2,
+   "not_changed_304": 2,
+   "files": {}
+  },
+  "third visit: arrive": {
+   "body_bytes": 0,
+   "requests": 5,
+   "not_changed_304": 5,
+   "files": {}
+  },
+  "third visit: choose a photo": {
+   "body_bytes": 0,
+   "requests": 2,
+   "not_changed_304": 2,
+   "files": {}
+  }
+ },
+ "totals": {
+  "first visit": {
+   "arrive_bytes": 109501,
+   "photo_bytes": 38527944,
+   "total_bytes": 38637445,
+   "requests": 22
+  },
+  "repeat visit": {
+   "arrive_bytes": 0,
+   "photo_bytes": 0,
+   "total_bytes": 0,
+   "requests": 8
+  },
+  "third visit": {
+   "arrive_bytes": 0,
+   "photo_bytes": 0,
+   "total_bytes": 0,
+   "requests": 7
+  }
+ }
+}

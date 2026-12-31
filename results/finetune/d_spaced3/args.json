@@ -1,0 +1,18 @@
+{
+ "run": "d_spaced3",
+ "student": "dinov2_spaced",
+ "blocks_kept": 3,
+ "img": 224,
+ "epochs": 30,
+ "batch": 64,
+ "steps_per_epoch": 0,
+ "lr": 0.0003,
+ "wd": 0.05,
+ "seed": 2027,
+ "workers": 8,
+ "device": "cuda",
+ "time_budget_min": 0,
+ "subset": 0,
+ "val_subset": 0,
+ "stop_after_epoch": 0
+}

@@ -1,0 +1,462 @@
+{
+ "when": "2026-12-31",
+ "embedding": "DINOv2 ViT-S/14, full precision, frozen (the site ships the 8-bit copy of the same model)",
+ "plan": "see the top of src/best_photo.py, written before any result",
+ "pawpularity": {
+  "photos": 9912,
+  "left_out_matched_to_gallery_table": 428,
+  "used": 9484,
+  "shared_with_adoption_train_kept_in_their_animals_fold": 1672
+ },
+ "score_test": {
+  "results": {
+   "mean": {
+    "spearman": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rmse": [
+     20.57,
+     20.193,
+     20.959
+    ]
+   },
+   "ridge head": {
+    "spearman": [
+     0.4689,
+     0.4513,
+     0.4866
+    ],
+    "rmse": [
+     17.768,
+     17.403,
+     18.105
+    ]
+   },
+   "network head": {
+    "spearman": [
+     0.455,
+     0.4377,
+     0.4729
+    ],
+    "rmse": [
+     17.993,
+     17.624,
+     18.334
+    ]
+   },
+   "five measures": {
+    "spearman": [
+     0.0618,
+     0.0419,
+     0.0824
+    ],
+    "rmse": [
+     20.52,
+     20.133,
+     20.898
+    ]
+   },
+   "human flags": {
+    "spearman": [
+     0.0176,
+     -0.0036,
+     0.0388
+    ],
+    "rmse": [
+     20.573,
+     20.191,
+     20.958
+    ]
+   },
+   "head + five measures": {
+    "spearman": [
+     0.4687,
+     0.4516,
+     0.486
+    ],
+    "rmse": [
+     17.769,
+     17.403,
+     18.112
+    ]
+   },
+   "sharpness": {
+    "spearman": [
+     0.0525,
+     0.0327,
+     0.0735
+    ]
+   },
+   "brightness": {
+    "spearman": [
+     0.0078,
+     -0.0119,
+     0.0286
+    ]
+   },
+   "contrast": {
+    "spearman": [
+     0.01,
+     -0.0098,
+     0.0309
+    ]
+   },
+   "centre_focus": {
+    "spearman": [
+     0.0389,
+     0.0182,
+     0.0591
+    ]
+   },
+   "resolution": {
+    "spearman": [
+     0.0261,
+     0.0053,
+     0.0455
+    ]
+   }
+  },
+  "ridge_strengths_chosen": [
+   3.0,
+   3.0,
+   3.0,
+   3.0,
+   3.0
+  ],
+  "rule_directions_learned": {
+   "0": {
+    "sharpness": -1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "centre_focus": -1.0,
+    "resolution": -1.0
+   },
+   "1": {
+    "sharpness": -1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "centre_focus": -1.0,
+    "resolution": -1.0
+   },
+   "2": {
+    "sharpness": -1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "centre_focus": -1.0,
+    "resolution": -1.0
+   },
+   "3": {
+    "sharpness": -1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "centre_focus": -1.0,
+    "resolution": -1.0
+   },
+   "4": {
+    "sharpness": -1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "centre_focus": -1.0,
+    "resolution": -1.0
+   }
+  },
+  "note": "single measurements have no RMSE: they are not on the score's scale; their direction is learned in the training folds",
+  "squared_error_head_minus_five_measures": [
+   -105.3628,
+   -115.3738,
+   -95.3384
+  ]
+ },
+ "within_animal": {
+  "animals": 9059,
+  "photos": 50200,
+  "rescuers": 3656,
+  "best_simple_rule": "contrast, higher",
+  "cover_picked": {
+   "chance": [
+    0.2249,
+    0.2232,
+    0.2266
+   ],
+   "ridge head (Pawpularity)": [
+    0.2333,
+    0.2243,
+    0.2416
+   ],
+   "five measures, fitted on Pawpularity": [
+    0.217,
+    0.2082,
+    0.2256
+   ],
+   "sharpness, higher": [
+    0.2402,
+    0.2316,
+    0.249
+   ],
+   "sharpness, lower": [
+    0.2234,
+    0.2149,
+    0.2319
+   ],
+   "sharpness, direction learned on Pawpularity": [
+    0.2234,
+    0.2149,
+    0.2319
+   ],
+   "brightness, higher": [
+    0.2296,
+    0.221,
+    0.2381
+   ],
+   "brightness, lower": [
+    0.2276,
+    0.2192,
+    0.2363
+   ],
+   "brightness, direction learned on Pawpularity": [
+    0.2296,
+    0.221,
+    0.2381
+   ],
+   "contrast, higher": [
+    0.2407,
+    0.2321,
+    0.2496
+   ],
+   "contrast, lower": [
+    0.2085,
+    0.2001,
+    0.217
+   ],
+   "contrast, direction learned on Pawpularity": [
+    0.2407,
+    0.2321,
+    0.2496
+   ],
+   "centre_focus, higher": [
+    0.2376,
+    0.2289,
+    0.2466
+   ],
+   "centre_focus, lower": [
+    0.2132,
+    0.2044,
+    0.2217
+   ],
+   "centre_focus, direction learned on Pawpularity": [
+    0.2132,
+    0.2044,
+    0.2217
+   ],
+   "resolution, higher": [
+    0.2381,
+    0.2324,
+    0.2438
+   ],
+   "resolution, lower": [
+    0.2302,
+    0.2249,
+    0.2355
+   ],
+   "resolution, direction learned on Pawpularity": [
+    0.2302,
+    0.2249,
+    0.2355
+   ],
+   "closest to middle brightness": [
+    0.2239,
+    0.2153,
+    0.2323
+   ],
+   "reference: head trained on cover choice (not shipped)": [
+    0.38,
+    0.3698,
+    0.3906
+   ]
+  },
+  "by_number_of_photos": {
+   "3 photos": {
+    "animals": 2511,
+    "chance": 0.3333,
+    "head": [
+     0.3402,
+     0.3224,
+     0.3578
+    ],
+    "best_simple_rule": [
+     0.3457,
+     0.3275,
+     0.3644
+    ],
+    "gain_head_over_best_rule": [
+     -0.0056,
+     -0.0317,
+     0.0205
+    ],
+    "reference_cover_trained": [
+     0.476,
+     0.4561,
+     0.4944
+    ]
+   },
+   "4 photos": {
+    "animals": 1881,
+    "chance": 0.25,
+    "head": [
+     0.2578,
+     0.2382,
+     0.277
+    ],
+    "best_simple_rule": [
+     0.2608,
+     0.2406,
+     0.2807
+    ],
+    "gain_head_over_best_rule": [
+     -0.0029,
+     -0.0306,
+     0.0247
+    ],
+    "reference_cover_trained": [
+     0.3974,
+     0.3756,
+     0.4189
+    ]
+   },
+   "5 photos": {
+    "animals": 2147,
+    "chance": 0.2,
+    "head": [
+     0.2091,
+     0.1919,
+     0.2268
+    ],
+    "best_simple_rule": [
+     0.2207,
+     0.2031,
+     0.2382
+    ],
+    "gain_head_over_best_rule": [
+     -0.0116,
+     -0.0363,
+     0.0126
+    ],
+    "reference_cover_trained": [
+     0.3744,
+     0.355,
+     0.3944
+    ]
+   },
+   "6 to 9 photos": {
+    "animals": 1598,
+    "chance": 0.144,
+    "head": [
+     0.1548,
+     0.1369,
+     0.1731
+    ],
+    "best_simple_rule": [
+     0.1618,
+     0.1439,
+     0.1812
+    ],
+    "gain_head_over_best_rule": [
+     -0.007,
+     -0.0329,
+     0.0186
+    ],
+    "reference_cover_trained": [
+     0.3115,
+     0.2888,
+     0.335
+    ]
+   },
+   "10 or more photos": {
+    "animals": 922,
+    "chance": 0.077,
+    "head": [
+     0.0843,
+     0.0672,
+     0.1022
+    ],
+    "best_simple_rule": [
+     0.0973,
+     0.0789,
+     0.1169
+    ],
+    "gain_head_over_best_rule": [
+     -0.013,
+     -0.0396,
+     0.0144
+    ],
+    "reference_cover_trained": [
+     0.2152,
+     0.1899,
+     0.2417
+    ]
+   },
+   "all (3 or more)": {
+    "animals": 9059,
+    "chance": 0.2249,
+    "head": [
+     0.2333,
+     0.2243,
+     0.2416
+    ],
+    "best_simple_rule": [
+     0.2407,
+     0.2321,
+     0.2496
+    ],
+    "gain_head_over_best_rule": [
+     -0.0075,
+     -0.0201,
+     0.0048
+    ],
+    "reference_cover_trained": [
+     0.38,
+     0.3698,
+     0.3906
+    ]
+   }
+  },
+  "gain_head_over_best_rule": {
+   "resampled_by_animal": [
+    -0.0075,
+    -0.0201,
+    0.0048
+   ],
+   "resampled_by_rescuer": [
+    -0.0075,
+    -0.0204,
+    0.006
+   ]
+  },
+  "gain_head_over_chance": {
+   "resampled_by_animal": [
+    0.0083,
+    -0.0005,
+    0.0164
+   ],
+   "resampled_by_rescuer": [
+    0.0083,
+    0.0002,
+    0.0174
+   ]
+  },
+  "gain_cover_trained_reference_over_best_rule": [
+   0.1393,
+   0.1259,
+   0.1522
+  ],
+  "head_score_gap_between_its_pick_and_the_cover": {
+   "mean": 5.77,
+   "share_of_animals_where_gap_over_5_points": 0.465
+  },
+  "keep_rule": "ship only if the head beats the best simple rule here and the 95% range of the gain (by animal) is above zero",
+  "kept": false,
+  "limit": "the cover is also the photo the rescuer uploaded first; agreement with it measures habit as well as quality"
+ }
+}

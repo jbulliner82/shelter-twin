@@ -1,0 +1,12 @@
+{
+ "study": "shelter-twin-open-1",
+ "candidates_downloaded": 1600,
+ "pet_check_refused": 77,
+ "species_guess_wrong": 15,
+ "queries": 150,
+ "pool": 1359,
+ "pool_dogs": 661,
+ "distinct_system_photos": 136,
+ "photos_published": 412,
+ "folder_bytes": 8699425
+}

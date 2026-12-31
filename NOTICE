@@ -1,0 +1,7 @@
+Shelter Twin
+Copyright 2026 the Shelter Twin authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository includes onnxruntime-web 1.31.1 (Microsoft, MIT licence) in site/vendor.
+It contains no PetFinder.my photos or records; see CREDITS.md and LICENSES.md for every outside model and dataset.

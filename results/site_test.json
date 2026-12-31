@@ -1,0 +1,66 @@
+{
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+ "crossOriginIsolated": false,
+ "steps": [],
+ "model": "model/dinov2_vits14_int8.onnx",
+ "model_load_ms": 373.09999999403954,
+ "huge_image": {
+  "bytes": 144268,
+  "ms": 283.09999999403954,
+  "embedding_length": 384
+ },
+ "page_flow": {
+  "status": "ShelterRescuer is not defined",
+  "cards": 0,
+  "how": "",
+  "first_card": "",
+  "pet_check_shown_for_a_pet": false
+ },
+ "non_image_message": "That file is not a picture. Please choose a photo (JPEG, PNG or WebP).",
+ "broken_image_message": "We could not read that picture. Please try a different photo (JPEG, PNG or WebP).",
+ "model_failure_message": "Could not download the matching model (404).",
+ "ok": true,
+ "requests_404": [
+  "\"GET /model/missing.onnx HTTP/1.1\" 404 -"
+ ],
+ "cross_origin_requests": "none possible to observe here; the page only names relative URLs",
+ "images": [
+  {
+   "file": "starter test photo 1",
+   "ms_runs": [
+    198.8,
+    163.4,
+    164.3,
+    155.6
+   ],
+   "cosine_browser_vs_python_8bit_own_resize": 0.9886380434036255,
+   "cosine_browser_vs_python_full_precision_own_resize": 0.9721081256866455
+  },
+  {
+   "file": "starter test photo 2",
+   "ms_runs": [
+    149.1,
+    149.3,
+    153.7,
+    153.1
+   ],
+   "cosine_browser_vs_python_8bit_own_resize": 0.9925493597984314,
+   "cosine_browser_vs_python_full_precision_own_resize": 0.9846334457397461
+  }
+ ],
+ "same_pixels": [
+  {
+   "file": "starter test photo 1",
+   "ms": 147.9,
+   "cosine_browser_vs_python_8bit": 0.9951248168945312,
+   "max_abs_difference": 0.015060770325362682
+  },
+  {
+   "file": "starter test photo 2",
+   "ms": 148.2,
+   "cosine_browser_vs_python_8bit": 0.9949963092803955,
+   "max_abs_difference": 0.017446566373109818
+  }
+ ],
+ "cosine_between_the_two_photos_python": 0.21895211935043335
+}

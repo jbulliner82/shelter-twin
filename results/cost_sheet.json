@@ -1,0 +1,116 @@
+{
+ "files": {
+  "index.html": {
+   "bytes": 5618,
+   "gzip_bytes": 2217
+  },
+  "style.css": {
+   "bytes": 9646,
+   "gzip_bytes": 2694
+  },
+  "app.js": {
+   "bytes": 37909,
+   "gzip_bytes": 11604
+  },
+  "ledger.js": {
+   "bytes": 8735,
+   "gzip_bytes": 2976
+  },
+  "rescuer.js": {
+   "bytes": 5551,
+   "gzip_bytes": 2015
+  },
+  "favicon.svg": {
+   "bytes": 522,
+   "gzip_bytes": 252
+  },
+  "vendor/onnxruntime-web-1.31.1/ort.wasm.min.js": {
+   "bytes": 53796,
+   "gzip_bytes": 17138
+  },
+  "vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.mjs": {
+   "bytes": 24738,
+   "gzip_bytes": 9164
+  },
+  "vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.wasm": {
+   "bytes": 14848852,
+   "gzip_bytes": 3809536
+  },
+  "model/dinov2_vits14_int8.onnx": {
+   "bytes": 22397617,
+   "gzip_bytes": 15496518
+  },
+  "gallery/gallery.json": {
+   "bytes": 45174,
+   "gzip_bytes": 4201
+  },
+  "prices.json": {
+   "bytes": 1457,
+   "gzip_bytes": 681
+  },
+  "gallery/embeddings.bin": {
+   "bytes": 460800,
+   "gzip_bytes": 426389
+  },
+  "gallery/projection.bin": {
+   "bytes": 589824,
+   "gzip_bytes": 543682
+  },
+  "gallery/petcheck.bin": {
+   "bytes": 1540,
+   "gzip_bytes": 1499
+  },
+  "gallery/species.bin": {
+   "bytes": 1540,
+   "gzip_bytes": 1500
+  }
+ },
+ "groups": {
+  "page (loaded on arrival)": {
+   "bytes": 121777,
+   "gzip_bytes": 38896
+  },
+  "runtime (on first photo)": {
+   "bytes": 14873590,
+   "gzip_bytes": 3818700
+  },
+  "model (on first photo)": {
+   "bytes": 22397617,
+   "gzip_bytes": 15496518
+  },
+  "gallery index (on first photo)": {
+   "bytes": 1100335,
+   "gzip_bytes": 977952
+  },
+  "6 result photos (already compressed)": {
+   "bytes": 128872,
+   "gzip_bytes": 128872
+  }
+ },
+ "photo_mean_bytes": 21478.71,
+ "first_visit_total": {
+  "bytes": 38622191,
+  "gzip_bytes": 20460938
+ },
+ "per_animal_bytes": {
+  "embedding_float32": 1536,
+  "record_in_gallery_json": 149,
+  "record_gzip": 12,
+  "photo_only_when_shown": 21479
+ },
+ "embeddings_gzip_ratio": 0.9253233506944445,
+ "care_lists": {
+  "animals": 300,
+  "share_needing": {
+   "vaccination": 0.4,
+   "deworming": 0.24,
+   "sterilization": 0.58,
+   "food": 1.0
+  },
+  "items_per_animal": 2.22,
+  "mean_item_price": 85.47297297297297,
+  "mean_whole_list": 189.75,
+  "gallery_total_need": 56925,
+  "median_item_price": 60
+ }
+}

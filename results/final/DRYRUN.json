@@ -1,0 +1,285 @@
+{
+ "label": "DRY RUN on the 999 development photos (not a test: these photos guided design choices)",
+ "date": "2026-12-31T17:25:27",
+ "gallery_check_max_difference": 0.0,
+ "counts": {
+  "photos": 999,
+  "refused_by_pet_check": 39,
+  "refused_share": 0.03903903903903904,
+  "species_guessed_wrong": 4,
+  "breed_named_in_gallery": 324,
+  "breed_not_in_gallery": 675,
+  "breeds_scored": 12
+ },
+ "primary_measure": "share of photos (breed named in the gallery) with at least one same-breed animal among the six; refused photos count as failures",
+ "systems_refused_count_as_failures": {
+  "1 random animals of the guessed species": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.07342231413297885,
+   "same_breed_share_of_six": 0.01275983644486601
+  },
+  "2 colour-and-fur rule, same ranking rule": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.033950617283950615,
+   "same_breed_share_of_six": 0.005658436213991769,
+   "first_card_same_breed": 0.012345679012345678,
+   "same_breed_of_3_closest": 0.008230452674897118,
+   "same_breed_of_3_priority": 0.0030864197530864196
+  },
+  "3 DINOv2 as published, same ranking rule": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.4845679012345679,
+   "same_breed_share_of_six": 0.09362139917695472,
+   "first_card_same_breed": 0.2839506172839506,
+   "same_breed_of_3_closest": 0.1656378600823045,
+   "same_breed_of_3_priority": 0.021604938271604937
+  },
+  "4 look-alike layer, six closest": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.5833333333333334,
+   "same_breed_share_of_six": 0.12911522633744854,
+   "first_card_same_breed": 0.3271604938271605,
+   "same_breed_of_3_closest": 0.1831275720164609,
+   "same_breed_of_3_priority": 0.0751028806584362
+  },
+  "5 Shelter Twin as shipped": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.5709876543209876,
+   "same_breed_share_of_six": 0.10339506172839504,
+   "first_card_same_breed": 0.3271604938271605,
+   "same_breed_of_3_closest": 0.1831275720164609,
+   "same_breed_of_3_priority": 0.023662551440329218
+  }
+ },
+ "systems_refused_treated_as_use_it_anyway": {
+  "1 random animals of the guessed species": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.0739064584079728,
+   "same_breed_share_of_six": 0.012840527157365004
+  },
+  "2 colour-and-fur rule, same ranking rule": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.033950617283950615,
+   "same_breed_share_of_six": 0.005658436213991769,
+   "first_card_same_breed": 0.012345679012345678,
+   "same_breed_of_3_closest": 0.008230452674897118,
+   "same_breed_of_3_priority": 0.0030864197530864196
+  },
+  "3 DINOv2 as published, same ranking rule": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.49691358024691357,
+   "same_breed_share_of_six": 0.09567901234567901,
+   "first_card_same_breed": 0.2962962962962963,
+   "same_breed_of_3_closest": 0.16975308641975306,
+   "same_breed_of_3_priority": 0.021604938271604937
+  },
+  "4 look-alike layer, six closest": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.595679012345679,
+   "same_breed_share_of_six": 0.13117283950617284,
+   "first_card_same_breed": 0.3395061728395062,
+   "same_breed_of_3_closest": 0.18724279835390945,
+   "same_breed_of_3_priority": 0.0751028806584362
+  },
+  "5 Shelter Twin as shipped": {
+   "photos": 324,
+   "at_least_one_same_breed": 0.5833333333333334,
+   "same_breed_share_of_six": 0.10545267489711933,
+   "first_card_same_breed": 0.3395061728395062,
+   "same_breed_of_3_closest": 0.18724279835390945,
+   "same_breed_of_3_priority": 0.023662551440329218
+  }
+ },
+ "by_species": {
+  "dog": {
+   "1 random animals of the guessed species": 0.05043792149049609,
+   "2 colour-and-fur rule, same ranking rule": 0.030864197530864196,
+   "3 DINOv2 as published, same ranking rule": 0.5987654320987654,
+   "4 look-alike layer, six closest": 0.7283950617283951,
+   "5 Shelter Twin as shipped": 0.6975308641975309,
+   "photos": 162
+  },
+  "cat": {
+   "1 random animals of the guessed species": 0.09640670677546159,
+   "2 colour-and-fur rule, same ranking rule": 0.037037037037037035,
+   "3 DINOv2 as published, same ranking rule": 0.37037037037037035,
+   "4 look-alike layer, six closest": 0.4382716049382716,
+   "5 Shelter Twin as shipped": 0.4444444444444444,
+   "photos": 162
+  }
+ },
+ "by_breed": {
+  "american bulldog": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.03921568627450978,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.5185185185185185,
+   "4 look-alike layer, six closest": 0.6666666666666666,
+   "5 Shelter Twin as shipped": 0.8518518518518519
+  },
+  "beagle": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.03921568627450978,
+   "2 colour-and-fur rule, same ranking rule": 0.037037037037037035,
+   "3 DINOv2 as published, same ranking rule": 0.7407407407407407,
+   "4 look-alike layer, six closest": 0.7777777777777778,
+   "5 Shelter Twin as shipped": 0.7777777777777778
+  },
+  "bengal": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.04081632653061229,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.0,
+   "4 look-alike layer, six closest": 0.037037037037037035,
+   "5 Shelter Twin as shipped": 0.0
+  },
+  "birman": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.04081632653061229,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.0,
+   "4 look-alike layer, six closest": 0.0,
+   "5 Shelter Twin as shipped": 0.0
+  },
+  "chihuahua": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.11381126169533697,
+   "2 colour-and-fur rule, same ranking rule": 0.1111111111111111,
+   "3 DINOv2 as published, same ranking rule": 0.2962962962962963,
+   "4 look-alike layer, six closest": 0.18518518518518517,
+   "5 Shelter Twin as shipped": 0.07407407407407407
+  },
+  "maine coon": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.04081632653061229,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.18518518518518517,
+   "4 look-alike layer, six closest": 0.2962962962962963,
+   "5 Shelter Twin as shipped": 0.6296296296296297
+  },
+  "miniature pinscher": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.03776325344952793,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.2222222222222222,
+   "4 look-alike layer, six closest": 0.8888888888888888,
+   "5 Shelter Twin as shipped": 0.6666666666666666
+  },
+  "persian": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.2246898960292215,
+   "2 colour-and-fur rule, same ranking rule": 0.1111111111111111,
+   "3 DINOv2 as published, same ranking rule": 0.7407407407407407,
+   "4 look-alike layer, six closest": 0.9259259259259259,
+   "5 Shelter Twin as shipped": 0.8888888888888888
+  },
+  "pomeranian": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.0334059549745824,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.8148148148148148,
+   "4 look-alike layer, six closest": 0.8518518518518519,
+   "5 Shelter Twin as shipped": 0.8148148148148148
+  },
+  "pug": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.03921568627450978,
+   "2 colour-and-fur rule, same ranking rule": 0.037037037037037035,
+   "3 DINOv2 as published, same ranking rule": 1.0,
+   "4 look-alike layer, six closest": 1.0,
+   "5 Shelter Twin as shipped": 1.0
+  },
+  "ragdoll": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.04081632653061229,
+   "2 colour-and-fur rule, same ranking rule": 0.0,
+   "3 DINOv2 as published, same ranking rule": 0.3333333333333333,
+   "4 look-alike layer, six closest": 0.37037037037037035,
+   "5 Shelter Twin as shipped": 0.18518518518518517
+  },
+  "siamese": {
+   "photos": 27,
+   "1 random animals of the guessed species": 0.190485038501099,
+   "2 colour-and-fur rule, same ranking rule": 0.1111111111111111,
+   "3 DINOv2 as published, same ranking rule": 0.9629629629629629,
+   "4 look-alike layer, six closest": 1.0,
+   "5 Shelter Twin as shipped": 0.9629629629629629
+  }
+ },
+ "paired_differences_primary_measure": {
+  "5 Shelter Twin as shipped minus 1 random animals of the guessed species": {
+   "difference": 0.4975653401880088,
+   "interval_resampling_photos": [
+    0.4425530896534047,
+    0.5512837705845663
+   ],
+   "interval_resampling_breeds": [
+    0.28414066164383306,
+    0.6929620746003309
+   ]
+  },
+  "5 Shelter Twin as shipped minus 3 DINOv2 as published, same ranking rule": {
+   "difference": 0.08641975308641975,
+   "interval_resampling_photos": [
+    0.046296296296296294,
+    0.12654320987654322
+   ],
+   "interval_resampling_breeds": [
+    -0.030864197530864196,
+    0.20679012345679013
+   ]
+  },
+  "5 Shelter Twin as shipped minus 4 look-alike layer, six closest": {
+   "difference": -0.012345679012345678,
+   "interval_resampling_photos": [
+    -0.04938271604938271,
+    0.024691358024691357
+   ],
+   "interval_resampling_breeds": [
+    -0.08641975308641975,
+    0.07407407407407407
+   ]
+  },
+  "4 look-alike layer, six closest minus 3 DINOv2 as published, same ranking rule": {
+   "difference": 0.09876543209876543,
+   "interval_resampling_photos": [
+    0.06172839506172839,
+    0.1419753086419753
+   ],
+   "interval_resampling_breeds": [
+    0.012345679012345678,
+    0.2222222222222222
+   ]
+  },
+  "3 DINOv2 as published, same ranking rule minus 2 colour-and-fur rule, same ranking rule": {
+   "difference": 0.4506172839506173,
+   "interval_resampling_photos": [
+    0.3950617283950617,
+    0.5061728395061729
+   ],
+   "interval_resampling_breeds": [
+    0.2716049382716049,
+    0.6297067901234564
+   ]
+  }
+ },
+ "exposure_shipped_rule": {
+  "animals_shown_at_least_once": 252,
+  "of": 300,
+  "share_of_slots_to_highest_wait_third": 0.5079861111111111
+ },
+ "claims": {
+  "A better than chance (breed interval of 5 minus 1 above zero)": true,
+  "B our layer adds something (photo interval of 5 minus 3 above zero; rule of 2026-12-31)": true,
+  "B holds across breeds (breed interval of 5 minus 3 above zero; to be reported beside B, 12 breeds only)": false,
+  "C pet check refuses fewer than 8 in 100": true
+ },
+ "minutes": 0.4167073845863342,
+ "duplicate_check": {
+  "left_out": 0,
+  "matches": {
+   "starter photos": 0,
+   "Open Images photos used": 0
+  }
+ }
+}

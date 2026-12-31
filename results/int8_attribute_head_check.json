@@ -1,0 +1,70 @@
+{
+ "tuning | 8-bit as published": {
+  "half": "tuning",
+  "queries": 518,
+  "breed_queries": 308,
+  "same_species_top6": [
+   0.9687902187902189,
+   0.9581644144144144,
+   0.9784427284427285
+  ],
+  "same_species_chance": 0.508833872753002,
+  "same_breed_top6": [
+   0.22564935064935066,
+   0.19480519480519481,
+   0.2570481601731601
+  ],
+  "same_breed_chance": 0.0030161647579999055
+ },
+ "tuning | 8-bit + attribute head": {
+  "half": "tuning",
+  "queries": 518,
+  "breed_queries": 308,
+  "same_species_top6": [
+   0.9797297297297296,
+   0.9697554697554698,
+   0.9884250321750322
+  ],
+  "same_species_chance": 0.508833872753002,
+  "same_breed_top6": [
+   0.2505411255411255,
+   0.21807359307359309,
+   0.2840909090909091
+  ],
+  "same_breed_chance": 0.0030161647579999055
+ },
+ "locked | 8-bit as published": {
+  "half": "locked",
+  "queries": 481,
+  "breed_queries": 286,
+  "same_species_top6": [
+   0.9719334719334719,
+   0.9601524601524603,
+   0.981981981981982
+  ],
+  "same_species_chance": 0.508833872753002,
+  "same_breed_top6": [
+   0.22435897435897434,
+   0.19055944055944055,
+   0.2599067599067599
+  ],
+  "same_breed_chance": 0.003016164757999906
+ },
+ "locked | 8-bit + attribute head": {
+  "half": "locked",
+  "queries": 481,
+  "breed_queries": 286,
+  "same_species_top6": [
+   0.97990297990298,
+   0.9684684684684686,
+   0.9885654885654885
+  ],
+  "same_species_chance": 0.508833872753002,
+  "same_breed_top6": [
+   0.26456876456876455,
+   0.2272581585081585,
+   0.30129662004662
+  ],
+  "same_breed_chance": 0.003016164757999906
+ }
+}

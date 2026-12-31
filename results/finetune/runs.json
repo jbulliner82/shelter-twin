@@ -1,0 +1,80 @@
+{
+  "note": "Planned graphics-card runs, one change each (three fine-tune runs, then one distillation run), chosen from the frozen-embedding test of round 5 (results/attr_head.json). NOT started. The queue never starts by itself: python -I src/run_queue.py --coordinator-says-card-is-free",
+  "why": "On frozen embeddings the attribute goal (same species and breed, plus colour, fur and size heads) raised visitor-style same-breed from 0.225 to 0.259 (locked half 0.235 to about 0.266) and peaked early (200 steps); the mixed goal reached 0.256 and kept more same-animal recall; the same-animal goal alone broke the species guard. So: attribute first, then one change at a time.",
+  "keep_rule": "Written by finetune.py into each run's KEEP.json: kept only if the best epoch beats epoch 0 (the model as published) on visitor same breed with the 95% range of the gain above zero, and the guards hold. Otherwise NOT KEPT.",
+  "runs": [
+    {
+      "name": "a_attr_last2",
+      "change": "baseline of this round: attribute loss, last 2 blocks",
+      "args": [
+        "--loss",
+        "attribute",
+        "--blocks",
+        "2",
+        "--epochs",
+        "8",
+        "--lr",
+        "1e-5",
+        "--head-lr",
+        "1e-4",
+        "--head-init",
+        "lookalike"
+      ]
+    },
+    {
+      "name": "b_mix_last2",
+      "change": "same as a, but the mixed loss (attribute + same animal)",
+      "args": [
+        "--loss",
+        "mix",
+        "--blocks",
+        "2",
+        "--epochs",
+        "8",
+        "--lr",
+        "1e-5",
+        "--head-lr",
+        "1e-4",
+        "--batch",
+        "96",
+        "--head-init",
+        "lookalike"
+      ]
+    },
+    {
+      "name": "c_attr_last4",
+      "change": "same as a, but the last 4 blocks",
+      "args": [
+        "--loss",
+        "attribute",
+        "--blocks",
+        "4",
+        "--epochs",
+        "8",
+        "--lr",
+        "1e-5",
+        "--head-lr",
+        "1e-4",
+        "--head-init",
+        "lookalike"
+      ]
+    },
+    {
+      "name": "d_spaced3",
+      "script": "distill.py",
+      "change": "after the three fine-tune runs: distil the shipped teacher into 3 of its 12 blocks (blocks 3, 7, 11), about 6 MB at 8 bits. Target: visitor same breed within 0.02 of the teacher and under 8 MB. (4 blocks came out at 8.04 MB in the dry run, just over the limit.)",
+      "args": [
+        "--student",
+        "dinov2_spaced",
+        "--blocks-kept",
+        "3",
+        "--epochs",
+        "30",
+        "--batch",
+        "64"
+      ]
+    }
+  ],
+  "later": "336 pixels only for a run that was KEPT at 224 (the 8-bit model at 336 runs in the browser at about 376 ms per photo).",
+  "start_point": "Round 10: every fine-tune run starts from the shipped frozen look-alike layer (--head-init lookalike), so epoch 0 is the shipped system and the keep rule measures gain over what the site already ships, not over the model as published."
+}

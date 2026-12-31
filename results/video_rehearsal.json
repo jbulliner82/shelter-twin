@@ -1,0 +1,299 @@
+{
+ "visitor_photo": "b5e6afae619fbaf5.jpg",
+ "visitor_photo_credit": "Jodie Wilson, CC BY 2.0 (Open Images)",
+ "results": {
+  "status": "",
+  "cards": 6,
+  "petcheck": false,
+  "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days.",
+  "overflowX": 0
+ },
+ "first_cards": [
+  {
+   "name": "Rescue dog #51",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: one of the 3 closest look-alikes."
+   ]
+  },
+  {
+   "name": "Rescue dog #219",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: a close match with a higher chance of still waiting after 100 days."
+   ]
+  },
+  {
+   "name": "Rescue dog #102",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: one of the 3 closest look-alikes."
+   ]
+  },
+  {
+   "name": "Rescue dog #39",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: a close match with a higher chance of still waiting after 100 days."
+   ]
+  },
+  {
+   "name": "Rescue dog #157",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: one of the 3 closest look-alikes."
+   ]
+  },
+  {
+   "name": "Rescue dog #67",
+   "why": [
+    "Why this match: similar look, same species (dog).",
+    "Why shown: a close match with a higher chance of still waiting after 100 days."
+   ]
+  }
+ ],
+ "sponsor_card": {
+  "card_position": 5,
+  "name": "Rescue dog #157",
+  "line": "Vaccinationestimated from the listingRM 50Sponsor",
+  "item": "vaccination"
+ },
+ "rescuer_message": "Saved: Vaccination confirmed.",
+ "checkout_message": "Simulated payment confirmed: Vaccination RM 50 (transaction 53d0d01b). Nothing was charged.",
+ "funded_chips": 1,
+ "shots": [
+  {
+   "file": "01_000_start-page-before-the-photo-is-dropped.png",
+   "time": "0:00",
+   "what": "start page, before the photo is dropped"
+  },
+  {
+   "file": "02_004_visitor-photo-in-the-box-and-the-result-line.png",
+   "time": "0:04",
+   "what": "visitor photo in the box and the result line"
+  },
+  {
+   "file": "03_008_first-card-your-photo-beside-the-closest-look-alike.png",
+   "time": "0:08",
+   "what": "first card: your photo beside the closest look-alike"
+  },
+  {
+   "file": "04_016_scroll-over-the-six-cards-why-this-match-and-why-shown.png",
+   "time": "0:16",
+   "what": "scroll over the six cards: Why this match and Why shown"
+  },
+  {
+   "file": "05_023_scroll-over-the-six-cards-further-down.png",
+   "time": "0:23",
+   "what": "scroll over the six cards, further down"
+  },
+  {
+   "file": "06_030_one-card-s-care-list-each-line-marked-estimated-from-the-listing.png",
+   "time": "0:30",
+   "what": "one card's care list: each line marked estimated from the listing"
+  },
+  {
+   "file": "06b_034_rescuer-view-simulated-the-estimated-lines-of-this-animal.png",
+   "time": "0:34",
+   "what": "rescuer view (simulated): the estimated lines of this animal"
+  },
+  {
+   "file": "06c_036_rescuer-view-simulated-vaccination-confirmed.png",
+   "time": "0:36",
+   "what": "rescuer view (simulated): vaccination confirmed"
+  },
+  {
+   "file": "06d_038_back-on-the-card-the-line-now-reads-confirmed-by-the-rescuer-simulated-.png",
+   "time": "0:38",
+   "what": "back on the card: the line now reads confirmed by the rescuer (simulated)"
+  },
+  {
+   "file": "07_040_simulated-checkout-dialog.png",
+   "time": "0:40",
+   "what": "simulated checkout dialog"
+  },
+  {
+   "file": "08_042_pretend-payment-confirmed.png",
+   "time": "0:42",
+   "what": "pretend payment confirmed"
+  },
+  {
+   "file": "09_044_the-item-now-shows-funded.png",
+   "time": "0:44",
+   "what": "the item now shows Funded"
+  },
+  {
+   "file": "10_046_the-twin-card-with-its-demo-only-band.png",
+   "time": "0:46",
+   "what": "the twin card with its Demo only band"
+  },
+  {
+   "file": "10b_twin_card_full_1080.png",
+   "time": "0:50",
+   "what": "twin card full screen (1080 x 1080 picture as the site draws it)"
+  },
+  {
+   "file": "11_054_phone-size-your-photo-stays-on-this-device.png",
+   "time": "0:54",
+   "what": "phone size: Your photo stays on this device"
+  },
+  {
+   "file": "12_100_phone-size-results-download-cut-for-time-.png",
+   "time": "1:00",
+   "what": "phone size: results (download cut for time)"
+  },
+  {
+   "file": "13_106_slide-why-three-and-three.png",
+   "time": "1:06",
+   "what": "slide: why three and three"
+  },
+  {
+   "file": "14_124_slide-what-we-got-wrong-first.png",
+   "time": "1:24",
+   "what": "slide: what we got wrong first"
+  },
+  {
+   "file": "14b_140_slide-breed-table.png",
+   "time": "1:40",
+   "what": "slide: breed table"
+  },
+  {
+   "file": "15_200_the-how-sure-is-this-note-16-44-65-in-100.png",
+   "time": "2:00",
+   "what": "the How sure is this note: 16, 44, 65 in 100"
+  },
+  {
+   "file": "16_214_add-on-the-box-inside-a-stand-in-listing-page.png",
+   "time": "2:14",
+   "what": "add-on: the box inside a stand-in listing page"
+  },
+  {
+   "file": "16b_221_add-on-the-one-line-of-code.png",
+   "time": "2:21",
+   "what": "add-on: the one line of code"
+  },
+  {
+   "file": "17_226_slide-funds-marked-as-a-guess.png",
+   "time": "2:26",
+   "what": "slide: funds, marked as a guess"
+  },
+  {
+   "file": "18_238_closing-the-pet-s-first-look-alike-again-with-the-credit-line.png",
+   "time": "2:38",
+   "what": "closing: the pet's first look-alike again, with the credit line"
+  }
+ ],
+ "narration": {
+  "rows": [
+   {
+    "time": "0:00-0:08",
+    "seconds": 8,
+    "words": 17,
+    "words_per_minute": 128,
+    "seconds_at_150_wpm": 6.8,
+    "fits_at_150": true
+   },
+   {
+    "time": "0:08-0:16",
+    "seconds": 8,
+    "words": 10,
+    "words_per_minute": 75,
+    "seconds_at_150_wpm": 4,
+    "fits_at_150": true
+   },
+   {
+    "time": "0:16-0:30",
+    "seconds": 14,
+    "words": 33,
+    "words_per_minute": 141,
+    "seconds_at_150_wpm": 13.2,
+    "fits_at_150": true
+   },
+   {
+    "time": "0:30-0:46",
+    "seconds": 16,
+    "words": 35,
+    "words_per_minute": 131,
+    "seconds_at_150_wpm": 14,
+    "fits_at_150": true
+   },
+   {
+    "time": "0:46-0:54",
+    "seconds": 8,
+    "words": 15,
+    "words_per_minute": 113,
+    "seconds_at_150_wpm": 6,
+    "fits_at_150": true
+   },
+   {
+    "time": "0:54-1:06",
+    "seconds": 12,
+    "words": 22,
+    "words_per_minute": 110,
+    "seconds_at_150_wpm": 8.8,
+    "fits_at_150": true
+   },
+   {
+    "time": "1:06-1:24",
+    "seconds": 18,
+    "words": 32,
+    "words_per_minute": 107,
+    "seconds_at_150_wpm": 12.8,
+    "fits_at_150": true
+   },
+   {
+    "time": "1:24-1:40",
+    "seconds": 16,
+    "words": 35,
+    "words_per_minute": 131,
+    "seconds_at_150_wpm": 14,
+    "fits_at_150": true
+   },
+   {
+    "time": "1:40-2:00",
+    "seconds": 20,
+    "words": 42,
+    "words_per_minute": 126,
+    "seconds_at_150_wpm": 16.8,
+    "fits_at_150": true
+   },
+   {
+    "time": "2:00-2:14",
+    "seconds": 14,
+    "words": 30,
+    "words_per_minute": 129,
+    "seconds_at_150_wpm": 12,
+    "fits_at_150": true
+   },
+   {
+    "time": "2:14-2:26",
+    "seconds": 12,
+    "words": 19,
+    "words_per_minute": 95,
+    "seconds_at_150_wpm": 7.6,
+    "fits_at_150": true
+   },
+   {
+    "time": "2:26-2:38",
+    "seconds": 12,
+    "words": 28,
+    "words_per_minute": 140,
+    "seconds_at_150_wpm": 11.2,
+    "fits_at_150": true
+   },
+   {
+    "time": "2:38-2:50",
+    "seconds": 12,
+    "words": 29,
+    "words_per_minute": 145,
+    "seconds_at_150_wpm": 11.6,
+    "fits_at_150": true
+   }
+  ],
+  "total_words": 347,
+  "total_seconds_in_script": 170,
+  "seconds_at_130_wpm": 160,
+  "seconds_at_150_wpm": 139,
+  "seconds_at_160_wpm": 130
+ }
+}

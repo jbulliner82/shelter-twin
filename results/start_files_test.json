@@ -1,0 +1,64 @@
+{
+ "rating": {
+  "address": "http://127.0.0.1:8765/rate.html",
+  "first_lines": [
+   "Starting the rating study. Leave this window open while you rate. Close it when you are done.",
+   "",
+   "Serving site-dev at http://127.0.0.1:8765/rate.html",
+   "Only this computer can reach it. Close this window to stop."
+  ],
+  "sitting1": {
+   "progress_at_start": "0 of 150 done",
+   "screens": 60,
+   "ms_per_screen": 3.0433333327372867,
+   "heading": "Stopped for now",
+   "done_text": "60 of 150 done.",
+   "where": "Your answers are saved on this computer (shelter-twin-ratings-zz_test.csv in results\\ratings). You can close this tab. To carry on later, open the study again and type the same name.",
+   "download_offered": false,
+   "carry_on_offered": true
+  },
+  "file_rows_after_sitting1": 60,
+  "sitting2": {
+   "progress_at_start": "60 of 150 done",
+   "screens": 90,
+   "ms_per_screen": 2.907777778307597,
+   "heading": "All done. Thank you.",
+   "done_text": "150 of 150 done.",
+   "where": "Your answers are saved on this computer (shelter-twin-ratings-zz_test.csv in results\\ratings). You can close this tab.",
+   "download_offered": false,
+   "carry_on_offered": false
+  },
+  "file_rows_at_end": 150,
+  "distinct_pets_in_file": 150,
+  "refused": {
+   "from_another_web_site": 403,
+   "with_no_origin": 403,
+   "bad_name": 400,
+   "name_not_matching_rows": 400,
+   "odd_row": 400,
+   "too_large": "refused (the server closed the connection)",
+   "read_from_another_web_site": 403,
+   "file_outside_the_folder": 404
+  },
+  "file_unchanged_by_refused_requests": true,
+  "score_script": [
+   "1 rater(s), 150 answers on 150 pets. Chance is 0.500.",
+   "Which looks more like this pet?",
+   "  chose the system's match (when a side was chosen): 0.544 (0.447-0.641)"
+  ],
+  "server_stopped": true,
+  "test_file_deleted": true,
+  "files_left_in_results_ratings": []
+ },
+ "site": {
+  "address": "http://127.0.0.1:8766/index.html",
+  "flow": {
+   "cards": 6,
+   "status": "",
+   "seconds": 0.45670000004768374,
+   "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days."
+  },
+  "save_endpoint_absent": 404,
+  "server_stopped": true
+ }
+}

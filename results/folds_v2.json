@@ -1,0 +1,72 @@
+{
+ "photos": 68223,
+ "distinct_hashes": 64846,
+ "near_pairs_of_distinct_hashes": 356,
+ "families": 64494,
+ "families_with_2plus_photos": 3417,
+ "largest_families": [
+  7,
+  7,
+  6,
+  6,
+  5
+ ],
+ "families_spanning_2plus_animals": 998,
+ "families_spanning_2plus_rescuers": 233,
+ "animals_sharing_a_photo_with_another_animal": 1145,
+ "animals_sharing_a_photo_with_another_rescuer": 261,
+ "rescuers": 5595,
+ "groups_after_union": 5511,
+ "largest_groups_animals": [
+  1029,
+  318,
+  265,
+  156,
+  111
+ ],
+ "largest_group_share": 0.0686,
+ "largest_group_rescuers": 12,
+ "v1_families_split_across_folds": 202,
+ "v1_animals_with_a_photo_also_in_another_fold": 229,
+ "fold_table": [
+  {
+   "fold": 0,
+   "animals": 3005,
+   "groups": 1056,
+   "class4_share": 0.2799
+  },
+  {
+   "fold": 1,
+   "animals": 2994,
+   "groups": 1111,
+   "class4_share": 0.2802
+  },
+  {
+   "fold": 2,
+   "animals": 2996,
+   "groups": 1113,
+   "class4_share": 0.2797
+  },
+  {
+   "fold": 3,
+   "animals": 2994,
+   "groups": 1111,
+   "class4_share": 0.2802
+  },
+  {
+   "fold": 4,
+   "animals": 3004,
+   "groups": 1120,
+   "class4_share": 0.2796
+  }
+ ],
+ "paw_matched_to_adoption_train": 1672,
+ "paw_spread_by_family": 8240,
+ "paw_by_fold": {
+  "0": 2024,
+  "1": 1930,
+  "2": 2001,
+  "3": 1974,
+  "4": 1983
+ }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelter Twin: find the rescue animal that looks like your pet</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Shelter Twin</h1>
+  <p class="lede">Choose a photo of your pet. We find rescue animals that look like it, and you can sponsor one thing each of them still needs.</p>
+</header>
+
+<main>
+  <section class="picker" aria-labelledby="pick-h">
+    <h2 id="pick-h" class="visually-hidden">Choose a photo</h2>
+    <input type="file" id="file" accept="image/*" class="visually-hidden">
+    <label class="drop" id="drop" for="file">
+      <img id="preview" alt="" hidden>
+      <span id="drop-text"><strong>Choose a photo</strong> or drop one here</span>
+    </label>
+    <p class="privacy">Your photo stays on this device. The matching runs in your browser; nothing is uploaded. The first photo needs a one-time download of about 37 MB (about 20 MB on hosts that compress files).</p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="dl" class="dl" hidden>
+      <progress id="dl-bar" max="1" value="0" aria-label="Download progress"></progress>
+      <p id="dl-text" class="note"></p>
+    </div>
+    <div id="petcheck" class="petcheck" role="alert" hidden>
+      <p>This doesn't look like a photo of a cat or dog to us, so the look-alikes may be poor. Try a clearer photo of your pet.</p>
+      <button type="button" id="use-anyway">Use it anyway</button>
+    </div>
+  </section>
+
+  <section id="results-section" hidden aria-labelledby="res-h">
+    <h2 id="res-h">Look-alikes waiting for a home</h2>
+    <p class="how" id="how"></p>
+    <p class="demo-note">Demo: these animals come from past listings, and sponsoring here is simulated. No payment is taken.</p>
+    <ol id="results" class="cards"></ol>
+    <details class="sure">
+      <summary>How sure is this?</summary>
+      <p><strong>The wait estimates.</strong> We checked them against past listings whose outcome is known. Of the animals we would have called
+      "likely to find a home within 100 days", about 16 in 100 were in fact still waiting. Of those called "may still be waiting", about 44 in 100 were.
+      Of those called "likely to still be waiting", about 65 in 100 were. So the words point the right way, and they are often wrong for a single animal.</p>
+      <p><strong>The look-alikes.</strong> A model compares photos; no person has checked the matches. In our tests with pedigree-breed pet photos, about 1 in 10
+      of the animals shown were the same breed as the pet (1 in 75 if picked at random), and nearly 6 in 10 photos got at least one same-breed animal.</p>
+      <p><strong>The care lists.</strong> They are worked out from each animal's listing record and marked "estimated from the listing" until the animal's rescuer confirms, corrects or rejects each item. Food is a fixed 30 days for every animal; the wait estimate does not change any amount.</p>
+    </details>
+  </section>
+
+  <section id="twin-section" hidden aria-labelledby="twin-h">
+    <h2 id="twin-h">Your twin card</h2>
+    <p class="how">Made on this device from your own photo. The rescue animal is drawn, not photographed.</p>
+    <div id="twin-holder"></div>
+    <div class="actions">
+      <button type="button" id="twin-save" class="primary">Save the card</button>
+      <button type="button" id="twin-share">Share</button>
+    </div>
+    <p id="twin-note" class="note" role="status"></p>
+  </section>
+
+  <section id="ledger" hidden aria-labelledby="ledger-h">
+    <details>
+      <summary id="ledger-h">Demo ledger (kept only in this browser)</summary>
+      <p id="ledger-summary" class="note"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Transaction</th><th>Animal</th><th>Item</th><th>Amount</th><th>State</th><th>Refund</th></tr></thead>
+          <tbody id="ledger-rows"></tbody>
+        </table>
+      </div>
+      <button type="button" id="ledger-reset">Reset demo</button>
+    </details>
+  </section>
+</main>
+
+<dialog id="checkout" aria-labelledby="co-h">
+  <form method="dialog">
+    <p class="sim-banner">Simulated checkout. This is a demo: no payment is taken and nothing is sent anywhere.</p>
+    <h2 id="co-h"><span id="co-name"></span></h2>
+    <ul id="co-items" class="care plain"></ul>
+    <p class="total"><span>Total</span> <strong id="co-total"></strong></p>
+    <p class="note" id="co-note"></p>
+    <p id="co-result" role="status"></p>
+    <div class="actions">
+      <button type="button" id="co-pay" class="primary">Pretend to pay</button>
+      <button type="button" id="co-card" class="primary" hidden>Make my twin card</button>
+      <button type="submit">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<footer>
+  <p>Animal photos and records: PetFinder.my starter datasets, used with credit for this competition demo.</p>
+  <p>Vaccination, deworming and spay or neuter prices: SPCA Selangor published clinic rates. Food is our estimate: the same 30 days for every animal. Predicted waits are estimates from past listings, not promises. Sponsorship and payment on this page are simulated.</p>
+  <p class="embed-hide"><a href="rescuer.html">Rescuer view (simulated)</a>: where an animal's rescuer confirms, corrects or rejects each estimated care item.</p>
+</footer>
+
+<script src="vendor/onnxruntime-web-1.31.1/ort.wasm.min.js"></script>
+<script src="ledger.js"></script>
+<script src="rescuer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

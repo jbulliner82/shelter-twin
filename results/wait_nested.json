@@ -1,0 +1,111 @@
+{
+ "chosen_per_outer_fold": [
+  {
+   "outer_fold": 0,
+   "features": "table+text+photo",
+   "trees": 200,
+   "inner_brier": 0.16716858181203498,
+   "inner_brier_of_round3_setting": 0.16884790911110134,
+   "inner_brier_of_table_400": 0.17801765947580353
+  },
+  {
+   "outer_fold": 1,
+   "features": "table+photo",
+   "trees": 200,
+   "inner_brier": 0.16475591027440156,
+   "inner_brier_of_round3_setting": 0.1662790403334179,
+   "inner_brier_of_table_400": 0.17421825603462548
+  },
+  {
+   "outer_fold": 2,
+   "features": "table+photo",
+   "trees": 200,
+   "inner_brier": 0.1628288883372116,
+   "inner_brier_of_round3_setting": 0.1644266918186711,
+   "inner_brier_of_table_400": 0.17142435414213453
+  },
+  {
+   "outer_fold": 3,
+   "features": "table+text+photo",
+   "trees": 200,
+   "inner_brier": 0.1629980635168197,
+   "inner_brier_of_round3_setting": 0.16566181462923943,
+   "inner_brier_of_table_400": 0.17292103446724716
+  },
+  {
+   "outer_fold": 4,
+   "features": "table+text+photo",
+   "trees": 200,
+   "inner_brier": 0.1644716771279729,
+   "inner_brier_of_round3_setting": 0.1662276708754901,
+   "inner_brier_of_table_400": 0.1726393619468256
+  }
+ ],
+ "nested_outer_scores": {
+  "qwk": {
+   "mean": 0.416667471897237,
+   "std": 0.016071253942903405,
+   "folds": [
+    0.42409,
+    0.44007,
+    0.40119,
+    0.40296,
+    0.41502
+   ]
+  },
+  "pr_auc_class4": {
+   "mean": 0.5672464259083819,
+   "std": 0.038064041698431125,
+   "folds": [
+    0.62836,
+    0.56658,
+    0.52506,
+    0.55059,
+    0.56564
+   ]
+  },
+  "brier_class4": {
+   "mean": 0.16401635466108955,
+   "std": 0.007049244844922243,
+   "folds": [
+    0.15216,
+    0.16457,
+    0.17073,
+    0.16736,
+    0.16526
+   ]
+  }
+ },
+ "round3_non_nested": {
+  "table": {
+   "qwk": 0.3722106335771086,
+   "pr_auc_class4": 0.5334797093008482,
+   "brier_class4": 0.17137380734148755
+  },
+  "table+photo": {
+   "qwk": 0.41709899443809506,
+   "pr_auc_class4": 0.5647432028231989,
+   "brier_class4": 0.16488375414519257
+  },
+  "table+text+photo": {
+   "qwk": 0.4211627035905988,
+   "pr_auc_class4": 0.5714198799895517,
+   "brier_class4": 0.16370190885600333
+  }
+ },
+ "word_bands_nested": {
+  "under 0.35": {
+   "share_of_animals": 0.6737144000533583,
+   "actually_still_waiting": 0.16572616572616572
+  },
+  "0.35 to 0.60": {
+   "share_of_animals": 0.23377576202227707,
+   "actually_still_waiting": 0.4467902995720399
+  },
+  "0.60 and over": {
+   "share_of_animals": 0.09250983792436471,
+   "actually_still_waiting": 0.6899783705839942
+  }
+ },
+ "minutes": 57.31615624030431
+}

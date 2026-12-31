@@ -1,0 +1,149 @@
+{
+ "rows": [
+  {
+   "group": "page",
+   "file": "index.html",
+   "raw": 4282,
+   "gzip": 1673,
+   "brotli": 1303
+  },
+  {
+   "group": "page",
+   "file": "style.css",
+   "raw": 6564,
+   "gzip": 2022,
+   "brotli": 1694
+  },
+  {
+   "group": "page",
+   "file": "app.js",
+   "raw": 32773,
+   "gzip": 10204,
+   "brotli": 8977
+  },
+  {
+   "group": "page",
+   "file": "ledger.js",
+   "raw": 7769,
+   "gzip": 2786,
+   "brotli": 2390
+  },
+  {
+   "group": "page",
+   "file": "sw.js",
+   "raw": 1829,
+   "gzip": 894,
+   "brotli": 698
+  },
+  {
+   "group": "page",
+   "file": "favicon.svg",
+   "raw": 522,
+   "gzip": 255,
+   "brotli": 225
+  },
+  {
+   "group": "page",
+   "file": "vendor/onnxruntime-web-1.31.1/ort.wasm.min.js",
+   "raw": 53796,
+   "gzip": 17136,
+   "brotli": 15371
+  },
+  {
+   "group": "runtime",
+   "file": "vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.mjs",
+   "raw": 24738,
+   "gzip": 9216,
+   "brotli": 8138
+  },
+  {
+   "group": "runtime",
+   "file": "vendor/onnxruntime-web-1.31.1/ort-wasm-simd-threaded.wasm",
+   "raw": 14848852,
+   "gzip": 3827372,
+   "brotli": 2798035
+  },
+  {
+   "group": "model",
+   "file": "model/dinov2_vits14_int8.onnx",
+   "raw": 22397617,
+   "gzip": 15034034,
+   "brotli": 15044251
+  },
+  {
+   "group": "gallery index",
+   "file": "gallery/gallery.json",
+   "raw": 50519,
+   "gzip": 4572,
+   "brotli": 3339
+  },
+  {
+   "group": "gallery index",
+   "file": "prices.json",
+   "raw": 1377,
+   "gzip": 624,
+   "brotli": 515
+  },
+  {
+   "group": "gallery index",
+   "file": "gallery/embeddings.bin",
+   "raw": 460800,
+   "gzip": 425973,
+   "brotli": 422034
+  },
+  {
+   "group": "gallery index",
+   "file": "gallery/projection.bin",
+   "raw": 589824,
+   "gzip": 543135,
+   "brotli": 538270
+  },
+  {
+   "group": "gallery index",
+   "file": "gallery/petcheck.bin",
+   "raw": 1540,
+   "gzip": 1496,
+   "brotli": 1452
+  },
+  {
+   "group": "gallery index",
+   "file": "gallery/species.bin",
+   "raw": 1540,
+   "gzip": 1500,
+   "brotli": 1455
+  }
+ ],
+ "groups": {
+  "page": {
+   "raw": 107535,
+   "gzip": 34970,
+   "brotli": 30658
+  },
+  "runtime": {
+   "raw": 14873590,
+   "gzip": 3836588,
+   "brotli": 2806173
+  },
+  "model": {
+   "raw": 22397617,
+   "gzip": 15034034,
+   "brotli": 15044251
+  },
+  "gallery index": {
+   "raw": 1105600,
+   "gzip": 977300,
+   "brotli": 967065
+  },
+  "6 result photos": {
+   "raw": 130710,
+   "gzip": 130710,
+   "brotli": 130710
+  }
+ },
+ "total": {
+  "raw": 38615052,
+  "gzip": 20013602,
+  "brotli": 18978857
+ },
+ "note": "brotli quality 9 for files over 5 MB, 11 otherwise"
+}

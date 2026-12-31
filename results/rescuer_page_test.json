@@ -1,0 +1,95 @@
+{
+ "checks": {
+  "six cards": "pass",
+  "first card shows your photo beside the closest match": "pass",
+  "only the first card has the pair": "pass",
+  "your-photo tile is the visitor's own picture kept in the page (a data: address, not a file request)": "pass",
+  "every care line starts as 'estimated from the listing'": "pass",
+  "food is 'Food for 30 days' on every card": "pass",
+  "food costs the same for every animal of a species (dog RM 105, cat RM 60)": "pass",
+  "a shown animal has at least two care lines to test with": "pass",
+  "rescuer view lists the same lines as the visitor card": "pass",
+  "rescuer view says it is simulated": "pass",
+  "every line starts as estimated": "pass",
+  "a price of 0 is refused with a plain message": "pass",
+  "a price of 999999 is refused": "pass",
+  "nothing was saved by the refused tries": "pass",
+  "line 1 shows confirmed at the new price": "pass",
+  "line 2 shows rejected": "pass",
+  "a decided line offers 'Back to estimate'": "pass",
+  "the same animal is shown again": "pass",
+  "confirmed line is marked 'confirmed by the rescuer (simulated)' at the new price": "pass",
+  "rejected line is gone from the card": "pass",
+  "the other lines are still 'estimated from the listing'": "pass",
+  "other animals are untouched": "pass",
+  "the ledger refuses a checkout for the rejected item": "pass",
+  "checkout total is the rescuer's price": "pass",
+  "simulated payment confirmed at the rescuer's price": "pass",
+  "a funded line is locked in the rescuer view": "pass",
+  "'Back to estimate' brings the rejected line back, marked estimated": "pass",
+  "an unknown animal number is refused": "pass",
+  "the rescuer link is hidden in add-on mode": "pass",
+  "every request was a GET to this site with no body": "pass"
+ },
+ "first_view": [
+  {
+   "id": 51,
+   "items": [
+    "Spay or neuter RM 180",
+    "Food for 30 days RM 105"
+   ]
+  },
+  {
+   "id": 219,
+   "items": [
+    "Food for 30 days RM 105"
+   ]
+  },
+  {
+   "id": 102,
+   "items": [
+    "Spay or neuter RM 180",
+    "Food for 30 days RM 105"
+   ]
+  },
+  {
+   "id": 39,
+   "items": [
+    "Food for 30 days RM 105"
+   ]
+  },
+  {
+   "id": 157,
+   "items": [
+    "Vaccination RM 50",
+    "Spay or neuter RM 180",
+    "Food for 30 days RM 105"
+   ]
+  },
+  {
+   "id": 67,
+   "items": [
+    "Vaccination RM 50",
+    "Deworming RM 5",
+    "Spay or neuter RM 180",
+    "Food for 30 days RM 105"
+   ]
+  }
+ ],
+ "animal": 157,
+ "confirm_line": "Vaccination",
+ "reject_line": "Spay or neuter",
+ "confirm_message": "Saved: Vaccination confirmed.",
+ "reject_message": "Saved: Spay or neuter rejected. Sponsors will not see it.",
+ "checkout_message": "Simulated payment confirmed: Vaccination RM 65 (transaction a12538ff). Nothing was charged.",
+ "requests": {
+  "total": 105,
+  "methods": [
+   "GET"
+  ],
+  "with_a_body": 0,
+  "other_origins": []
+ },
+ "passed": 30,
+ "total": 30
+}

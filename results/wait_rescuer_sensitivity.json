@@ -1,0 +1,266 @@
+{
+ "note": "sensitivity analysis, not validation over time; seen = 1 + Binomial(total - 1, p) per animal, seed 2027",
+ "variants": {
+  "no count": {
+   "qwk": {
+    "mean": 0.41709899443809506,
+    "std": 0.013396237110792323,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "pr_auc_class4": {
+    "mean": 0.5647432028231989,
+    "std": 0.03744030480866879,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "brier_class4": {
+    "mean": 0.16488375414519257,
+    "std": 0.007973061116626925,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": -0.09975741989522896,
+    "2-5": -0.001358530569790628,
+    "6-20": 0.057946276155622395,
+    "21 and over": 0.07985062614903038
+   }
+  },
+  "A trained on totals, scored at p=1.0": {
+   "qwk": {
+    "mean": 0.4307285515743583,
+    "std": 0.016493963030639325,
+    "diff_vs_no_count": 0.01362955713626326,
+    "folds_better_than_no_count": 5
+   },
+   "pr_auc_class4": {
+    "mean": 0.5859360415608326,
+    "std": 0.033119165545494635,
+    "diff_vs_no_count": 0.021192838737633623,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.15940157047816028,
+    "std": 0.007582098958936405,
+    "diff_vs_no_count": -0.005482183667032303,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": 0.0016784749480024952,
+    "2-5": 0.0092797328869349,
+    "6-20": 0.009799492390502457,
+    "21 and over": 0.0042123619817267255
+   }
+  },
+  "A trained on totals, scored at p=0.75": {
+   "qwk": {
+    "mean": 0.42870942311086224,
+    "std": 0.014879566643216945,
+    "diff_vs_no_count": 0.011610428672767204,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.5851951860961764,
+    "std": 0.03474081051875478,
+    "diff_vs_no_count": 0.02045198327297739,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.15988554355422896,
+    "std": 0.00833914806403834,
+    "diff_vs_no_count": -0.004998210590963626,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": 0.0016784749480024952,
+    "2-5": 0.02870288519471159,
+    "6-20": 0.022967235612107617,
+    "21 and over": 0.010687751994057249
+   }
+  },
+  "A trained on totals, scored at p=0.5": {
+   "qwk": {
+    "mean": 0.4304469641030555,
+    "std": 0.015166695619368658,
+    "diff_vs_no_count": 0.013347969664960413,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.5929168145964849,
+    "std": 0.03540675889647319,
+    "diff_vs_no_count": 0.028173611773286013,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.15856887354147775,
+    "std": 0.009156715593473261,
+    "diff_vs_no_count": -0.0063148806037148396,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": 0.0016784749480024952,
+    "2-5": 0.05221710609240304,
+    "6-20": 0.04619520579212258,
+    "21 and over": 0.025420368593010972
+   }
+  },
+  "A trained on totals, scored at p=0.25": {
+   "qwk": {
+    "mean": 0.42562577355282905,
+    "std": 0.01586851321110018,
+    "diff_vs_no_count": 0.00852677911473394,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.5895915481678923,
+    "std": 0.045512986068694535,
+    "diff_vs_no_count": 0.024848345344693313,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.16133990017976377,
+    "std": 0.01260392152307378,
+    "diff_vs_no_count": -0.003543853965428828,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": 0.0016784749480024952,
+    "2-5": 0.08077760743899332,
+    "6-20": 0.08587316633646078,
+    "21 and over": 0.04170526159542162
+   }
+  },
+  "A trained on totals, scored at p=0.0": {
+   "qwk": {
+    "mean": 0.4140901453570147,
+    "std": 0.012571973360149667,
+    "diff_vs_no_count": -0.0030088490810804116,
+    "folds_better_than_no_count": 2
+   },
+   "pr_auc_class4": {
+    "mean": 0.5442519913625061,
+    "std": 0.028383827648659665,
+    "diff_vs_no_count": -0.020491211460692705,
+    "folds_better_than_no_count": 0
+   },
+   "brier_class4": {
+    "mean": 0.18719478725113656,
+    "std": 0.007645615538055626,
+    "diff_vs_no_count": 0.022311033105943977,
+    "folds_better_than_no_count": 0
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": 0.0016784749480024952,
+    "2-5": 0.11431343438678193,
+    "6-20": 0.1926596392997927,
+    "21 and over": 0.22642356492347726
+   }
+  },
+  "B trained on thinned, scored at p=0.75": {
+   "qwk": {
+    "mean": 0.4302454603250716,
+    "std": 0.012813428488753904,
+    "diff_vs_no_count": 0.013146465886976544,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.5848616180878752,
+    "std": 0.035518341650714526,
+    "diff_vs_no_count": 0.02011841526467626,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.1595686653112448,
+    "std": 0.007626669430673772,
+    "diff_vs_no_count": -0.0053150888339477675,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": -0.0060909323465389575,
+    "2-5": 0.013908863527287207,
+    "6-20": 0.01438507187571808,
+    "21 and over": 0.0020629452906743007
+   }
+  },
+  "B trained on thinned, scored at p=0.5": {
+   "qwk": {
+    "mean": 0.42971305392905645,
+    "std": 0.015139987081970204,
+    "diff_vs_no_count": 0.012614059490961393,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.5831684185310179,
+    "std": 0.037032954818968115,
+    "diff_vs_no_count": 0.0184252157078189,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.15986871818277806,
+    "std": 0.008120021730704243,
+    "diff_vs_no_count": -0.005015035962414533,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": -0.016721562757253505,
+    "2-5": 0.021599579561817794,
+    "6-20": 0.018073045489145567,
+    "21 and over": 0.003956800595952464
+   }
+  },
+  "B trained on thinned, scored at p=0.25": {
+   "qwk": {
+    "mean": 0.4272018399858748,
+    "std": 0.014806569123415877,
+    "diff_vs_no_count": 0.010102845547779672,
+    "folds_better_than_no_count": 4
+   },
+   "pr_auc_class4": {
+    "mean": 0.584611147053676,
+    "std": 0.04831243930699997,
+    "diff_vs_no_count": 0.019867944230477063,
+    "folds_better_than_no_count": 5
+   },
+   "brier_class4": {
+    "mean": 0.1604703587704917,
+    "std": 0.010172384331923124,
+    "diff_vs_no_count": -0.004413395374700891,
+    "folds_better_than_no_count": 5
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": -0.038526848334411334,
+    "2-5": 0.027907862405586514,
+    "6-20": 0.03295056956001777,
+    "21 and over": 0.0036935525443841655
+   }
+  },
+  "B trained on thinned, scored at p=0.0": {
+   "qwk": {
+    "mean": 0.41709899443809506,
+    "std": 0.013396237110792323,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "pr_auc_class4": {
+    "mean": 0.5647432028231989,
+    "std": 0.03744030480866879,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "brier_class4": {
+    "mean": 0.16488375414519257,
+    "std": 0.007973061116626925,
+    "diff_vs_no_count": 0.0,
+    "folds_better_than_no_count": 0
+   },
+   "predicted_minus_actual_by_rescuer_total": {
+    "1 listing": -0.09975741989522896,
+    "2-5": -0.001358530569790628,
+    "6-20": 0.057946276155622395,
+    "21 and over": 0.07985062614903038
+   }
+  }
+ },
+ "minutes": 1.1341764171918234
+}

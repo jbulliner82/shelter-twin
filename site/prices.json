@@ -1,0 +1,49 @@
+{
+  "placeholder": false,
+  "note_on_page": "prices: SPCA Selangor published clinic rates",
+  "currency": "MYR",
+  "currency_prefix": "RM ",
+  "items": {
+    "vaccination": {
+      "label": "Vaccination",
+      "dog": 50,
+      "cat": 50
+    },
+    "deworming": {
+      "label": "Deworming",
+      "dog": 5,
+      "cat": 5
+    },
+    "sterilization": {
+      "label": "Spay or neuter",
+      "dog": 180,
+      "cat": 120
+    },
+    "food_per_day": {
+      "label": "Food",
+      "dog": 3.5,
+      "cat": 2.0
+    }
+  },
+  "food_days": 30,
+  "food_days_note": "A fixed 30 days of food for every animal. It does not depend on the predicted wait.",
+  "sources": {
+    "vaccination, deworming, sterilization": {
+      "what": "SPCA Selangor published clinic rates",
+      "url": "https://www.spca.org.my/what-we-do/spay-neuter/",
+      "page_last_modified": "2022-11-30"
+    },
+    "food_per_day": {
+      "what": "Our assumption (cat RM 2.00, dog RM 3.50 a day), chosen inside the published range of RM 50 to 200 a month",
+      "url": "https://www.imoney.my/articles/guide-to-pet-expenses-malaysia",
+      "page_date": "2025-07-01",
+      "is_assumption": true
+    },
+    "recorded": "2026-12-27. Figures and sources supplied by the project coordinator; the build thread did not open these pages."
+  },
+  "twin_card": {
+    "label": "Twin card",
+    "price": 10,
+    "note": "A product price set by us (simulated in the demo); free with any sponsorship."
+  }
+}

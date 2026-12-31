@@ -1,0 +1,6 @@
+onnxruntime-web 1.31.1 (Microsoft), license MIT (package.json "license": "MIT").
+Source: https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.31.1.tgz
+Tarball integrity (npm registry, checked on download 2026-12-27):
+sha512-5GeH+bWQ+HxM10z7erGlsWqryrwMbSvm/1tkIsKTT48g0fI19VXVVC435t4t7VsPdSQeS7NmuZPXrQ73k82URw==
+Files copied unchanged from package/dist: ort.wasm.min.js, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm
+LICENSE: MIT licence text of the onnxruntime project (Microsoft), copied from the onnxruntime 1.32.0 Python package, same project and same text as the npm package's licence.

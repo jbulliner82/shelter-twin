@@ -1,0 +1,126 @@
+{
+ "requests": {
+  "laptop": {
+   "total": 32,
+   "methods": [
+    "GET"
+   ],
+   "with_a_body": 0,
+   "other_origins": []
+  },
+  "phone": {
+   "total": 28,
+   "methods": [
+    "GET"
+   ],
+   "with_a_body": 0,
+   "other_origins": []
+  }
+ },
+ "laptop": {
+  "results": {
+   "status": "",
+   "cards": 6,
+   "petcheck": false,
+   "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days.",
+   "overflowX": 0
+  },
+  "card_used": 1,
+  "sponsor_buttons_before": 2,
+  "checkout_message": "Simulated payment confirmed: Spay or neuter RM 180 (transaction d964584d). Nothing was charged.",
+  "twin_card": {
+   "w": 1080,
+   "h": 1080,
+   "visible": true
+  },
+  "sponsor_buttons_after": 1,
+  "funded_chips": 1,
+  "abuse": {
+   "same_item_again": "already_funded",
+   "item_not_on_list": "unknown_item",
+   "price_from_caller_ignored": 105,
+   "confirm_with_wrong_amount": "amount_mismatch",
+   "attempts_after_limit": [
+    "rate_limited",
+    "rate_limited",
+    "rate_limited",
+    "rate_limited"
+   ]
+  },
+  "rate_limit_message_on_screen": "Too many checkout attempts. Please wait a minute and try again.",
+  "ledger_rows": 3,
+  "after_refund": {
+   "funded_chips": 0,
+   "summary": "0 item(s) funded, RM 0 confirmed, RM 180 refunded."
+  },
+  "after_reset_rows": 0,
+  "not_pet": {
+   "status": "",
+   "cards": 6,
+   "petcheck": true,
+   "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days.",
+   "overflowX": 0
+  },
+  "after_use_anyway": {
+   "cards": 6,
+   "petcheck": false
+  }
+ },
+ "phone": {
+  "results": {
+   "status": "",
+   "cards": 6,
+   "petcheck": false,
+   "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days.",
+   "overflowX": 0
+  },
+  "card_used": 1,
+  "sponsor_buttons_before": 2,
+  "checkout_message": "Simulated payment confirmed: Spay or neuter RM 180 (transaction 6884078b). Nothing was charged.",
+  "twin_card": {
+   "w": 1080,
+   "h": 1080,
+   "visible": true
+  },
+  "sponsor_buttons_after": 1,
+  "funded_chips": 1,
+  "abuse": {
+   "same_item_again": "already_funded",
+   "item_not_on_list": "unknown_item",
+   "price_from_caller_ignored": 105,
+   "confirm_with_wrong_amount": "amount_mismatch",
+   "attempts_after_limit": [
+    "rate_limited",
+    "rate_limited",
+    "rate_limited",
+    "rate_limited"
+   ]
+  },
+  "rate_limit_message_on_screen": "Too many checkout attempts. Please wait a minute and try again.",
+  "ledger_rows": 3,
+  "after_refund": {
+   "funded_chips": 0,
+   "summary": "0 item(s) funded, RM 0 confirmed, RM 180 refunded."
+  },
+  "after_reset_rows": 0,
+  "not_pet": {
+   "status": "",
+   "cards": 6,
+   "petcheck": true,
+   "how": "From 153 rescue dogs: the 3 closest look-alikes, and 3 more close matches with the highest chance of still waiting after 100 days.",
+   "overflowX": 0
+  },
+  "after_use_anyway": {
+   "cards": 6,
+   "petcheck": false
+  }
+ },
+ "embed": {
+  "height_before": 507,
+  "inner": {
+   "cards": 6,
+   "embed_class": true
+  },
+  "height_after": 2718
+ }
+}
