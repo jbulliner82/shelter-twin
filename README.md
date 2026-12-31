@@ -4,8 +4,8 @@ Choose a photo of your pet. A small model in your browser finds rescue animals t
 ones plus close matches with the highest predicted chance of still waiting after 100 days, and lets you sponsor one thing each still needs.
 Built for the Kaggle hackathon "PetFinder.my - AI Fur Good".
 
-**Live demo:** https://jbulliner82.github.io/shelter-twin-demo/ (the built site, hosted from its own repository,
-`jbulliner82/shelter-twin-demo`; this repository holds the code and no photos).
+**Live demo:** the address is given in the Kaggle write-up of this entry. The demo site is hosted separately; this
+repository holds the code and no photos.
 
 **Status: a working demo. Sponsorship and payment are simulated; no money moves.**
 
